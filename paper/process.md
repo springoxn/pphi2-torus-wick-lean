@@ -1,0 +1,3 @@
+The author set the research direction and chose to develop a joint limit theorem for the actual periodic lattice Gibbs laws. Codex assisted with literature comparison, organizing and drafting the manuscript, checking the scope of the mathematical claims against the Lean declarations, and assembling the reproducible Lean source package. The author reviewed the resulting paper and selected the related work sessions attached to this record. Lean 4 and Mathlib supplied the proof checker and library; they are not AI models.
+
+The attached sessions are the paper drafting and expansion, the novelty and literature discussion, and the final manuscript and repository preparation. They preserve the original interaction records after the archive's documented redactions.

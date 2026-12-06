@@ -1,0 +1,3 @@
+The article claims a joint weak limit for every fixed finite Wick vector in every strictly negative Sobolev order on the fixed two-dimensional torus. It does not claim a limit in order zero, uniform estimates as the Wick degree tends to infinity, convergence of an infinite Wick hierarchy in a sequence space, or an independent formalization of its analytic Fourier estimates and mixed-moment argument.
+
+The formalization covers the stated endpoints and their transitive Lean dependencies. Its axiom audit reports `propext`, `Classical.choice`, and `Quot.sound`; it does not assert that these axioms are minimal.
