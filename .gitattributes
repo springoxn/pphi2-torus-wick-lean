@@ -1,0 +1,5 @@
+*.lean -text
+/lake-manifest.json -text
+/lean-toolchain -text
+/audit/*.log -text
+*.pdf binary
