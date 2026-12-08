@@ -1,11 +1,12 @@
-# Wick limits and holomorphic exponentials for periodic lattice Gibbs measures
+# Periodic lattice Gibbs limits and Gaussian chaos
 
 Research manuscripts and replayable Lean source for periodic two-dimensional lattice `P(phi)_2` Gibbs measures.
 
-The current article studies a Hilbert-valued holomorphic Wick exponential, its sharp Gaussian square-mean disk, convergence under the Gibbs tilt, and positive atomic measures throughout the real subcritical interval. The companion manuscript establishes joint Sobolev limits of site Wick powers and the factorially weighted infinite hierarchy.
+## Articles
 
-- [Current article PDF](paper/main.pdf) | [LaTeX source](paper/main.tex)
-- [Wick-vector companion PDF](paper/companion-wick-vector/main.pdf) | [LaTeX source](paper/companion-wick-vector/main.tex)
+- **Joint Sobolev limits of site Wick powers for periodic lattice Gibbs measures** — aiXiv:2612.02306. [PDF](paper/companion-wick-vector/main.pdf) | [LaTeX source](paper/companion-wick-vector/main.tex). This is the article record's Wick-limit paper; it establishes joint limits for finite Wick vectors and the factorially weighted infinite hierarchy.
+- **Subcritical Gaussian Multiplicative Chaos on Actual Periodic Lattices and Its Gibbs Transfer** — independent GMC article. [PDF](paper/actual-periodic-lattice-gmc/main.pdf) | [LaTeX source](paper/actual-periodic-lattice-gmc/main.tex). It treats positive atomic GMC limits under the massive Gaussian law and actual lattice Gibbs laws. The article-specific scope and formalization note is in [its directory](paper/actual-periodic-lattice-gmc/README.md).
+- **A holomorphic Wick exponential for periodic lattice Gibbs limits** — separate manuscript. [PDF](paper/main.pdf) | [LaTeX source](paper/main.tex). This manuscript is not the article published as aiXiv:2612.02306.
 
 ## Formalized results
 
@@ -32,7 +33,7 @@ The December 6 package and its earlier field, finite-vector, moment, and tail ch
 
 ## Scope
 
-The Lean hierarchy endpoint formalizes sequence-valued Gibbs weak convergence under its stated factorial-weight condition. The sharp holomorphic radius, compact-open convergence, Wasserstein conclusions, heat-cutoff identification, and Gaussian multiplicative chaos arguments in the current article are analytic paper proofs; this repository does not claim that those results are formalized in Lean. The mixed-observation moment corollary and concrete lattice tail parameter choice in the companion paper are likewise analytic.
+The Lean hierarchy endpoint formalizes sequence-valued Gibbs weak convergence under its stated factorial-weight condition. The sharp holomorphic radius, compact-open convergence, Wasserstein conclusions, heat-cutoff identification, and Gaussian multiplicative chaos arguments in these manuscripts are analytic paper proofs; this repository does not claim that those results are formalized in Lean. In particular, the GMC article's atomic-measure and Gibbs-transfer theorems are not claimed as Lean theorems. The mixed-observation moment corollary and concrete lattice tail parameter choice in the Wick article are likewise analytic.
 
 No raw agent sessions are included.
 

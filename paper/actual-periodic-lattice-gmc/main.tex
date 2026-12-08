@@ -1,0 +1,1150 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.08in]{geometry}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
+ pdftitle={Subcritical Gaussian Multiplicative Chaos on Actual Periodic Lattices},
+ pdfauthor={YJ ZHENG}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\T}{\mathbb T_L^2}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Hs}{H^{-s}_L}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\wick}[1]{{:}\!#1\!{:}}
+\DeclareMathOperator{\Law}{Law}
+\DeclareMathOperator{\Contr}{Contr}
+\title[Subcritical GMC on periodic lattices]{Subcritical Gaussian Multiplicative Chaos on Actual Periodic Lattices\\and Its Gibbs Transfer}
+\author{YJ ZHENG}
+\date{December 2026}
+\subjclass[2020]{Primary 60G57, 60G60\quad Secondary 60B10, 81T08}
+\keywords{Gaussian multiplicative chaos, periodic lattice, massive Gaussian free field,
+ Wick powers, Gibbs measure, negative Sobolev space}
+\begin{document}
+\begin{abstract}
+For the massive Gaussian free field on a fixed two-dimensional torus, we
+prove convergence of the positive atomic multiplicative-chaos measures
+formed from the actual nearest-neighbor lattice values throughout the
+strictly subcritical interval. The convergence holds along every grid size
+on a common Gaussian probability space. For stable polynomial
+$P(\phi)_2$ interactions, the same atomic measures converge jointly with
+the field and the Wick energy under the actual lattice Gibbs laws. The
+proof combines a mesh-uniform fractional-moment estimate with a
+Gaussian-chaos approximation theorem, after verifying its hypotheses for
+the massive lattice covariance. We also give the common-space Sobolev
+construction of the Gibbs field and its Wick observables, and record the
+sharp square-mean radius of the associated holomorphic Wick exponential.
+The results are stated for fixed period and positive mass; no infinite-volume
+or critical-limit assertion is made.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+The Euclidean $P(\phi)_2$ model is a classical constructive field theory:
+in two dimensions its massive Gaussian reference field is a distribution,
+and stable polynomial interactions are defined by Wick ordering. The
+classical theory supplies the Gaussian estimates and integrability
+mechanisms that make the interacting measure meaningful
+\cite{GlimmJaffe,Nelson}. Gaussian multiplicative chaos (GMC) gives a
+canonical way to exponentiate a log-correlated field after variance
+renormalization. Its subcritical theory and stability under regularization
+are established in a broad range of settings
+\cite{Berestycki,Shamov,LacoinRhodesVargas}.
+
+Discrete approximations of GMC are also well developed. Rhodes and Vargas
+prove full-subcritical convergence for square-lattice zero-boundary DGFF
+approximations on bounded simply connected domains
+\cite[Theorem~5.12]{RhodesVargas}. Dello Schiavo, Herry, Kopfer, and Sturm
+study polyharmonic Gaussian fields on compact manifolds
+\cite{DelloSchiavo}: their full-subcritical theorem concerns a
+spectrally reduced semi-discrete Fourier approximation
+\cite[Theorem~5.3(iii)]{DelloSchiavo}, whereas their atomic results
+\cite[Theorem~5.5]{DelloSchiavo} use a narrower parameter range and, in one case, a
+geometric subsequence. In dimension two, their full range
+$|\gamma|<2$ applies to the spectrally reduced approximation; the atomic
+results cover $|\gamma|<\sqrt{2/e}$ for the original lattice measure and
+$|\gamma|<\sqrt2$ for a modified one. If $\Phi$ denotes our massive
+field and $Y=\sqrt{2\pi}\,\Phi$, then $t\Phi=\gamma Y$ with
+$\gamma=t/\sqrt{2\pi}$. Barashkov, Gunaratnam, and Hofstetter construct a
+multiscale coupling for periodic lattice $P(\phi)_2$ fields, prove
+convergence of the lattice Gibbs laws to the continuum law, and study
+their maxima~\cite[Proposition~5.6]{BGH}. Their work also proves uniform
+negative Besov moment estimates for lattice Wick powers and convergence
+and exponential integrability of the Wick interaction
+~\cite[Lemma~2.8 and Lemmas~5.8--5.9]{BGH}; we do not claim these
+Gibbs-limit and energy results as new. Our main result concerns the actual
+positive atomic GMC measure, jointly with the field and Wick energy under
+the lattice Gibbs laws,
+throughout the strict subcritical range and along the full grid sequence.
+The contribution here is this joint extension to the atomic GMC
+observable, with the stated massive nearest-neighbor normalization.
+
+Our object is the actual massive nearest-neighbor field on the periodic
+grid, with its zero mode retained and without a spectral correction. We
+prove convergence for every grid size, not only a selected refinement
+subsequence. The parameter $t$ is normalized so that the limiting
+covariance has logarithmic singularity $(2\pi)^{-1}\log(1/|x-y|)$ and the
+full strict subcritical range is $t^2<8\pi$. The main model-specific
+estimate is a uniform fractional moment for masses of small balls. It
+controls the ultraviolet scales, including the lattice-scale self
+contribution, and supplies uniform integrability of total masses.
+
+The same coupling also controls the Wick energy defining the stable Gibbs
+tilt. An $L^1$ convergence theorem for the normalized densities then
+transfers the Gaussian GMC limit to the actual interacting laws. In
+addition to the measure-valued theorem, we give joint convergence of the
+field and energy on negative Sobolev space and the finite Wick vectors.
+We also record the related holomorphic Wick hierarchy, whose Gaussian
+square-mean radius is sharp.
+
+The paper is organized around this distinction between a classical
+continuum object and a concrete lattice approximation. We first define
+the site measures, the symmetric Nyquist lift, and a common Gaussian
+coupling. We then establish the Wick-energy and Gibbs-density limits,
+prove the full-subcritical atomic GMC theorem, and explain how the sharp
+Sobolev Wick hierarchy fits into the same construction. All parameters
+remain at fixed positive period and mass.
+
+\section{The lattice measures and the common state space}\label{sec:setup}
+
+Throughout the article, fix $L,m>0$ and
+\[
+ \T=(\R/L\Z)^2,\qquad
+ P(t)=\sum_{j=0}^r a_jt^j,\qquad
+ r\ge2,\quad r\text{ even},\quad a_r>0.
+\]
+All lower coefficients are arbitrary real numbers. Constants may depend
+on $L,m,P$, and on a fixed Sobolev exponent. Every bound declared uniform
+in the mesh is independent of the lattice size.
+
+\subsection{The actual site Gaussian and its interaction}
+
+For a positive integer $N$, let $G_N=(\Z/N\Z)^2$ and $h=L/N$.
+The real site space is $\R^{G_N}$. Define the periodic lattice Laplacian by
+\[
+ (\Delta_h\phi)(x)=h^{-2}\sum_{i=1}^2
+  \bigl(\phi(x+e_i)+\phi(x-e_i)-2\phi(x)\bigr).
+\]
+Let $\mu_N$ be the centered Gaussian with precision
+$h^2(m^2-\Delta_h)$, where the matrix is taken in the site coordinate
+basis. Equivalently, its Lebesgue density is proportional to
+\[
+ \exp\left[-\frac{h^2}{2}\sum_{x\in G_N}
+                  \phi(x)(m^2-\Delta_h)\phi(x)\right].
+\]
+The positive mass makes this precision strictly positive definite.
+
+For $q\in G_N$, the discrete Fourier transform and its covariance are
+\begin{align}
+ \widehat\phi_N(q)&=N^{-2}\sum_{x\in G_N}\phi(x)e^{-2\pi i q\cdot x/N},
+       \label{eq:dft}\\
+ \lambda_N(q)&=m^2+4h^{-2}\sum_{i=1}^2\sin^2(\pi q_i/N),\notag\\
+ b_N(q)&=\frac{L^{-2}}{\lambda_N(q)}.\label{eq:bn}
+\end{align}
+Thus
+\[
+ \E_{\mu_N}\widehat\phi_N(q)\overline{\widehat\phi_N(q')}
+       =\ind_{q=q'}b_N(q),\qquad
+ c_N=\E_{\mu_N}\phi(x)^2=\sum_{q\in G_N}b_N(q).
+\]
+The normalization follows by diagonalizing the precision and using
+the discrete Parseval identity
+\[
+ \sum_x|\phi(x)|^2=N^2\sum_q|\widehat\phi_N(q)|^2.
+\]
+
+For $c\ge0$, define the Wick monomials by
+\begin{equation}\label{eq:wick}
+ e^{zt-cz^2/2}=\sum_{j\ge0}W_j(t;c)\frac{z^j}{j!},
+ \qquad :P(t):_c=\sum_{j=0}^r a_jW_j(t;c).
+\end{equation}
+In particular, $W_0=1$, $W_1=t$, $W_2=t^2-c$, and
+$W_4=t^4-6ct^2+3c^2$. The lattice energy and Gibbs measure are
+\begin{equation}\label{eq:sitegibbs}
+ V_N(\phi)=h^2\sum_{x\in G_N}:P(\phi(x)):\!_{c_N},
+ \qquad \nu_N=\frac{e^{-V_N}}{Z_N}\mu_N,
+ \qquad Z_N=\E_{\mu_N}e^{-V_N}.
+\end{equation}
+For every fixed $N$, the polynomial $:P(t):_{c_N}$ retains the positive
+leading coefficient and even degree of $P$. It is bounded below on
+$\R$, so $V_N$ is bounded below and $0<Z_N<\infty$.
+
+\subsection{The Fourier Hilbert carrier and the Nyquist lift}
+
+Write $e_k(x)=e^{2\pi i k\cdot x/L}$ for $k\in\Z^2$. For a smooth
+function, use the coefficient convention
+$\widehat u(k)=L^{-2}\int_{\T}u(x)\overline{e_k(x)}\,dx$.
+For $s>0$, let $\Hs$ be the real Hilbert space of coefficient families
+satisfying
+\begin{equation}\label{eq:carrier}
+ \widehat u(-k)=\overline{\widehat u(k)},\qquad
+ \norm{u}_{\Hs}^2=\sum_{k\in\Z^2}(1+|k|^2)^{-s}|\widehat u(k)|^2<\infty,
+ \quad |k|^2=k_1^2+k_2^2.
+\end{equation}
+These families define real distributions by pairing with rapidly
+decaying Fourier coefficients of smooth functions. For fixed $L$, the
+norm in~\eqref{eq:carrier} is equivalent to the usual Sobolev norm on
+$\T$. In particular, $\Hs$ is separable and complete.
+
+The symmetric closed Nyquist box and the residue multiplicity are
+\[
+ B_N=\{k\in\Z^2:2|k_i|\le N\text{ for }i=1,2\},\qquad
+ M_N(q)=\#\{k\in B_N:[k]=q\}.
+\]
+Define the continuous, band-limited lift by
+\begin{equation}\label{eq:lift}
+ I_N\phi=\sum_{k\in B_N}
+       \frac{\widehat\phi_N([k])}{M_N([k])}e_k.
+\end{equation}
+For odd $N$, every residue has a unique representative in $B_N$.
+For even $N$, the multiplicity is two on a single boundary direction
+and four at a boundary corner. Conjugation of coefficients and symmetry
+of $B_N$ show that $I_N\phi$ is real-valued. At a site $hx$,
+all representatives of the same residue have the same exponential.
+Their shares sum to one, giving
+\begin{equation}\label{eq:samples}
+ (I_N\phi)(hx)=\phi(x).
+\end{equation}
+For each $N$, the map $I_N:\R^{G_N}\to\Hs$ is continuous.
+
+\subsection{The massive field and the continuum interaction}
+
+Let $X$ be the real massive Gaussian Fourier field with
+\begin{equation}\label{eq:continuumcov}
+ \E\widehat X(k)\overline{\widehat X(\ell)}
+   =\ind_{k=\ell}b(k),\qquad
+ b(k)=\frac{L^{-2}}{m^2+(2\pi/L)^2|k|^2}.
+\end{equation}
+Its law on $\Hs$ is denoted by $\mu$. The construction and the
+integrability of its Hilbert norm are given in
+Section~\ref{sec:coupling}. For integers $R\ge1$, put
+\begin{equation}\label{eq:spectralenergy}
+ X_R=\sum_{|k|_\infty\le R}\widehat X(k)e_k,
+ \qquad c_R=\sum_{|k|_\infty\le R}b(k),
+ \qquad V_R=\int_{\T}:P(X_R(x)):\!_{c_R}\,dx.
+\end{equation}
+The sequence $V_R$ will be shown to converge in Gaussian $L^2$ to a
+finite random variable $V$. It has a Borel version as a functional of
+$X$. Define
+\begin{equation}\label{eq:continuumgibbs}
+ \int f\,d\nu=\frac{\E[f(X)e^{-V}]}{Z},\qquad Z=\E e^{-V}.
+\end{equation}
+The finiteness and positivity of $Z$ follow from the estimates below.
+
+\begin{theorem}\label{thm:main}
+For every $L,m>0$, every polynomial $P$ as above, and every $s>0$,
+the spectral energies~\eqref{eq:spectralenergy} converge in Gaussian
+$L^2$ to a Borel energy $V$. The measure~\eqref{eq:continuumgibbs}
+is a probability measure on $\Hs$, and
+\[
+ Z_N\longrightarrow Z\in(0,\infty),\qquad
+ (I_N)_*\nu_N\ \Longrightarrow\ \nu
+       \quad\text{on }\Hs\quad (N\to\infty).
+\]
+The convergence holds along all positive lattice sizes. In a common
+Gaussian coupling one also has
+\[
+ \E\norm{I_N\phi_N-X}_{\Hs}^2\longrightarrow0,\qquad
+ \norm{V_N(\phi_N)-V}_{L^2}\longrightarrow0,
+ \qquad \norm{e^{-V_N(\phi_N)}-e^{-V}}_{L^1}\longrightarrow0.
+\]
+For every finite $q>0$, $\sup_N\E_{\mu_N}e^{-qV_N}<\infty$.
+\end{theorem}
+
+\section{A common Gaussian coupling}\label{sec:coupling}
+
+Choose one representative of each pair $\{k,-k\}$ of nonzero integer
+frequencies. A definite choice takes the first nonzero coordinate
+positive. On a single countable product of standard real Gaussian
+spaces, let $g_0$ be real standard Gaussian and set
+\[
+ \xi_0=g_0,\qquad \xi_k=(g_k+i\widetilde g_k)/\sqrt2,
+ \qquad \xi_{-k}=\overline{\xi_k}
+\]
+for the chosen representatives, using independent real normals.
+Set $\widehat X(k)=\sqrt{b(k)}\xi_k$. The summability
+\begin{equation}\label{eq:summable}
+ \sum_{k\in\Z^2}(1+|k|^2)^{-s}b(k)
+       \le C\sum_{k\in\Z^2}(1+|k|^2)^{-s-1}<\infty
+\end{equation}
+follows by counting square shells, each with $O(n)$ points. Tonelli's
+theorem constructs an $\Hs$-valued version of $X$ with finite second
+moment.
+
+For the lattice field, share these variables on a growing symmetric
+box strictly inside the Nyquist boundary. Scale each shared mode by
+$\sqrt{b_N([k])}$. The remaining residue conjugacy blocks use additional
+independent normals indexed by $N$ and the block. A non-self-opposite
+residue pair uses a complex normal of variance one and its conjugate.
+A self-opposite residue uses a real standard normal. Inverse discrete
+Fourier transformation defines a real site field $\phi_N$.
+
+This construction gives exactly $\Law(\phi_N)=\mu_N$. To see this,
+diagonalize the site covariance in discrete Fourier coordinates.
+Distinct conjugacy blocks are uncorrelated. Joint Gaussianity makes
+them independent. Within a non-self-opposite block, the real and
+imaginary coordinates have variance $b_N(q)/2$ and zero covariance.
+Within a self-opposite block, the Fourier coefficient is real with
+variance $b_N(q)$. These are precisely the blocks of the sampler.
+Fourier inversion then identifies the full site marginal.
+
+\begin{proposition}\label{prop:gaussian}
+The coupling above can be chosen so that every fixed frequency is
+eventually shared and
+\[
+ \E\norm{I_N\phi_N-X}_{\Hs}^2\longrightarrow0
+       \qquad\text{for every }s>0.
+\]
+\end{proposition}
+\begin{proof}
+For $|t|\le\pi/2$, $|\sin t|\ge2|t|/\pi$. Applied to signed Nyquist
+representatives, this gives
+\begin{equation}\label{eq:chord}
+ b_N([k])\le\frac{C}{1+|k|^2},\qquad k\in B_N.
+\end{equation}
+Every share in~\eqref{eq:lift} is at most one. Extend lifted
+coefficients by zero outside $B_N$. Their second moments are bounded
+by the right side of~\eqref{eq:chord}. The same bound holds for $b(k)$.
+For a fixed $k$, eventually the frequency is strictly interior and
+shared, and its coefficient error has second moment
+\[
+ \E\abs{\widehat{I_N\phi_N}(k)-\widehat X(k)}^2
+       =\bigl(\sqrt{b_N([k])}-\sqrt{b(k)}\bigr)^2\longrightarrow0.
+\]
+The sine quotient converges to its continuum value. Tonelli expresses
+the expected squared Hilbert error as the sum of its weighted
+coordinate errors. They are dominated by
+$C(1+|k|^2)^{-s-1}$, which is summable
+by~\eqref{eq:summable}. Dominated convergence proves the claim.
+\end{proof}
+\section{Wick energies and finite-group convolution}\label{sec:energies}
+
+The energy comparison must retain the arithmetic of the actual grid.
+We use counting convolution on the dual group $G_N=(\mathbb Z/N\mathbb Z)^2$.
+All constants below may depend on $L$, the mass and the polynomial, but
+are independent of $N$ and the truncation radius.
+
+\begin{lemma}[Wick covariance]\label{lem:wickcov}
+Let $U,V$ be jointly centred real Gaussian variables, with variances
+$c,d$ and covariance $a$. Then
+\[
+ \E[W_j(U;c)W_\ell(V;d)]=\ind_{j=\ell}\,j!a^j.
+\]
+\end{lemma}
+\begin{proof}
+The expectation of the product of the two generating functions
+in~\eqref{eq:wick} is $\exp(at u)$. Comparing derivatives at the origin
+gives the formula. Gaussian exponential integrability justifies these
+finite differentiations.
+\end{proof}
+
+For $N>4R$, let $\phi_{N,R}$ retain the signed Fourier frequencies
+$|k|_\infty\le R$ of $\phi_N$. For $N\le4R$, put
+$\phi_{N,R}=\phi_N$. Write $c_{N,R}=\E\phi_{N,R}(x)^2$ and set
+\[
+ V_{N,R}=h^2\sum_x\sum_{j=0}^r a_jW_j(\phi_{N,R}(x);c_{N,R}).
+\]
+The retained set is symmetric, so the field is real. Denote its
+covariance coefficients on $G_N$ by $b_{N,R}$. They satisfy
+$0\le b_{N,R}\le b_N$.
+
+\begin{proposition}[Uniform energy truncation]\label{prop:cutoff}
+There is $C<\infty$ such that, for all integer $R\ge1$,
+\[
+ \sup_N\norm{V_N-V_{N,R}}_{L^2(\Prob)}
+       \le C(R+1)^{-1/r}.
+\]
+The corresponding continuum energies satisfy the same bound for the
+removal of frequencies above $R$.
+\end{proposition}
+\begin{proof}
+Put $A_{j,N}=h^2\sum_xW_j(\phi_N(x);c_N)$ and define $A_{j,N,R}$
+likewise. The coarse field is a Gaussian orthogonal projection.
+Consequently its covariance with the full field equals its own
+covariance. Lemma~\ref{lem:wickcov} and finite Fourier orthogonality give
+\begin{equation}\label{eq:energyconvolution}
+ \norm{A_{j,N}-A_{j,N,R}}_2^2
+   =j!L^4\bigl[b_N^{*j}(0)-b_{N,R}^{*j}(0)\bigr].
+\end{equation}
+The terms of degrees zero and one have zero difference. Different
+degrees are orthogonal in $L^2(\Prob)$.
+
+For $j\ge2$, set $u=j/(j-1)$. Using signed representatives and
+\eqref{eq:chord}, shell counting in two dimensions yields
+\[
+ \norm{b_N}_{\ell^u(G_N)}\le C_j,\qquad
+ \norm{b_N-b_{N,R}}_{\ell^u(G_N)}
+                  \le C_j(R+1)^{-2/j}.
+\]
+Indeed, the $u$th power of the second norm is bounded by
+$C\sum_{n>R}n^{1-2u}\le C(R+1)^{2-2u}$. If $N\le4R$ the
+difference vanishes. Telescoping the convolution difference produces
+$j$ terms, each with one tail factor and $j-1$ full or coarse factors.
+Young's inequality bounds each term at zero by the product of the
+$j$ indicated $\ell^u$ norms. After $\ell$ factors, the reciprocal
+output exponent is $1-\ell/j$, ending at zero after $j$ factors.
+Thus the bracket in~\eqref{eq:energyconvolution} is at most
+$C_j(R+1)^{-2/j}$. Taking square roots and summing the finitely many
+degrees proves the assertion. The argument on $\mathbb Z^2$, with
+$b(k)$ in place of $b_N$, proves the continuum statement.
+\end{proof}
+
+\begin{proposition}[Common-noise energy limit]\label{prop:energy}
+The continuum energies $V_R$ converge in $L^2(\Prob)$ to a finite
+random variable $V$, and $V_N\to V$ in $L^2(\Prob)$. A Borel version
+of $V$ is a function of the continuum field $X$.
+\end{proposition}
+\begin{proof}
+The continuum part of Proposition~\ref{prop:cutoff} makes $V_R$
+Cauchy in $L^2$. Fix $R$. For sufficiently large $N$, every frequency
+of the coarse field is shared with the continuum noise. Each of its
+finitely many coefficients converges in every finite Gaussian moment.
+Its variance also converges. In an integrated monomial of degree at
+most $r$, a sum of frequencies of size at most $R$ has each coordinate
+bounded by $rR$. Once $N>rR$, the condition that this sum is zero
+modulo $N$ is equivalent to equality to zero in $\mathbb Z^2$.
+Therefore the discrete coarse energy converges to $V_R$ in $L^2$.
+The triangle inequality gives
+\[
+ \limsup_{N\to\infty}\norm{V_N-V}_2
+ \le C(R+1)^{-1/r}+\norm{V_R-V}_2,
+\]
+which tends to zero.
+
+Each $V_R$ is a polynomial of finitely many continuous Fourier
+coordinate maps on $\Hs$. Choose an almost surely convergent
+subsequence of $V_R$. Its convergence set is Borel. Taking the limit
+there and assigning zero elsewhere produces the required Borel
+functional of $X$.
+\end{proof}
+
+Formula~\eqref{eq:energyconvolution} includes every congruence among
+the lattice frequencies, including the Nyquist faces. Its uniform
+tail bound controls these contributions before a fixed truncation is
+identified with the continuum energy. This ordering also preserves
+the site definition of the interaction throughout the argument.
+
+\subsection{Joint convergence of Wick powers}
+\label{sec:wickpowers}
+
+The common coupling controls Wick powers in the distribution topology;
+no continuity of pointwise polynomial evaluation on the negative-order
+Sobolev space is used. For each $j\geq0$, set
+\[
+  \mathcal W_{j,N}:=I_N\bigl[W_j(\phi_N;c_N)\bigr],
+\]
+where the Wick polynomial is evaluated sitewise.
+For $j\geq1$, let $\mathcal W_j$ be the $L^2(\Prob;\Hs)$ limit of
+the continuum spectral Wick cutoffs.
+
+\begin{theorem}[Joint Wick-power convergence]
+\label{thm:wickpowers}
+For each finite $K$ and every $s>0$, under the actual lattice Gibbs
+measures and the continuum Gibbs measure defined in
+Theorem~\ref{thm:main},
+\[
+ \Law_{\nu_N}\bigl((\mathcal W_{j,N})_{j=1}^K\bigr)
+   \Longrightarrow
+ \Law_{\nu}\bigl((\mathcal W_j)_{j=1}^K\bigr)
+ \quad\text{on }(\Hs)^K.
+\]
+In particular, this is convergence for the site-defined lattice Wick
+polynomials followed by the symmetric equal-share Nyquist lift; it does
+not use exact Nyquist interpolation.
+\end{theorem}
+
+\begin{proof}
+We first work under the common Gaussian reference coupling. Let
+$b_{N,R}$ be $b_N$ restricted to signed frequencies
+$|q|_\infty\leq R$ when $N>4R$, and let $b_{N,R}=b_N$ otherwise.
+The sine chord estimate~\eqref{eq:chord} and square-shell counting imply,
+for each $u>1$,
+\begin{equation}\label{eq:wick-multiplier-tail}
+ \sup_N\norm{b_N}_{\ell^u(G_N)}<\infty,\qquad
+ \norm{b_N-b_{N,R}}_{\ell^u(G_N)}
+       \leq C_u(R+1)^{2/u-2}.
+\end{equation}
+The same estimates hold for $b$ and its sharp truncation on $\Z^2$.
+
+Fix $j\geq2$. Choose $u>1$ close enough to one that
+$\beta=j/u-(j-1)\in(0,1)$, and put $p=1/\beta$ and
+$p'=p/(p-1)$. Since $p'\to\infty$ as $u\downarrow1$, we may also
+require $sp'>1$. Repeated Young inequalities for counting convolution,
+with reciprocal intermediate exponents $\ell/u-(\ell-1)$, give
+\begin{align}
+ \norm{b_N^{*j}}_{\ell^p(G_N)}&\leq C_{j,u},\\
+ \norm{b_N^{*j}-b_{N,R}^{*j}}_{\ell^p(G_N)}
+       &\leq C_{j,u}(R+1)^{2/u-2}.
+ \label{eq:wick-convolution-tail}
+\end{align}
+For clarity, the finite-group Young inequality used here follows directly
+from three-factor Holder. Let $f,g:G\to[0,\infty)$ on a finite group and
+let $1<a,b<q$ satisfy $a^{-1}+b^{-1}=1+q^{-1}$. For fixed $x$, factor
+each summand of $(f*g)(x)$ as
+\[
+ f(y)g(x-y)=
+ \bigl(f(y)^{a/q}g(x-y)^{b/q}\bigr)
+ f(y)^{1-a/q}g(x-y)^{1-b/q}.
+\]
+Holder with reciprocal exponents $q^{-1}$, $a^{-1}-q^{-1}$, and
+$b^{-1}-q^{-1}$ gives
+\[
+ (f*g)(x)^q\leq
+ \Bigl(\sum_y f(y)^a g(x-y)^b\Bigr)
+ \Bigl(\sum_y f(y)^a\Bigr)^{q/a-1}
+ \Bigl(\sum_y g(x-y)^b\Bigr)^{q/b-1}.
+\]
+Summing over $x$ and changing variables from $(x,y)$ to $(y,x-y)$ yields
+\[
+ \sum_x(f*g)(x)^q\leq
+ \Bigl(\sum_y f(y)^a\Bigr)^{q/a}
+ \Bigl(\sum_y g(y)^b\Bigr)^{q/b},
+\]
+which is Young's inequality for counting convolution. All exponents are
+positive: $a,b<q$ follows from $a,b>1$ and the reciprocal-exponent
+identity. Apply this estimate successively with reciprocal exponents
+$p_\ell^{-1}=\ell/u-(\ell-1)$; the identity
+$p_\ell^{-1}+u^{-1}=1+p_{\ell+1}^{-1}$ is exactly its hypothesis.
+For the cutoff difference, use
+\[
+ b_N^{*j}-b_{N,R}^{*j}=
+ \sum_{\ell=0}^{j-1}
+ b_N^{*\ell}*(b_N-b_{N,R})*b_{N,R}^{*(j-1-\ell)}.
+\]
+Each term has one tail factor and $j-1$ uniformly bounded factors, so
+the same iterated Young estimate proves~\eqref{eq:wick-convolution-tail}
+with constants independent of the size of $G_N$. On $\Z^2$, first apply
+the finite-support result to truncations and then use monotone convergence.
+
+Write $\mathcal W_{j,N,R}$ for the lift of
+$W_j(\phi_{N,R};c_{N,R})$. By Lemma~\ref{lem:wickcov}, the covariance
+of the full and coarse fields is the coarse covariance, so discrete
+Fourier orthogonality yields
+\[
+ \E\abs{\widehat{\mathcal W_{j,N}-\mathcal W_{j,N,R}}(q)}^2
+   =j!\,(b_N^{*j}-b_{N,R}^{*j})(q),
+\]
+where convolution and the frequency constraint are taken modulo $N$.
+On every symmetric Nyquist fiber, all representatives have the same
+absolute frequency and share the residue coefficient equally. The sum
+of squared shares is the reciprocal of the fiber cardinality, at most
+one. Therefore
+\begin{align*}
+ \E\norm{\mathcal W_{j,N}-\mathcal W_{j,N,R}}_{\Hs}^2
+ &\leq j!\sum_{q\in G_N}(1+|q^\circ|^2)^{-s}
+             (b_N^{*j}-b_{N,R}^{*j})(q)\\
+ &\leq C_{j,s}(R+1)^{2/u-2},
+\end{align*}
+by Hölder's inequality,~\eqref{eq:wick-convolution-tail}, and
+$\sum_{q\in\Z^2}(1+|q|^2)^{-sp'}<\infty$. The identical argument on
+$\Z^2$ proves that the continuum spectral Wick powers are Cauchy in
+$L^2(\Prob;\Hs)$. The displayed error tends to zero uniformly in $N$.
+
+For fixed $R$, once $N>4jR$, every frequency sum arising in the degree
+$j$ polynomial stays inside the Nyquist box and has no modular alias.
+The finitely many shared Gaussian coordinates and the coarse Wick
+variance converge to their continuum values. Hence
+$\mathcal W_{j,N,R}\to W_j(X_R;c_R)$ in $L^2(\Prob;\Hs)$. Combining
+this with the two uniform cutoff estimates proves
+$\mathcal W_{j,N}\to\mathcal W_j$ in $L^2(\Prob;\Hs)$. The case
+$j=1$ is Proposition~\ref{prop:gaussian}; summing the component errors
+gives convergence in $L^2(\Prob;(\Hs)^K)$.
+
+Finally, put $D_N=e^{-V_N}$ and $D=e^{-V}$. Theorem~\ref{thm:main}
+gives $D_N\to D$ in $L^1(\Prob)$ and $Z_N\to Z>0$. For any bounded
+continuous $f:(\Hs)^K\to\R$, convergence in probability of the Wick
+vectors and integrability of $D$ imply
+\[
+ \E[D_N f((\mathcal W_{j,N})_{j=1}^K)]
+       \longrightarrow
+ \E[D f((\mathcal W_j)_{j=1}^K)].
+\]
+Indeed, split off the term bounded by
+$\norm{f}_\infty\E|D_N-D|$; the remaining term tends to zero by
+truncating $D$ and using bounded convergence in probability. Division
+by the partition functions proves the asserted weak convergence for
+the tilted laws. Their identification with the actual site Gibbs laws
+is the sampler and pushforward identity of Theorem~\ref{thm:main}.
+\end{proof}
+
+\section{Gaussian polynomial moments}\label{sec:moments}
+
+We give a finite-dimensional estimate with explicit dependence on
+the degree. Retaining the number of pairs in the Wick expansion gives
+the half-degree growth in the moment order.
+
+\begin{proposition}\label{prop:moments}
+Let $F$ be a real polynomial of total degree at most $r$ on standard
+Gaussian space of any finite dimension. For every real $p\ge2$,
+\begin{equation}\label{eq:moments}
+ \norm F_p\le C_r p^{r/2}\norm F_2,
+ \qquad C_r=\left(1+\sum_{j=1}^r\frac{(2j)^j}{j!}\right)^{1/2}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $H_n(t)=W_n(t;1)$ and $H_\alpha(g)=\prod_iH_{\alpha_i}(g_i)$.
+Expand $F=\sum_{j=0}^rF_j$ in homogeneous Hermite degrees,
+\[
+ F_j=\sum_{|\alpha|=j}c_\alpha H_\alpha,
+ \qquad \norm{F_j}_2^2=\sum_{|\alpha|=j}\alpha!c_\alpha^2.
+\]
+For an ordered tuple $a\in\{1,\ldots,D\}^j$, let $\alpha(a)$ record
+its multiplicities. Define
+\[
+ f_j(a)=\frac{\alpha(a)!}{j!}c_{\alpha(a)}.
+\]
+Then
+\begin{equation}\label{eq:tensornorm}
+ F_j=\sum_a f_j(a)H_{\alpha(a)}(g),\qquad
+ j!\norm{f_j}_{\mathrm{HS}}^2=\norm{F_j}_2^2.
+\end{equation}
+
+We first record a contraction bound. Give every vertex of a finite
+loop-free multigraph a tensor whose slots are indexed by its incident
+edges. Sum the product of the tensors over all edge indices. The
+absolute value of this scalar is bounded by the product of the
+Hilbert--Schmidt norms of the tensors. To see this, merge two adjacent
+vertices while contracting all their common edges. If $w$ denotes
+the common indices and $u,v$ the remaining indices, the new tensor is
+$C(u,v)=\sum_w A(u,w)B(v,w)$. Cauchy--Schwarz gives
+\[
+ \sum_{u,v}|C(u,v)|^2
+       \le\Bigl(\sum_{u,w}|A(u,w)|^2\Bigr)
+          \Bigl(\sum_{v,w}|B(v,w)|^2\Bigr).
+\]
+The merged graph remains loop-free. Repetition handles each connected
+component, including isolated scalar vertices.
+
+For even $q$, the joint generating identity
+\[
+ \E\prod_{b=1}^q
+    \exp(\langle t_b,g\rangle-|t_b|^2/2)
+       =\exp\Bigl(\sum_{b<c}\langle t_b,t_c\rangle\Bigr)
+\]
+expresses $\E F_j^q$ as a sum over pairings of $qj$ slots, with
+each pair joining distinct Hermite blocks. For each pairing the
+preceding contraction bound gives $\norm{f_j}_{\mathrm{HS}}^q$.
+There are at most $(qj-1)!!\le(qj)^{qj/2}$ pairings. For $j\ge1$,
+\[
+ \norm{F_j}_q
+   \le\frac{(qj)^{j/2}}{\sqrt{j!}}\norm{F_j}_2.
+\]
+The generating identity can be differentiated under the Gaussian
+integral because polynomials times bounded-parameter Gaussian
+exponentials are integrable.
+
+For real $p\ge2$, take its least even majorant $q\le2p$ and use
+monotonicity of probability-space norms. Put $b_0=1$ and
+$b_j=(2j)^{j/2}/\sqrt{j!}$ for $j\ge1$. Then
+$\norm{F_j}_p\le b_j p^{j/2}\norm{F_j}_2$, including $j=0$.
+The triangle inequality, Cauchy--Schwarz, and orthogonality give
+\[
+ \norm F_p\le\sum_{j=0}^r b_jp^{j/2}\norm{F_j}_2
+ \le\left(\sum_{j=0}^r b_j^2p^j\right)^{1/2}
+       \left(\sum_{j=0}^r\norm{F_j}_2^2\right)^{1/2}
+ \le C_rp^{r/2}\norm F_2.
+\]
+The zero-dimensional Gaussian space consists only of constants and
+obeys the estimate directly.
+\end{proof}
+
+Both lattice energies in Proposition~\ref{prop:cutoff} are
+polynomials of degree at most $r$ in one finite vector of independent
+standard real Gaussian variables. This description includes real
+self-opposite Fourier blocks. Combining the two propositions gives
+\begin{equation}\label{eq:lpenergy}
+ \sup_N\norm{V_N-V_{N,R}}_p
+        \le Cp^{r/2}(R+1)^{-1/r},\qquad p\ge2.
+\end{equation}
+The exponent $r/2$ improves the coarser $r$-power growth obtained by
+using only a generic degree-$r$ moment estimate. The argument above is
+self-contained and gives an explicit degree-dependent constant; it does
+not claim the sharper classical Nelson constant $(p-1)^{r/2}$ for a
+general polynomial containing several chaos orders.
+
+\section{Stability and exponential integrability}\label{sec:nelson}
+
+The negative part of a Wick polynomial grows with its reference
+variance. A coarse field makes that dependence explicit while leaving
+a small error in every finite moment.
+
+\begin{lemma}[Coarse stability]\label{lem:stability}
+Uniformly in $N,R\ge1$,
+\[
+ c_{N,R}\le C\log(2+R),\qquad
+ V_{N,R}\ge-C[\log(2+R)]^{r/2}.
+\]
+\end{lemma}
+\begin{proof}
+The covariance estimate~\eqref{eq:chord} and two-dimensional shell
+counting bound the retained variance by $C\log(2+R)$. When $N\le4R$,
+the full field has the same bound.
+
+For $c\ge0$, the generating function gives
+\[
+ W_j(t;c)=\sum_{\ell=0}^{\lfloor j/2\rfloor}
+  \frac{j!(-c)^\ell t^{j-2\ell}}
+       {2^\ell\ell!(j-2\ell)!}.
+\]
+Set $A=\sqrt{1+c}$ and $t=Ay$. After division by $A^r$, every
+coefficient of $\sum_j a_jW_j(Ay;c)$ is bounded uniformly in $c$,
+since $c^\ell A^{j-2\ell-r}\le1$. Its leading coefficient is the
+fixed positive number $a_r$, and $r$ is even. Absorbing each lower
+power into a small multiple of $|y|^r$ proves a uniform lower bound.
+Thus $\sum_j a_jW_j(t;c)\ge-C(1+c)^{r/2}$. Sum over the sites
+with weights $h^2$, whose total is $L^2$.
+\end{proof}
+
+\begin{remark}
+For the pure quartic interaction, $W_4(t;c)=t^4-6ct^2+3c^2$
+has minimum $-6c^2$. A constant site configuration attains this
+minimum simultaneously at every site. The full lattice energy
+therefore has minimum $-6L^2c_N^2$. The variance $c_N$ grows
+logarithmically with $N$, as follows from the upper sine bound and
+shell counting over interior frequencies. The probabilistic estimate
+below controls the weight of configurations near these growing
+negative minima.
+\end{remark}
+
+\begin{proposition}[Nelson-type lower tail]\label{prop:nelson}
+There are $c,\theta>0$ and $t_0<\infty$ such that
+\begin{equation}\label{eq:tail}
+ \sup_N\Prob(V_N\le-t)
+       \le\exp\!\left[-ct^{2/r}\exp(\theta t^{2/r})\right]
+                      \qquad(t\ge t_0).
+\end{equation}
+In particular, for every $q>0$,
+\begin{equation}\label{eq:expbound}
+ \sup_N\E e^{-qV_N}<\infty.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $u=t^{2/r}$. Choose $\varepsilon>0$ sufficiently small and put
+$R=\lfloor\exp(\varepsilon u)\rfloor$. If the constant in
+Lemma~\ref{lem:stability} is $A$, take
+$A(2\varepsilon)^{r/2}\le1/2$.
+Since $\log(2+R)\le\varepsilon u+\log3\le2\varepsilon u$
+for sufficiently large $u$, the lemma gives $V_{N,R}\ge-t/2$,
+uniformly in $N$. Thus $V_N\le-t$ implies
+$|V_N-V_{N,R}|\ge t/2$. Choose
+\[
+ 0<\theta<\frac{2\varepsilon}{r^2},\qquad
+ \delta=\frac{\varepsilon}{r}-\frac r2\theta>0,
+ \qquad p=\lfloor\exp(\theta u)\rfloor.
+\]
+Enlarge the constant $C$ in \eqref{eq:lpenergy} so that $C\ge1$.
+For large $t$ we have $p\ge2$. Markov's inequality and
+\eqref{eq:lpenergy} imply
+\[
+ \Prob(V_N\le-t)
+   \le\left(\frac{2Cp^{r/2}(R+1)^{-1/r}}{t}\right)^p.
+\]
+The logarithm of the right side is bounded by
+\[
+ p\left[\log(2C)+\frac r2\log p-\log t
+                   -\frac{\varepsilon}{r}u\right]
+ \le p[\log(2C)-\log t-\delta u].
+\]
+For large $t$, the bracket is at most $-\delta u/2$ and
+$p\ge\exp(\theta u)/2$. This proves~\eqref{eq:tail} with
+$c=\delta/4$. All estimates include meshes with $N\le4R$;
+in that case the coarse field equals the full field and the error
+vanishes, so the lower-tail event is empty at these thresholds.
+
+Writing $V_N^-=\max(-V_N,0)$, Tonelli gives
+\[
+ \E e^{-qV_N}\le\E e^{qV_N^-}
+   =1+q\int_0^\infty e^{qt}\Prob(V_N^->t)\,dt.
+\]
+The bound~\eqref{eq:tail} makes this integral uniformly finite for
+every fixed $q$.
+\end{proof}
+
+\section{Passage to the interacting law}\label{sec:tilt}
+
+The remaining step is a general change-of-measure principle. It is
+useful to keep its hypotheses separate from their Gaussian proof.
+
+\begin{proposition}[Coupled Gibbs convergence]\label{prop:tilt}
+Let $E$ be a separable metric space. On a common probability space,
+suppose $Y_N\to Y$ and $U_N\to U$ in probability, where the energies
+are finite real random variables. Assume
+$\sup_N\E e^{-qU_N}<\infty$ for some $q>1$. Then
+\[
+ 0<Z:=\E e^{-U}<\infty,\quad
+ Z_N:=\E e^{-U_N}\longrightarrow Z,\quad
+ \norm{Z_N^{-1}e^{-U_N}-Z^{-1}e^{-U}}_1\longrightarrow0.
+\]
+The laws of $Y_N$ under the normalized weights $Z_N^{-1}e^{-U_N}$
+converge weakly to the law of $Y$ under $Z^{-1}e^{-U}$.
+\end{proposition}
+\begin{proof}
+The weights converge in probability by continuity of the exponential.
+Their uniform $L^q$ bound gives uniform integrability. Fatou along an
+almost surely convergent subsequence shows that $e^{-U}\in L^q$.
+Uniform integrability and convergence in probability give convergence
+in $L^1$, hence convergence of the normalizing constants. Since
+$e^{-U}>0$ almost surely, $Z>0$. The triangle inequality now gives
+the asserted convergence of normalized weights.
+
+For bounded continuous $f$, write these weights as $w_N,w$. Then
+\[
+ |\E[f(Y_N)w_N]-\E[f(Y)w]|
+ \le\norm f_\infty\norm{w_N-w}_1
+       +\E[|f(Y_N)-f(Y)|w].
+\]
+The last term tends to zero. Indeed, on $w\le M$ it is bounded by
+$M\E|f(Y_N)-f(Y)|$, which tends to zero by boundedness and convergence
+in probability. On $w>M$, it is bounded by
+$2\norm f_\infty\E[w\ind_{w>M}]$, which tends to zero as $M\to\infty$.
+This proves weak convergence.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Use the common Fourier coupling of Proposition~\ref{prop:gaussian}.
+Proposition~\ref{prop:energy} gives $V_N\to V$ in $L^2$.
+Proposition~\ref{prop:nelson} provides the exponential bound, in
+particular with $q=2$. Apply Proposition~\ref{prop:tilt} to
+$Y_N=I_N\phi_N$, $Y=X$, $U_N=V_N$, $U=V$ on the separable Hilbert
+space $\Hs$.
+
+The sampler has exactly the lattice Gaussian law established in
+Section~\ref{sec:coupling}. Therefore, for every bounded continuous
+$f$ on $\Hs$,
+\[
+ \int f\,d((I_N)_*\nu_N)
+      =Z_N^{-1}\E[f(I_N\phi_N)e^{-V_N}].
+\]
+The limit is $Z^{-1}\E[f(X)e^{-V}]$, the continuum Gibbs law in
+\eqref{eq:continuumgibbs}. Every comparison was for the full sequence
+$N\to\infty$, including both parity classes. Fatou applied to the
+bounds for arbitrary $q$ proves the continuum exponential moments
+stated in the theorem.
+\end{proof}
+
+The normalized weights converge in total variation on the common
+noise space. The fields themselves vary with $N$, and the bounded
+continuous test argument above transports this information to weak
+convergence on the Sobolev carrier.
+
+\section{The full-subcritical atomic GMC limit}
+
+For real $t$ define the actual site Wick exponential and its positive
+atomic measure by
+\[
+ W_{N,t}(x)=\exp\left(t\phi_N(x)-\frac{t^2c_N}{2}\right),
+ \qquad M_N^t=h^2\sum_{x\in G_N}W_{N,t}(x)\,\delta_{hx}.
+\]
+Let $C_N(hx)=\E[\phi_N(hx)\phi_N(0)]$ and let $C$ be the covariance
+kernel of $X$. The normalization in~\eqref{eq:continuumcov} gives
+\[
+ C(y)=\frac{1}{2\pi}\log\frac1{|y|}+O(1)\quad(y\to0),
+ \qquad \beta=\frac{t^2}{2\pi}.
+\]
+The classical strict subcritical condition is therefore $\beta<4$.
+
+\begin{theorem}[Actual atomic chaos and Gibbs transfer]
+\label{thm:gmc}
+Fix $L,m>0$, a stable even-degree polynomial $P$ as in
+Section~\ref{sec:setup}, and $t\in\mathbb R$ with $t^2<8\pi$. On the
+common Gaussian coupling of Section~\ref{sec:coupling}, the measures
+$M_N^t$ converge in probability, for the weak topology of finite
+positive measures on $\T$, to the massive Gaussian multiplicative chaos
+$M^t$ associated with $tX$ and normalized by $\E M^t(dx)=dx$. For every
+$f\in C(\T)$,
+\[
+ \int f\,dM_N^t\longrightarrow\int f\,dM^t
+ \quad\text{in }L^1(\Prob).
+\]
+Under the actual lattice Gibbs laws, jointly,
+\[
+ \Law_{\nu_N}(M_N^t,I_N\phi_N,V_N)
+ \Longrightarrow
+ \Law_{\nu}(M^t,X,V)
+\]
+in $\mathcal M_+(\T)\times H^{-s}(\T)\times\mathbb R$ for every
+$s>0$. Moreover, for $t\ne0$ and
+$1<q<\min\{2,8\pi/t^2\}$, the total masses have uniformly bounded
+$q$-moments under both the Gaussian and Gibbs laws.
+\end{theorem}
+
+\begin{proof}
+We give the covariance and moment estimates that verify the approximation
+hypotheses for the actual lattice fields. Write $a=h=L/N$ and
+$d(y)=\operatorname{dist}_{\T}(y,0)$. Uniformly for small $a$ and
+$d(y)\le 2r_0$, with a fixed $r_0>0$,
+\begin{equation}\label{eq:gmc-local-cov}
+ C_N(y)=\frac{1}{2\pi}\log\frac{1}{d(y)+a}+O(1).
+\end{equation}
+Away from zero $C_N$ is uniformly bounded, and $C_N\ge0$ by its
+periodic random-walk heat representation. To obtain~\eqref{eq:gmc-local-cov},
+compare the discrete Fourier multiplier with the continuum covariance
+smoothed at time $N^{-2}$. On centered residues the sine chord bound
+controls both denominators by $C(1+|k|^2)^{-1}$; Taylor expansion bounds
+the multiplier error by $CN^{-2}$. The nonzero aliases have a Gaussian
+factor and their total error is bounded uniformly in the displacement.
+The heat-kernel image formula then reduces the singular part to
+\[
+ \frac{1}{4\pi}\int_{N^{-2}}^1
+       \exp\left(-m^2v-\frac{d(y)^2}{4v}\right)\frac{dv}{v},
+\]
+whose difference from $(2\pi)^{-1}\log(1/(d(y)+N^{-1}))$ is bounded.
+
+Choose $0<\delta<1$ so that $\beta(1+\delta)<4$. For a lattice ball
+$B(x,r)$ with $a\le r\le r_0$, its area is at most $Cr^2$, and
+\eqref{eq:gmc-local-cov} implies that every pair of sites in the ball
+has covariance at least
+\[
+ v_r=\max\left\{0,\frac{1}{2\pi}\log\frac1r-C_0\right\}.
+\]
+Kahane's concave comparison, applied to the Wick-normalized sum over the
+ball and a common Gaussian of variance $v_r$, gives
+\begin{equation}\label{eq:gmc-ball}
+ \E\bigl[M_N^t(B(x,r))^\delta\bigr]
+ \le (Cr^2)^\delta
+       \exp\left(-\frac{t^2\delta(1-\delta)}2v_r\right)
+ \le C r^{2\delta+\beta\delta(1-\delta)/2}.
+\end{equation}
+For completeness, interpolate the site covariance from the common value
+$v_r$ to $C_N(x-y)$, and write $\Delta_{xy}=C_N(x-y)-v_r\ge0$.
+If $S_\theta$ is the sum of the Wick-normalized exponentials for the
+interpolated Gaussian vector, Gaussian integration by parts gives
+\[
+ \frac{d}{d\theta}\E S_\theta^\delta
+ =\frac{t^2}{2}\delta(\delta-1)\E\!\left[
+ S_\theta^{\delta-2}\sum_{x,y\in B(x_0,r)}
+ \Delta_{xy}W_x^\theta W_y^\theta\right]\le0.
+\]
+The derivative formula includes the diagonal terms: differentiating the
+Wick variance normalization cancels the first-derivative contribution,
+leaving the displayed Hessian term. Since all Wick weights are positive,
+the sign follows from $\delta<1$ and entrywise nonnegative covariance
+increments. At the common-covariance endpoint the fractional moment is
+$|B(x_0,r)|^\delta\exp(-t^2\delta(1-\delta)v_r/2)$, giving
+\eqref{eq:gmc-ball}.
+
+Let $T_N=M_N^t(\T)$. Gaussian tilting by $W_{N,t}(x)$ yields the exact
+identity
+\[
+ \E T_N^{1+\delta}=h^2\sum_x
+ \E\left[\left(h^2\sum_yW_{N,t}(y)e^{t^2C_N(x-y)}\right)^\delta\right].
+\]
+Decompose the inner sum into dyadic annuli of radii $r_j=2^{-j}r_0$,
+stopping at the mesh scale. On the $j$th annulus the tilt factor is at
+most $Cr_j^{-\beta}$. By subadditivity and~\eqref{eq:gmc-ball}, its
+contribution is bounded by
+\[
+ C r_j^{\delta[2-\beta(1+\delta)/2]}.
+\]
+The exponent is positive by the choice of $\delta$, so the geometric sum
+is uniformly bounded. The innermost ball includes the root site and obeys
+the same estimate with $r_j\asymp a$; outside $r_0$ the contribution is
+bounded using Jensen's inequality and $\E T_N=L^2$. Thus
+\begin{equation}\label{eq:gmc-ui}
+ \sup_N\E T_N^{1+\delta}<\infty.
+\end{equation}
+The same argument applies to continuum heat regularizations, uniformly
+as the heat time tends to zero.
+
+For identification, replace each atom by the constant density on its
+grid cell. For $f\in C(\T)$ the change in its integral is at most
+$\omega_f(\sqrt2a)T_N$, which tends to zero in $L^1$. Regard the cell
+fields and continuum heat fields as Gaussian coefficient maps from the
+same real Fourier noise Hilbert space into $L^2(\T)$. For every fixed
+shift vector these maps converge in $L^2(\T)$: this holds first for
+finitely supported Fourier vectors, and then for every vector by density
+and the uniform operator bound $|t|/m$. Their covariance kernels converge
+in $L^2(\T\times\T)$. Indeed, in the orthonormal cell Fourier basis the
+covariance eigenvalues are
+\[
+ \frac{t^2}{m^2+4a^{-2}\sum_{i=1}^2\sin^2(\pi k_i/N)},
+\]
+and the squared high-frequency tail is dominated by
+$C\sum_{|k|>R}(1+|k|^2)^{-2}$; every fixed mode converges. Together with
+the uniform integrability~\eqref{eq:gmc-ui}, these are the hypotheses of
+Shamov's approximation theorem~\cite[Theorem~25]{Shamov}. It gives
+$L^1$ convergence on continuous tests to the same subcritical chaos as
+the continuum heat regularization. A countable dense family of tests,
+including the constant function, metrizes weak convergence on finite
+positive measures and yields convergence in probability in that topology.
+
+Finally, under the common Gaussian coupling we already have
+$I_N\phi_N\to X$ in probability in $H^{-s}$ and $V_N\to V$ in
+probability; Section~\ref{sec:nelson} gives $e^{-V_N}\to e^{-V}$ in
+$L^1$ and finite $L^p$ bounds for every finite $p$. If $F$ is a bounded
+continuous function of the three coordinates, replacing the normalized
+lattice density by the continuum density changes its expectation by at
+most $\|F\|_\infty\|\rho_N-\rho\|_1$. With the density fixed, joint
+convergence follows by truncating that integrable density. Hölder's
+inequality and~\eqref{eq:gmc-ui}, with a slightly larger Gaussian moment,
+give the stated Gibbs moment bounds.
+\end{proof}
+
+\begin{remark}
+The theorem is a fixed-volume, strictly subcritical result. The critical
+parameter $t^2=8\pi$, Seneta--Heyde normalization, and infinite-volume
+limits require additional arguments and are not included here.
+\end{remark}
+
+\section{The sharp holomorphic Wick radius}
+
+The positive real chaos is not the only limit encoded by the same site
+variables. Define
+\[
+ \mathcal E_N(z)=I_N\!\left[
+       \exp\left(z\phi_N-\frac{z^2c_N}{2}\right)\right],
+ \qquad
+ \mathcal E(z)=1+\sum_{j\ge1}\frac{z^j}{j!}\mathcal W_j,
+\]
+where $\mathcal W_j={:}X^j{:}$ is the continuum Wick power constructed
+in Section~\ref{sec:wickpowers}. Equip holomorphic maps into $H^{-s}(\T;\C)$
+with the topology of uniform convergence on compact subsets.
+
+\begin{theorem}[Holomorphic Wick limit]
+\label{thm:holomorphic}
+For every $s>0$ and
+$R_s=\sqrt{4\pi\min(s,1)}$, the series $\mathcal E$ defines an almost
+surely holomorphic $H^{-s}(\T;\C)$-valued function on $|z|<R_s$.
+On the common Gaussian space, $\mathcal E_N\to\mathcal E$ in probability,
+uniformly on every compact subset of this disk. Moreover,
+\[
+ \sup_N\E\|\mathcal E_N(z)\|_{H^{-s}}^2<\infty
+ \quad\Longleftrightarrow\quad |z|^2<4\pi\min(s,1),
+\]
+and the same condition is necessary and sufficient for the continuum
+second moment to be finite. Whenever $t^2<4\pi\min(s,1)$, the measure
+$M^t$ has distributional density $\mathcal E(t)$. For each
+$0<\lambda<R_s$, the laws of the
+full weighted Wick hierarchy converge in quadratic Wasserstein distance
+under the actual lattice and continuum Gibbs measures.
+\end{theorem}
+
+\begin{proof}
+We use the complexification of $H^{-s}$ and extend $I_N$ complex linearly.
+The complex Hilbert inner product is linear in its first argument.
+For spectral cutoffs $X_R$ with covariance $C_R$, Gaussian pairing gives
+\[
+ \E\left[e^{zX_R(x)-z^2c_R/2}
+ \overline{e^{wX_R(y)-w^2c_R/2}}\right]
+       =e^{z\overline w C_R(x-y)}.
+\]
+Writing $K_s(h)=\sum_k(1+|k|^2)^{-s}e^{2\pi i k\cdot h/L}$, the limit
+of this identity is
+\begin{equation}\label{eq:holomorphic-second}
+ \E\langle\mathcal E(z),\mathcal E(w)\rangle_{H^{-s}}
+ =\int_{\T}K_s(h)e^{z\overline w C(h)}\,\frac{dh}{L^2}.
+\end{equation}
+Near the origin, $C(h)=(2\pi)^{-1}\log(1/|h|)+O(1)$.
+The heat representation of $K_s$ gives a singularity of order
+$|h|^{2s-2}$ for $s<1$, logarithmic for $s=1$, and bounded for $s>1$.
+The radial integral in~\eqref{eq:holomorphic-second} is finite precisely
+when $|z||w|<4\pi\min(s,1)$, and diverges at equality.
+
+On the lattice, stationarity and the exact equal-share Nyquist lift give
+\[
+ S_{N,s}(u):=\E\|\mathcal E_N(\sqrt u)\|_{H^{-s}}^2
+ =\sum_{j\ge0}\frac{u^j}{j!}
+    \sum_{q\in G_N}\gamma_{N,s}(q)b_N^{*j}(q),\qquad u\ge0,
+\]
+where $\gamma_{N,s}(q)=M_N(q)^{-2}\sum_{k\in F_N(q)}(1+|k|^2)^{-s}$.
+The sine chord bound, a heat-kernel estimate for the Sobolev kernel, and
+the uniform covariance estimate
+\[
+ C_N(h)\le C+\frac1{2\pi}\log_+
+       \frac1{\operatorname{dist}_{\T}(h,0)+N^{-1}}
+\]
+reduce the sum to a two-dimensional radial integral. For every
+$u<4\pi\min(s,1)$ it is uniformly bounded; the continuum identity above
+shows sharpness. Coefficientwise convergence on compact subsets and a
+uniform bound at a slightly larger radius control the tails of the Wick
+series geometrically. The finite Wick coordinates converge in Gaussian
+$L^2(H^{-s})$ by Theorem~\ref{thm:wickpowers}; hence the holomorphic
+functions converge in probability uniformly on compact subsets.
+
+For the Gibbs assertion, let
+$\|\mathbf u\|_{s,\lambda}^2=\sum_{j\ge1}\lambda^{2j}
+\|u_j\|_{H^{-s}}^2/(j!)^2$. The uniform second-moment bound at any
+slightly larger radius and Gaussian hypercontractivity give a moment of
+order strictly greater than two for this hierarchy norm under both Gibbs
+laws, by Hölder and the finite $L^p$ bounds on their densities. The
+finite-coordinate convergence together with geometric tail control gives
+weak convergence and uniform integrability of the squared norm, which is
+the Wasserstein-$2$ convergence criterion on the separable hierarchy
+Hilbert space.
+\end{proof}
+
+\section{Discussion}
+
+The Gaussian multiplicative-chaos limit and the holomorphic Wick limit
+share one common field approximation but have different sharp parameter
+regions. The atomic positive measures reach the classical real threshold
+$t^2<8\pi$, while the $H^{-s}$-valued holomorphic exponential has the
+smaller square-mean disk $|z|^2<4\pi\min(s,1)$. The distinction reflects
+the singularity of the Sobolev kernel and is not a change in the
+definition of the real GMC. The Gibbs transfer uses the same normalized
+density convergence for both families of observables.
+
+The result is limited to a fixed torus and positive mass. It neither
+asserts convergence at criticality nor constructs an infinite-volume
+theory. Those extensions require estimates beyond the strictly positive
+scale exponent in~\eqref{eq:gmc-ui}.
+
+\begin{thebibliography}{10}\footnotesize
+
+\bibitem{GlimmJaffe}
+J. Glimm and A. Jaffe,
+\emph{Quantum Physics. A Functional Integral Point of View},
+second edition, Springer, New York, 1987.
+\href{https://doi.org/10.1007/978-1-4612-4728-9}
+{doi:10.1007/978-1-4612-4728-9}.
+
+\bibitem{Nelson}
+E. Nelson, \emph{The free Markoff field}, J. Funct. Anal.
+\textbf{12} (1973), 211--227.
+
+\bibitem{Berestycki}
+N. Berestycki, \emph{An elementary approach to Gaussian multiplicative
+chaos}, Electron. Commun. Probab.\ \textbf{22} (2017), paper no. 27,
+12 pp.
+
+\bibitem{Shamov}
+A. Shamov, \emph{On Gaussian multiplicative chaos}, J. Funct. Anal.
+\textbf{270} (2016), 3224--3261.
+
+\bibitem{LacoinRhodesVargas}
+H. Lacoin, R. Rhodes, and V. Vargas, \emph{Complex Gaussian
+multiplicative chaos}, Commun. Math. Phys.\ \textbf{337} (2015),
+569--632.
+
+\bibitem{RhodesVargas}
+R. Rhodes and V. Vargas, \emph{Gaussian multiplicative chaos and
+applications: a review}, Probab. Surveys \textbf{11} (2014), 315--392.
+
+\bibitem{DelloSchiavo}
+L. Dello Schiavo, R. Herry, E. Kopfer, and K.-T. Sturm,
+\emph{Polyharmonic fields and Liouville quantum gravity measures on tori
+of arbitrary dimension: from discrete to continuous}, Math. Nachr.\
+\textbf{298} (2025), 244--281.
+\href{https://doi.org/10.1002/mana.202400169}
+{doi:10.1002/mana.202400169}.
+
+\bibitem{BGH}
+N. Barashkov, T. S. Gunaratnam, and M. Hofstetter,
+\emph{Multiscale coupling and the maximum of $\mathcal P(\phi)_2$ models
+on the torus}, Commun. Math. Phys.\ \textbf{404} (2023), 833--882.
+\href{https://doi.org/10.1007/s00220-023-04850-2}
+{doi:10.1007/s00220-023-04850-2}.
+
+\end{thebibliography}
+\end{document}
