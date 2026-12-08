@@ -1,0 +1,3 @@
+/home/zhengyj/.elan/bin/lake build AImathPPhi2Clean
+/home/zhengyj/.elan/bin/lake env lean AImathPPhi2Clean/GibbsActualWickHierarchyLimit.lean
+/home/zhengyj/.elan/bin/lake env lean AImathPPhi2Clean/GibbsActualWickHierarchyMarginals.lean

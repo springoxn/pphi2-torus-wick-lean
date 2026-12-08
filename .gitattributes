@@ -2,4 +2,8 @@
 /lake-manifest.json -text
 /lean-toolchain -text
 /audit/*.log -text
+formalization/hierarchy/lakefile.lean -text
+formalization/hierarchy/lake-manifest.json -text
+formalization/hierarchy/lean-toolchain -text
+formalization/hierarchy/evidence/** -text
 *.pdf binary

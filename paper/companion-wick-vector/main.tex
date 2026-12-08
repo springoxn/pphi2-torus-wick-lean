@@ -1,0 +1,451 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\wick}[1]{{:}\!#1\!{:}}
+\DeclareMathOperator{\Law}{Law}
+\title[Joint Wick limits for torus Gibbs measures]{Joint Sobolev limits of site Wick powers for periodic lattice Gibbs measures}
+\author{YJ ZHENG}
+\date{December 7, 2026 (revised)}
+\begin{document}
+\begin{abstract}
+We consider the massive two-dimensional periodic lattice Gibbs measure
+with a stable polynomial interaction Wick ordered at the site variance.
+After a symmetric Fourier lift, every finite vector of site Wick powers
+converges in law in every strictly negative Sobolev order. The proof uses
+an exact variance identity for modular Fourier convolutions, a uniform
+estimate for removing a spectral cutoff, and convergence of the Gibbs
+densities on the same Gaussian probability space. The observation degree
+can exceed the interaction degree, and mixed polynomial moments of
+continuous linear observations converge. An explicit factorial estimate
+yields weak convergence of the entire hierarchy in a weighted Hilbert
+space. Lean verifies both the finite-vector and the weighted infinite
+Gibbs weak limits.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+The finite-volume construction of $P(\phi)_2$ is a classical application
+of Wick ordering and exponential integrability in constructive quantum
+field theory \cite{GJ}. Nelson's hypercontractive estimate turns Gaussian
+square-mean control of a finite chaos into the high moments needed for
+cutoff removal \cite{Nelson}. On the two-dimensional unit torus,
+Barashkov, Gunaratnam, and Hofstetter construct a coupling of the
+interacting field and the Gaussian free field across spatial scales.
+They apply regularity estimates for the difference field to the law of
+the discrete maximum \cite{BGH}. Their Proposition~5.6 at $t=0$ also
+gives weak convergence of the lattice Gibbs field on the unit torus in
+every strictly negative Sobolev order.
+
+We study joint convergence of composite observables on a fixed torus.
+The finite-dimensional law uses the nearest-neighbor lattice covariance
+and a sum of Wick polynomials of the actual site values. A site power
+mixes input frequencies modulo the grid size. The proof retains this
+modular convolution at finite mesh and estimates it in the Sobolev norm
+before taking the limit. This step is needed because weak convergence
+of the field in negative Sobolev order gives no continuous polynomial
+map on that carrier. The degree of the observables can exceed the degree
+of the interaction. The theorem includes the lifted field as its first
+coordinate and identifies its joint law with the higher Wick powers.
+
+\section{The lattice and continuum laws}
+Fix $L,m>0$ and a real polynomial $P(z)=\sum_{j=0}^r p_j z^j$ of even
+degree $r\ge2$ with $p_r>0$. Let $a=L/N$, $\T_L^2=(\mathbb R/L\Z)^2$,
+and $\Lambda_N=(a\Z/L\Z)^2$. On site vectors define
+\[
+ \Delta_a f(x)=a^{-2}\sum_{i=1}^2
+ \bigl(f(x+ae_i)+f(x-ae_i)-2f(x)\bigr).
+\]
+The centered Gaussian law $\mu_N$ has precision $a^2(m^2-\Delta_a)$
+in the counting coordinates. Define $W_j$ by
+\[
+ e^{tz-ct^2/2}=\sum_{j\ge0}W_j(z;c)\frac{t^j}{j!},
+ \qquad P_c^{\mathrm W}(z)=\sum_{j=0}^r p_j W_j(z;c).
+\]
+The variance $c_N=\E_{\mu_N}[\phi_N(x)^2]$ is independent of $x$.
+The lattice energy and Gibbs law are
+\begin{equation}\label{eq:lattice-law}
+ V_N=a^2\sum_{x\in\Lambda_N}P_{c_N}^{\mathrm W}(\phi_N(x)),
+ \qquad d\nu_N=Z_N^{-1}e^{-V_N}\,d\mu_N,
+ \qquad Z_N=\E_{\mu_N}e^{-V_N}.
+\end{equation}
+For each mesh the Wick polynomial retains the leading term of $P$ and
+is bounded below, so $0<Z_N<\infty$.
+
+Let $G_N=(\Z/N\Z)^2$ and $e_k(x)=e^{2\pi i k\cdot x/L}$. The grid
+Fourier coefficient is $\widehat f(q)=N^{-2}\sum_x f(x)\overline{e_q(x)}$,
+where $e_q$ on the grid is independent of the representative of $q$.
+Let $B_N=[-N/2,N/2]^2\cap\Z^2$ and $F_N(q)=\{k\in B_N:[k]=q\}$.
+The symmetric lift is
+\begin{equation}\label{eq:lift}
+ I_N f=\sum_{q\in G_N}\frac{\widehat f(q)}{|F_N(q)|}
+                     \sum_{k\in F_N(q)}e_k.
+\end{equation}
+Conjugate symmetry of the coefficients makes $I_N f$ real for real
+$f$. Restriction to the grid recovers $f$ by Fourier inversion. The rule
+splits Nyquist residues equally among their representatives. With
+$\langle k\rangle=(1+|k|^2)^{1/2}$, we use
+$\|f\|_{H^{-s}}^2=\sum_k\langle k\rangle^{-2s}|\widehat f(k)|^2$,
+where continuum Fourier coefficients use normalized Haar measure. The
+zero coefficient is preserved by $I_N$, hence
+$\int_{\T_L^2} I_N f(x)\,dx=a^2\sum_{x\in\Lambda_N}f(x)$.
+
+In the continuum let $\Phi$ have the centered massive Gaussian law $\mu$
+with covariance $(m^2-\Delta)^{-1}$ relative to Lebesgue measure. Write
+$\Phi_R$ for its restriction to $|k|_\infty\le R$ and
+$c_R=\E\Phi_R(x)^2$. The Wick powers $\wick{\Phi^j}$ are the
+$L^2(\mu;H^{-s})$ limits of $W_j(\Phi_R;c_R)$, and $V$ is the
+$L^2(\mu)$ limit of $\int P_{c_R}^{\mathrm W}(\Phi_R)\,dx$.
+
+\begin{theorem}\label{thm:limit}
+The continuum limits above exist for each $j\ge1$ and $s>0$, and
+$Z=\E_\mu e^{-V}$ belongs to $(0,\infty)$. Write
+$d\nu=Z^{-1}e^{-V}\,d\mu$. For every finite $K\ge1$ and every $s>0$,
+along all positive grid sizes,
+\[
+ \Law_{\nu_N}\bigl((I_N W_j(\phi_N;c_N))_{j=1}^K\bigr)
+ \Longrightarrow
+ \Law_\nu\bigl((\wick{\Phi^j})_{j=1}^K\bigr)
+ \quad\text{in }(H^{-s}(\T_L^2))^K.
+\]
+\end{theorem}
+
+\section{The Fourier cutoff estimate}
+Diagonalizing the grid operator gives the covariance of the site field
+as $\sum_{q\in G_N}b_N(q)e_q(x-y)$, with
+\begin{equation}\label{eq:multipliers}
+ b_N(q)=\frac{L^{-2}}{m^2+4a^{-2}\sum_{i=1}^2\sin^2(\pi q_i/N)},
+ \qquad b(k)=\frac{L^{-2}}{m^2+|2\pi k/L|^2}.
+\end{equation}
+Indeed, the precision eigenvalue in the counting-orthonormal Fourier
+basis is $a^2$ times the denominator of $b_N$ and the covariance kernel
+then acquires the factor $N^{-2}$. In the continuum the analogous
+normalization in the Lebesgue-orthonormal basis contributes $L^{-2}$.
+For a centered representative $q^\circ$, the sine chord bound yields
+$b_N(q)\le C\langle q^\circ\rangle^{-2}$ uniformly in $N$.
+The same bound holds for $b(k)$, and $b_N([k])\to b(k)$ at fixed $k$.
+
+For $R\ge1$ integer, take $b_{N,R}=b_N$ when $N\le4R$ and restrict $b_N$
+to $|q^\circ|_\infty\le R$ otherwise. On the continuum side take
+$b_R=b\,\mathbf 1_{\{|k|_\infty\le R\}}$. Let $\phi_{N,R}$ be the
+corresponding orthogonal Fourier projection and $c_{N,R}$ its variance.
+The shell $|q^\circ|_\infty=n$ has at most $8n$ residues for $n\ge1$.
+With counting measure on the frequency group this gives, for $u>1$,
+\begin{align}
+ \|b_N\|_{\ell^u}+\|b\|_{\ell^u}&\le C_u,\label{eq:ellubound}\\
+ \|b_N-b_{N,R}\|_{\ell^u}+\|b-b_R\|_{\ell^u}
+ &\le C_u(R+1)^{2/u-2}.\label{eq:ellutail}
+\end{align}
+For the tail, the $u$th power is bounded by a constant times
+$\sum_{n>R}n^{1-2u}$. In the whole-grid case the lattice tail vanishes.
+
+\begin{lemma}\label{lem:tail}
+For every $j\ge1$ and $s>0$ there are $C,\eta>0$ such that
+\[
+ \sup_N\E\big\|I_N\big(W_j(\phi_N;c_N)
+                 -W_j(\phi_{N,R};c_{N,R})\big)\big\|_{H^{-s}}^2
+ \le C(R+1)^{-\eta}.
+\]
+The same estimate holds for the difference of continuum Wick cutoffs
+at $S\ge R$, without a lift and uniformly in $S$.
+\end{lemma}
+\begin{proof}
+If $(X,Y)$ is a centered jointly Gaussian pair and $d=\E XY$, the
+expectation of the product of the two Wick generating functions is
+$e^{tud}$. Comparing coefficients gives
+\[
+ \E[W_j(X;\E X^2)W_l(Y;\E Y^2)]=\mathbf 1_{\{j=l\}}j!d^j.
+\]
+Write $D$ for the difference of lattice Wick powers in the lemma and
+$C_N,C_{N,R}$ for the full and retained covariances. The mixed covariance
+is $C_{N,R}$ because the omitted Fourier coordinates are independent
+of the retained ones. Thus, for $h=x-y$,
+$\E[D(x)D(y)]=j![C_N(h)^j-C_{N,R}(h)^j]$. Summing first over $y$ at
+fixed $h$ in $\E|\widehat D(q)|^2$ leaves one normalized character sum.
+Each product of $j$ covariance characters contributes exactly when
+the sum of its indices equals $q$ in $G_N$. Writing $*$ for convolution
+with counting measure, we obtain
+\begin{equation}\label{eq:variance}
+ \E|\widehat D(q)|^2=j!\,(b_N^{*j}-b_{N,R}^{*j})(q).
+\end{equation}
+This identity includes all aliasing. Every member of $F_N(q)$ has the
+same absolute coordinates, so \eqref{eq:lift} gives the exact norm
+identity
+\[
+ \E\|I_N D\|_{H^{-s}}^2
+ =j!\sum_{q\in G_N}\frac{\langle q^\circ\rangle^{-2s}}{|F_N(q)|}
+               (b_N^{*j}-b_{N,R}^{*j})(q).
+\]
+The convolution difference is nonnegative because $0\le b_{N,R}\le b_N$.
+
+Take $u=1+\min\{1/(2j),s/(2j)\}$ and set $1/p=j/u-(j-1)$.
+This lies strictly between zero and one. For the conjugate exponent
+$p'=u/[j(u-1)]$ we have $sp'>1$. The intermediate exponents
+$1/p_l=l/u-(l-1)$ for $1\le l\le j$ satisfy the Young recurrence
+$1+1/p_{l+1}=1/p_l+1/u$. Telescoping the convolution powers produces
+$j$ terms, each with one factor $b_N-b_{N,R}$ and $j-1$ full or retained
+factors. Thus by Young's inequality and
+\eqref{eq:ellubound}--\eqref{eq:ellutail},
+\[
+ \|b_N^{*j}-b_{N,R}^{*j}\|_{\ell^p}\le C(R+1)^{2/u-2}.
+\]
+For $j=1$ this is directly \eqref{eq:ellutail}. Square-shell counting
+bounds the $\ell^{p'}$ norm of $\langle q^\circ\rangle^{-2s}$ uniformly.
+H\"older's inequality now gives the result with $\eta=2-2/u$.
+On $\Z^2$ the same computation uses $b_S,b_R$, ordinary addition of
+indices and the bound $0\le b_S-b_R\le b-b_R$.
+\end{proof}
+
+\section{Joint convergence on the reference space}
+Use independent standard normal variables for the zero mode and for
+the real and imaginary coordinates of each unordered pair $\{k,-k\}$
+of nonzero integer frequencies. For a nonzero pair let $g_k$ be the
+complex normal formed with real and imaginary parts scaled by
+$1/\sqrt{2}$, and set $g_{-k}=\overline{g_k}$. Use the amplitude
+$\sqrt{b(k)}g_k$ for the continuum and $\sqrt{b_N([k])}g_k$ for the grid
+whenever $k$ is strictly inside $B_N$. Give the remaining grid residue
+pairs independent normals with conjugate symmetry, using real normals
+for self-inverse residues. With these amplitudes the Fourier covariance
+is exactly \eqref{eq:multipliers}, including the zero and Nyquist modes.
+
+Fix $R$ and $j$. For $N>\max(4R,2jR)$ the retained site field is the
+restriction of a trigonometric polynomial with frequencies in the box
+of radius $R$. Its degree-$j$ Wick polynomial has frequencies in the
+box of radius $jR$, strictly inside $B_N$. Those frequencies have distinct
+residues and unique representatives in $B_N$. Thus its lift is the
+same trigonometric polynomial on the torus. For each of its coefficients,
+the dependence on the finitely many normals is polynomial, and the
+deterministic coefficients converge because $b_N([k])\to b(k)$ and
+$c_{N,R}\to c_R$. Finite Gaussian moments give convergence in Gaussian
+square mean for every coefficient and hence for the Sobolev norm.
+
+Lemma~\ref{lem:tail} first makes the continuum cutoffs Cauchy. The
+resulting limits for different $s$ agree as distributions by the
+continuous inclusions between Sobolev spaces. For the coupled full-grid
+field the triangle inequality, fixed-$R$ convergence and the two
+cutoff bounds give
+\begin{equation}\label{eq:jointgauss}
+ I_N W_j(\phi_N;c_N)\longrightarrow \wick{\Phi^j}
+ \qquad\text{in }L^2(\Prob;H^{-s}).
+\end{equation}
+In detail, the upper limit in $N$ of the square-mean norm of the
+difference is bounded by $2C^{1/2}(R+1)^{-\eta/2}$ for every $R$.
+This also constructs the continuum field at $j=1$ as a Sobolev-valued
+Gaussian limit with covariance given by $b$.
+
+Apply \eqref{eq:jointgauss} through degree $\max(K,r)$ on the same
+space. The integral is $L^2$ times the zero coefficient in our Fourier
+normalization and is a continuous linear functional on $H^{-s}$.
+Consequently the lifted vector $X_N$ and the scalar energy $V_N$
+converge jointly in square mean to the Wick vector $X$ and $V$.
+Applying the same functional to Lemma~\ref{lem:tail}, with $V_{N,R}$
+the lattice energy made from the retained field and its own variance,
+gives constants $C,\delta>0$ such that
+\begin{equation}\label{eq:energytail}
+ \sup_N\|V_N-V_{N,R}\|_2\le C(R+1)^{-\delta}.
+\end{equation}
+
+\section{Stability and the change of law}
+The retained variance satisfies $c_{N,R}\le C\log(2+R)$ by shell counting.
+This also holds when $N\le4R$, since the largest centered frequency then
+has supremum norm at most $2R$. The coefficients of
+$(1+c)^{-r/2}P_c^{\mathrm W}(\sqrt{1+c}\,y)$ below degree $r$ are bounded
+uniformly in $c\ge0$. Indeed, a contribution from degree $j$ has a
+factor of the form $c^l(1+c)^{(j-2l-r)/2}$ with $2l\le j\le r$,
+whose absolute value is at most one. The leading coefficient is the
+fixed positive $p_r$. The rescaled polynomial is uniformly bounded below
+on compact sets and uniformly nonnegative outside a sufficiently large
+compact set by dominance of $p_r y^r$. Summing the resulting site
+bound with total area $L^2$ gives
+\begin{equation}\label{eq:lower}
+ V_{N,R}\ge -A[\log(2+R)]^{r/2}.
+\end{equation}
+
+For a polynomial $F=\sum_{l=0}^r F_l$ in Gaussian coordinates,
+with $F_l$ in chaos $l$, put $G=\sum_l (p-1)^{l/2}F_l$ for $p\ge2$.
+At Mehler time $\frac12\log(p-1)$, the semigroup maps $G$ to $F$.
+Nelson's $L^2$ to $L^p$ contraction and chaos orthogonality give
+$\|F\|_p\le\|G\|_2\le(p-1)^{r/2}\|F\|_2$ \cite{Nelson}.
+Apply this to \eqref{eq:energytail}. For large $t$, put
+$R=\lfloor e^{\varepsilon t^{2/r}}\rfloor$ with $\varepsilon>0$
+small enough that \eqref{eq:lower} gives $V_{N,R}\ge-t/2$.
+For $0<\theta<2\delta\varepsilon/r$, take
+$p=\lfloor e^{\theta t^{2/r}}\rfloor$. By Markov's inequality,
+\begin{align*}
+ \Prob(V_N\le-t)&\le
+ \left[\frac{2C}{t}(p-1)^{r/2}(R+1)^{-\delta}\right]^p\\
+ &\le \exp\bigl(-c\,t^{2/r}e^{\theta t^{2/r}}\bigr)
+\end{align*}
+uniformly in $N$, since the logarithm of the bracket is bounded above
+by $-c_0t^{2/r}$ for sufficiently large $t$. Integrating this tail
+against $q e^{qt}\,dt$ shows $\sup_N\E e^{-q V_N}<\infty$ for each
+$q>0$.
+
+Since $V_N\to V$ in probability, the densities $e^{-V_N}$ converge in
+probability to $e^{-V}$. The uniform moment bound for $q>1$ gives
+convergence in $L^1$ and $Z_N\to Z>0$, where positivity follows from
+finiteness of $V$ almost surely. Write $\rho_N=e^{-V_N}/Z_N$ and
+$\rho=e^{-V}/Z$. For every bounded continuous $f$ on the product space,
+\[
+ \big|\E[\rho_N f(X_N)]-\E[\rho f(X)]\big|
+ \le \|f\|_\infty\|\rho_N-\rho\|_1
+       +\E\big[\rho\,|f(X_N)-f(X)|\big].
+\]
+The second term tends to zero by convergence in probability and
+boundedness, first with $\rho$ truncated and then by integrability.
+The exact laws of the two samplers and the normalization in
+\eqref{eq:lattice-law} identify these expectations with the desired
+Gibbs tests. This proves Theorem~\ref{thm:limit}.
+
+\begin{corollary}\label{cor:moments}
+For each coordinate choose finitely many continuous real linear
+functionals on $H^{-s}$. Every mixed polynomial moment of their
+evaluations converges under the corresponding Gibbs laws.
+\end{corollary}
+\begin{proof}
+Each lattice evaluation in degree $j$ is a Gaussian polynomial of
+degree at most $j$. Its difference from the corresponding evaluation
+at another mesh is also such a polynomial on the common probability
+space. Square-mean convergence and hypercontractivity give convergence
+in each finite $L^p$. The same change-of-law argument applied to powers
+of the densities gives $\rho_N\to\rho$ in each finite $L^p$, using the
+uniform bound at a higher order. Products of the evaluations converge
+in $L^2$ by telescoping and H\"older, so the claim follows by pairing
+with the densities in $L^2$.
+\end{proof}
+
+\section{The factorially weighted hierarchy}
+For $s,\lambda>0$ let $\mathcal H_{s,\lambda}$ be the Hilbert space of
+sequences with finite norm
+\[
+ \|x\|_{s,\lambda}^2=\sum_{j\ge1}\frac{\lambda^{2j}}{(j!)^2}
+                         \|x_j\|_{H^{-s}}^2.
+\]
+Multiplication by $\lambda^j/j!$ in each coordinate is an isometry onto
+$\ell^2(H^{-s})$. For context, complex Gaussian multiplicative chaos
+studies renormalized exponentials of log-correlated Gaussian fields
+\cite{LRV}. Here the objects are the Wick coefficients themselves under
+the polynomial Gibbs laws.
+
+\begin{theorem}\label{thm:hierarchy}
+Put $\sigma=\min(1,s)$ and set
+\[
+ C=\frac{L^{-2}}{\min(m^2,16/L^2)},\qquad
+ B=8\max(1,(2C)^2)(1+2/\sigma),\qquad A=12eB.
+\]
+For $0<\lambda<A^{-1/2}$, the laws under $\nu_N$ of
+$(I_N W_j(\phi_N;c_N))_{j\ge1}$ converge weakly in $\mathcal H_{s,\lambda}$
+to the law of $(\wick{\Phi^j})_{j\ge1}$ under $\nu$.
+Projection onto the first $K$ coordinates gives Theorem~\ref{thm:limit}.
+For $0<\lambda<(3A)^{-1/2}$ the expected squared hierarchy norms are
+uniformly bounded under the lattice and continuum Gibbs laws.
+\end{theorem}
+
+\begin{proof}
+On the common Gaussian space write $X_{N,j}=I_N W_j(\phi_N;c_N)$ and
+$X_j=\wick{\Phi^j}$. The pairing calculation for \eqref{eq:variance},
+applied to a single full-grid power, gives
+$\E|\widehat{W_j}(q)|^2=j!b_N^{*j}(q)$. Put $r(q)=|q^\circ|_\infty$ and
+$w_s(q)=(1+r(q)^2)^{-s}$. The Euclidean Sobolev weight is at most $w_s(q)$,
+and the Nyquist fiber contributes a factor $|F_N(q)|^{-1}\le1$. Thus
+\[
+ \E\|X_{N,j}\|_{H^{-s}}^2\le j!\sum_{q\in G_N}w_s(q)b_N^{*j}(q).
+\]
+Take $u=1+\sigma/(4j)$, $q_*=4u/\sigma$ and $1/p=1-1/q_*$.
+Young's inequality with intermediate reciprocals $1-l(u-1)/u$ for
+$1\le l\le j$ gives $\|b_N^{*j}\|_{\ell^p}\le\|b_N\|_{\ell^u}^j$.
+The chord bound gives $b_N(q)\le C/(1+r(q)^2)$. Since
+$(r+1)^2\le2(1+r^2)$ and each shell contains at most $8(r+1)$ residues,
+integral comparison gives
+\[
+ \sum_{q\in G_N}b_N(q)^u
+ \le 8(2C)^u\sum_{n\ge1} n^{1-2u}
+ \le 8\max(1,(2C)^2)\bigl(1+1/(2(u-1))\bigr)\le Bj.
+\]
+As $sq_*\ge4$, the Sobolev weight satisfies
+$\sum_{q\in G_N}w_s(q)^{q_*}\le 1+8\sum_{r\ge1}r^{-7}\le12$.
+H\"older's inequality bounds the weighted convolution sum by $12(Bj)^j$.
+Integrating $\log x$ on $[1,j]$ gives $j^j\le e^j j!$, so
+\begin{equation}\label{eq:hierarchy-order}
+ \E\|X_{N,j}\|_{H^{-s}}^2\le A^j(j!)^2.
+\end{equation}
+The same bound holds for $X_j$ by \eqref{eq:jointgauss}.
+
+Tonelli's theorem gives almost sure membership in $\mathcal H_{s,\lambda}$.
+The measurable finite truncations converge there, and their limits can
+be extended by zero on the exceptional sets. The same construction under
+each site Gaussian law gives a measurable site map. Composing it with
+the exact sampler gives the coupled hierarchy almost surely. In the
+Gaussian square-mean difference the degrees above $J$ contribute at most
+$4\sum_{j>J}(\lambda^2 A)^j$. The first $J$ degrees converge by
+\eqref{eq:jointgauss}. Gaussian square-mean convergence now lets us apply
+the bounded continuous test argument of the previous section on
+$\mathcal H_{s,\lambda}$. The coordinate projections are continuous.
+
+For the Gibbs moment estimate put $M=\max(\sup_N\|\rho_N\|_2,\|\rho\|_2)$,
+which is finite by stability and partition function convergence. For a
+Hilbert-valued degree-$j$ Gaussian chaos $Y$, apply scalar
+hypercontractivity to its real orthonormal coordinates and use the
+triangle inequality in $L^2$ for their squares. Monotone convergence gives
+$\|Y\|_{L^4(H^{-s})}^2\le3^j\|Y\|_{L^2(H^{-s})}^2$. The limit Wick
+coordinates belong to the closed degree-$j$ chaos by \eqref{eq:jointgauss}.
+H\"older bounds their Gibbs second moments and the lattice ones by
+$M(3A)^j(j!)^2$. The sum of the weighted bounds is finite in the
+stated interval.
+\end{proof}
+
+\section{Formal verification}
+Theorem~\ref{thm:limit}'s joint weak limit is formalized in Lean as
+\begin{center}
+\texttt{gibbsActualSiteWickVector\_tendsto}.
+\end{center}
+The statement uses the real weighted Fourier Hilbert carrier, with
+complex Fourier coefficients represented by real coordinates. It
+maps the normalized site Gibbs law by the actual site Wick vector.
+The target coordinates and the energy are identified through their
+Gaussian square-mean spectral limits on the common probability space.
+The field-only declaration \texttt{gibbsActualSiteLaw\_nyquist\_tendsto}
+was checked in the same library build. For each endpoint the complete
+transitive axiom set is \texttt{propext}, \texttt{Classical.choice},
+and \texttt{Quot.sound}. This excludes \texttt{sorryAx} and
+project-specific axioms. Corollary~\ref{cor:moments} and the quantitative
+tail bound are presented here as analytic results.
+
+The weak convergence in Theorem~\ref{thm:hierarchy} is verified as
+\begin{center}
+\texttt{gibbsActualSiteWickHierarchy\_tendsto}.
+\end{center}
+Lean bounds the Gaussian second moments in all positive degrees with
+explicit factorial growth. It scales coordinate $j$ by $\lambda^j/j!$
+to realize the weighted carrier in $\ell^2$. The endpoint uses actual
+site pushforwards and identifies the continuum energy and every Wick
+coordinate by square-mean spectral limits. The first coordinate agrees
+with the shared continuum field.
+
+Lean checks that each finite projection recovers the lattice vector
+law and carries the weak limit to the projected continuum law. These
+declarations use the same three foundational axioms. The uniform
+Gibbs second-moment bound in Theorem~\ref{thm:hierarchy} is analytic.
+
+\begin{thebibliography}{9}
+\bibitem{BGH} N. Barashkov, T. S. Gunaratnam, and M. Hofstetter,
+\emph{Multiscale coupling and the maximum of $\mathcal P(\phi)_2$
+models on the torus}, Comm. Math. Phys. \textbf{404} (2023), 833--882.
+\href{https://doi.org/10.1007/s00220-023-04850-2}{doi:10.1007/s00220-023-04850-2}.
+\bibitem{GJ} J. Glimm and A. Jaffe,
+\emph{Quantum Physics. A Functional Integral Point of View},
+2nd ed., Springer, New York, 1987.
+\bibitem{LRV} H. Lacoin, R. Rhodes, and V. Vargas,
+\emph{Complex Gaussian multiplicative chaos},
+Comm. Math. Phys. \textbf{337} (2015), 569--632.
+\bibitem{Nelson} E. Nelson, \emph{The free Markoff field},
+J. Funct. Anal. \textbf{12} (1973), 211--227.
+\href{https://doi.org/10.1016/0022-1236(73)90025-6}{doi:10.1016/0022-1236(73)90025-6}.
+\end{thebibliography}
+\end{document}

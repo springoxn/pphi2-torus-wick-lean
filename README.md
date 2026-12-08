@@ -1,37 +1,41 @@
-# Joint Wick limits for periodic lattice Gibbs measures
+# Wick limits and holomorphic exponentials for periodic lattice Gibbs measures
 
-Lean 4 companion to *Joint Wick limits for periodic lattice Gibbs measures and their Lean formalization* by YJ Zheng. For every finite `K` and `s > 0`, the symmetric Nyquist lifts of the first `K` site Wick powers under the actual periodic lattice `P(phi)_2` Gibbs law converge jointly in the product of negative Sobolev spaces on the fixed two-dimensional torus.
+Research manuscripts and replayable Lean source for periodic two-dimensional lattice `P(phi)_2` Gibbs measures.
 
-[Read the paper (PDF)](paper/main.pdf) | [LaTeX source](paper/main.tex)
+The current article studies a Hilbert-valued holomorphic Wick exponential, its sharp Gaussian square-mean disk, convergence under the Gibbs tilt, and positive atomic measures throughout the real subcritical interval. The companion manuscript establishes joint Sobolev limits of site Wick powers and the factorially weighted infinite hierarchy.
 
-## Main declarations
+- [Current article PDF](paper/main.pdf) | [LaTeX source](paper/main.tex)
+- [Wick-vector companion PDF](paper/companion-wick-vector/main.pdf) | [LaTeX source](paper/companion-wick-vector/main.tex)
 
-| Result | Lean declaration |
-| --- | --- |
-| Joint weak convergence of the Wick vector | [`gibbsActualSiteWickVector_tendsto`](AImathPPhi2Clean/GibbsActualWickVectorLimit.lean) |
-| Weak convergence of the lifted field | [`gibbsActualSiteLaw_nyquist_tendsto`](AImathPPhi2Clean/GibbsActualMeasureLimit.lean) |
+## Formalized results
 
-Both declarations are in `Pphi2Clean.UpstreamLattice`. Their complete axiom footprint is `propext`, `Classical.choice`, and `Quot.sound`.
+| Result | Declaration | Replay record |
+| --- | --- | --- |
+| Actual site Gibbs law, lifted field | `gibbsActualSiteLaw_nyquist_tendsto` | [Dec 6 package](audit/replay-20261206.log) |
+| Finite vector of site Wick powers | `gibbsActualSiteWickVector_tendsto` | [Dec 6 package](audit/replay-20261206.log) |
+| Factorially weighted infinite Wick hierarchy | `gibbsActualSiteWickHierarchy_tendsto` | [Hierarchy package and evidence](formalization/hierarchy/) |
+| Continuous finite projections of the hierarchy limit | `gibbsActualSiteWickHierarchy_project_map` | [Hierarchy package and evidence](formalization/hierarchy/) |
 
-## Replay
+The hierarchy package includes its complete local import closure, Lean and Mathlib pins, server build output, endpoint replays, and source checksums. Its recorded build and targeted replays ran on Server 161 on December 7, 2026, with Lean 4.34.0-rc2 and Mathlib revision `852d20a84581aeba8527bd01d0be361d8c0e71c0`. Both hierarchy declarations report `propext`, `Classical.choice`, and `Quot.sound`; neither depends on `sorryAx` or project-specific axioms.
 
-From the repository root with elan installed, run the following commands.
+To replay the hierarchy package with elan installed:
 
 ```sh
+cd formalization/hierarchy
 lake exe cache get
 lake build AImathPPhi2Clean
-lake env lean AImathPPhi2Clean/GibbsActualMeasureLimit.lean
-lake env lean AImathPPhi2Clean/GibbsActualWickVectorLimit.lean
-lake env lean AImathPPhi2Clean/GibbsHalfDegreeMoments.lean
-lake env lean AImathPPhi2Clean/GibbsDoubleExponentialTail.lean
+lake env lean AImathPPhi2Clean/GibbsActualWickHierarchyLimit.lean
+lake env lean AImathPPhi2Clean/GibbsActualWickHierarchyMarginals.lean
 ```
 
-The toolchain and all Lake package revisions are pinned. The source tree includes all local transitive imports of the four replay files. The endpoint files print their axiom dependencies. The server transcript records the build, all four replays, and source hashes. [elan](https://github.com/leanprover/elan) | [Server transcript](audit/replay-20261206.log)
+The December 6 package and its earlier field, finite-vector, moment, and tail checks remain at the repository root; see [verification notes](paper/verification.md).
 
-The auxiliary Lean modules cover half-degree growth at natural moment orders and the conditional Markov tail implication. The paper gives the mixed-moment corollary and the concrete double-exponential tail parameter choice analytically.
+## Scope
+
+The Lean hierarchy endpoint formalizes sequence-valued Gibbs weak convergence under its stated factorial-weight condition. The sharp holomorphic radius, compact-open convergence, Wasserstein conclusions, heat-cutoff identification, and Gaussian multiplicative chaos arguments in the current article are analytic paper proofs; this repository does not claim that those results are formalized in Lean. The mixed-observation moment corollary and concrete lattice tail parameter choice in the companion paper are likewise analytic.
+
+No raw agent sessions are included.
 
 ## Attribution
 
-The Lean code carries the Apache 2.0 license. Source headers credit Michael R. Douglas for adaptations from GaussianField, including the finite-lattice operator and weak-dual reconstruction. [License](LICENSE) | [GaussianField](https://github.com/mrdouglasny/GaussianField)
-
-Related published replay packages cover the finite-lattice Gaussian covariance and the free-field Nyquist limit. [Finite-lattice covariance](https://github.com/springoxn/pphi2-clean-finite-lattice) | [Free-field limit](https://github.com/springoxn/periodic-gaussian-lean)
+The Lean code is licensed under Apache-2.0. Source headers credit Michael R. Douglas for adaptations from GaussianField, including the finite-lattice operator and weak-dual reconstruction. See [LICENSE](LICENSE) and [GaussianField](https://github.com/mrdouglasny/GaussianField).

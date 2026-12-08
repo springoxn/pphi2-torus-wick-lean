@@ -1,0 +1,2285 @@
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [3218/3219] Replayed AImathPPhi2Clean.InfiniteGaussianNoise
+warning: AImathPPhi2Clean/InfiniteGaussianNoise.lean:121:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/InfiniteGaussianNoise.lean:122:17: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/InfiniteGaussianNoise.lean:216:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: AImathPPhi2Clean/InfiniteGaussianNoise.lean:315:25: `Measurable.ennreal_tsum` has been deprecated: Use `Measurable.tsum` from `Mathlib.MeasureTheory.Constructions.Polish.Basic` instead
+warning: AImathPPhi2Clean/InfiniteGaussianNoise.lean:363:25: `Measurable.ennreal_tsum` has been deprecated: Use `Measurable.tsum` from `Mathlib.MeasureTheory.Constructions.Polish.Basic` instead
+⚠ [8843/8973] Replayed AImathPPhi2Clean.ProductGaussianLinearMoment
+warning: AImathPPhi2Clean/ProductGaussianLinearMoment.lean:130:74: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hvar, Finset.mul_sum, mul_left_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/ProductGaussianLinearMoment.lean:130:84: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hvar, Finset.mul_sum, mul_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/ProductGaussianLinearMoment.lean:130:99: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hvar, Finset.mul_sum, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8844/8973] Replayed AImathPPhi2Clean.PhysicalCellRiemann
+warning: AImathPPhi2Clean/PhysicalCellRiemann.lean:25:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8845/8973] Replayed AImathPPhi2Clean.NelsonLayerCake
+warning: AImathPPhi2Clean/NelsonLayerCake.lean:65:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8846/8973] Replayed AImathPPhi2Clean.NelsonBridge
+warning: AImathPPhi2Clean/NelsonBridge.lean:22:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8847/8973] Replayed AImathPPhi2Clean.PeriodicHMinusTwoWeight
+warning: AImathPPhi2Clean/PeriodicHMinusTwoWeight.lean:14:39: This simp argument is unused:
+  Real.rpow_nonneg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [periodicHMinusTwoWeight, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8848/8973] Replayed AImathPPhi2Clean.PeriodicNegativeSobolevCarriers
+warning: AImathPPhi2Clean/PeriodicNegativeSobolevCarriers.lean:14:41: This simp argument is unused:
+  Real.rpow_nonneg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [periodicHMinusThreeWeight, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8850/8973] Replayed AImathPPhi2Clean.PeriodicFS4DSobolevWeights
+info: AImathPPhi2Clean/PeriodicFS4DSobolevWeights.lean:60:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: AImathPPhi2Clean/PeriodicFS4DSobolevWeights.lean:301:39: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/PeriodicFS4DSobolevWeights.lean:301:39: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8851/8973] Replayed AImathPPhi2Clean.Periodic5DSobolevWeights
+warning: AImathPPhi2Clean/Periodic5DSobolevWeights.lean:28:12: This simp argument is unused:
+  block
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fs4BlockWeight, hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/Periodic5DSobolevWeights.lean:87:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8852/8973] Replayed AImathPPhi2Clean.DimensionFreeWeightSummability
+warning: AImathPPhi2Clean/DimensionFreeWeightSummability.lean:24:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: AImathPPhi2Clean/DimensionFreeWeightSummability.lean:186:0: 'Pphi2Clean.DimensionFreeProbe.target_weight_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/DimensionFreeWeightSummability.lean:187:0: 'Pphi2Clean.DimensionFreeProbe.energy_weight_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8853/8973] Replayed AImathPPhi2Clean.TailRatio
+info: AImathPPhi2Clean/TailRatio.lean:26:0: 'Pphi2Clean.DimensionFreeProbe.target_fourier_term_le_radius_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8854/8973] Replayed AImathPPhi2Clean.FiniteFrequencyBall
+info: AImathPPhi2Clean/FiniteFrequencyBall.lean:21:0: 'Pphi2Clean.DimensionFreeProbe.finite_frequency_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8855/8973] Replayed AImathPPhi2Clean.PeriodicMassiveWeakSolver
+warning: AImathPPhi2Clean/PeriodicMassiveWeakSolver.lean:76:33: This simp argument is unused:
+  Ne.symm hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lp.single_apply, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8857/8973] Replayed AImathPPhi2Clean.PeriodicTorusWeakResolvent
+warning: AImathPPhi2Clean/PeriodicTorusWeakResolvent.lean:23:8: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.MassiveEnergyEmbedding.liftCLM_apply`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/PeriodicTorusWeakResolvent.lean:37:8: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.MassiveEnergyEmbedding.resolventInCLM_apply`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/PeriodicTorusWeakResolvent.lean:40:8: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.MassiveEnergyEmbedding.repr_lift`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/PeriodicTorusWeakResolvent.lean:103:48: This simp argument is unused:
+  Ne.symm hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [inclusion_apply, lp.single_apply, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [8862/9053] Replayed AImathPPhi2Clean.GibbsDensityVitali
+info: AImathPPhi2Clean/GibbsDensityVitali.lean:39:0: Pphi2Clean.gibbsDensity_tendsto_L1.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsFiniteMeasure μ]
+  {w : ℕ → Ω → ℝ} {v : Ω → ℝ} (hui : UniformIntegrable w 1 μ) (hw : TendstoInMeasure μ w atTop v) :
+  Tendsto (fun n => eLpNorm (w n - v) 1 μ) atTop (𝓝 0)
+info: AImathPPhi2Clean/GibbsDensityVitali.lean:40:0: Pphi2Clean.gibbsPartition_tendsto.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsFiniteMeasure μ]
+  {w : ℕ → Ω → ℝ} {v : Ω → ℝ} (hui : UniformIntegrable w 1 μ) (hw : TendstoInMeasure μ w atTop v) :
+  Tendsto (fun n => ∫ (x : Ω), w n x ∂μ) atTop (𝓝 (∫ (x : Ω), v x ∂μ))
+info: AImathPPhi2Clean/GibbsDensityVitali.lean:41:0: 'Pphi2Clean.gibbsDensity_tendsto_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsDensityVitali.lean:42:0: 'Pphi2Clean.gibbsPartition_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8863/9053] Replayed AImathPPhi2Clean.GibbsTiltTests
+info: AImathPPhi2Clean/GibbsTiltTests.lean:63:0: Pphi2Clean.gibbsNormalizedTest_tendsto.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsFiniteMeasure μ]
+  {w f : ℕ → Ω → ℝ} {v g : Ω → ℝ} (hui : UniformIntegrable w 1 μ) (hw : TendstoInMeasure μ w atTop v)
+  (hf : TendstoInMeasure μ f atTop g) (hm : ∀ (n : ℕ), AEStronglyMeasurable (f n) μ) {C : ℝ}
+  (hb : ∀ (n : ℕ) (x : Ω), ‖f n x‖ ≤ C) (hz : ∫ (x : Ω), v x ∂μ ≠ 0) :
+  Tendsto (fun n => (∫ (x : Ω), w n x * f n x ∂μ) / ∫ (x : Ω), w n x ∂μ) atTop
+    (𝓝 ((∫ (x : Ω), v x * g x ∂μ) / ∫ (x : Ω), v x ∂μ))
+info: AImathPPhi2Clean/GibbsTiltTests.lean:64:0: 'Pphi2Clean.gibbsNormalizedTest_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8864/9053] Replayed AImathPPhi2Clean.GibbsTiltMeasure
+info: AImathPPhi2Clean/GibbsTiltMeasure.lean:65:0: Pphi2Clean.gibbsTiltLaw_tendsto.{u_1, u_2} {Ω : Type u_1} {E : Type u_2} [MeasurableSpace Ω] [PseudoMetricSpace E]
+  [MeasurableSpace E] [BorelSpace E] {μ : Measure Ω} [IsFiniteMeasure μ] {w : ℕ → Ω → ℝ} {v : Ω → ℝ} {X : ℕ → Ω → E}
+  {Y : Ω → E} (hX : ∀ (n : ℕ), Measurable (X n)) (hY : Measurable Y) (hm : ∀ (n : ℕ), Measurable (w n))
+  (hvm : Measurable v) (hn : ∀ (n : ℕ) (x : Ω), 0 ≤ w n x) (hvn : ∀ (x : Ω), 0 ≤ v x)
+  (hz : ∀ (n : ℕ), 0 < ∫ (x : Ω), w n x ∂μ) (hvz : 0 < ∫ (x : Ω), v x ∂μ) (hui : UniformIntegrable w 1 μ)
+  (hw : TendstoInMeasure μ w atTop v) (hXY : TendstoInMeasure μ X atTop Y) (hi : ∀ (n : ℕ), Integrable (w n) μ)
+  (hvi : Integrable v μ) :
+  Tendsto (fun n => gibbsTiltLaw μ (w n) (X n) ⋯ ⋯ ⋯ ⋯) atTop (𝓝 (gibbsTiltLaw μ v Y hY hvi hvn hvz))
+info: AImathPPhi2Clean/GibbsTiltMeasure.lean:66:0: 'Pphi2Clean.gibbsTiltLaw_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8865/9053] Replayed AImathPPhi2Clean.GibbsEnergyTilt
+info: AImathPPhi2Clean/GibbsEnergyTilt.lean:44:0: 'Pphi2Clean.gibbsEnergyTiltLaw_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8866/9053] Replayed AImathPPhi2Clean.GibbsWickTripleHolder
+info: AImathPPhi2Clean/GibbsWickTripleHolder.lean:42:0: 'Pphi2Clean.finiteSumHolderTriple_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8867/9053] Replayed AImathPPhi2Clean.GibbsWickYoung
+info: AImathPPhi2Clean/GibbsWickYoung.lean:175:0: 'Pphi2Clean.finiteGroupYoung_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8868/9053] Replayed AImathPPhi2Clean.GibbsWickYoungIteration
+warning: AImathPPhi2Clean/GibbsWickYoungIteration.lean:72:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: AImathPPhi2Clean/GibbsWickYoungIteration.lean:202:0: 'Pphi2Clean.finiteGroupConvolutionTupleSum_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickYoungIteration.lean:203:0: 'Pphi2Clean.finiteGroupConvolutionTupleSum_eq_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickYoungIteration.lean:204:0: 'Pphi2Clean.finiteGroupConvolutionTupleSum_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickYoungIteration.lean:205:0: 'Pphi2Clean.finiteGroupYoung_power_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8869/9053] Replayed AImathPPhi2Clean.GibbsWickYoungMonotone
+info: AImathPPhi2Clean/GibbsWickYoungMonotone.lean:98:0: 'Pphi2Clean.finiteGroupConvolution_mono_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickYoungMonotone.lean:99:0: 'Pphi2Clean.finiteGroupConvolution_mono_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickYoungMonotone.lean:100:0: 'Pphi2Clean.finiteGroupConvolutionPower_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickYoungMonotone.lean:101:0: 'Pphi2Clean.finiteGroupConvolution_sub_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickYoungMonotone.lean:102:0: 'Pphi2Clean.finiteGroupConvolutionPower_succ_difference_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8870/9053] Replayed AImathPPhi2Clean.GibbsWickYoungTail
+info: AImathPPhi2Clean/GibbsWickYoungTail.lean:28:0: 'Pphi2Clean.finiteGroupYoung_power_final_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8871/9053] Replayed AImathPPhi2Clean.GibbsWickYoungCoarseTail
+info: AImathPPhi2Clean/GibbsWickYoungCoarseTail.lean:79:0: 'Pphi2Clean.finiteGroupYoung_coarse_new_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickYoungCoarseTail.lean:80:0: 'Pphi2Clean.finiteGroupYoung_coarse_new_tail_iterated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8872/9053] Replayed AImathPPhi2Clean.WickYoungTriangleInequality
+info: AImathPPhi2Clean/WickYoungTriangleInequality.lean:41:0: 'Pphi2Clean.finitePowerSum_rpow_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8873/9053] Replayed AImathPPhi2Clean.GibbsWickYoungCutoffRecurrence
+info: AImathPPhi2Clean/GibbsWickYoungCutoffRecurrence.lean:51:0: 'Pphi2Clean.finiteGroupConvolutionPower_cutoff_difference_step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8874/9053] Replayed AImathPPhi2Clean.GibbsWickYoungPropagatedError
+info: AImathPPhi2Clean/GibbsWickYoungPropagatedError.lean:21:0: 'Pphi2Clean.finiteGroupYoung_propagated_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8875/9053] Replayed AImathPPhi2Clean.GibbsWickYoungCutoffQuantitativeStep
+info: AImathPPhi2Clean/GibbsWickYoungCutoffQuantitativeStep.lean:60:0: 'Pphi2Clean.finiteGroupYoung_cutoff_error_quantitative_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8876/9053] Replayed AImathPPhi2Clean.GibbsWickYoungCutoffIteration
+info: AImathPPhi2Clean/GibbsWickYoungCutoffIteration.lean:54:0: 'Pphi2Clean.finiteGroupYoung_cutoff_error_iterated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8877/9053] Replayed AImathPPhi2Clean.GibbsWickCutoffDecay
+info: AImathPPhi2Clean/GibbsWickCutoffDecay.lean:91:0: 'Pphi2Clean.finiteGroupCutoffErrorBound_power_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8878/9053] Replayed AImathPPhi2Clean.GibbsWickHierarchyAssembly
+info: AImathPPhi2Clean/GibbsWickHierarchyAssembly.lean:77:0: 'Pphi2Clean.wickSequence_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8879/9053] Replayed AImathPPhi2Clean.GibbsWickHierarchyTilt
+warning: AImathPPhi2Clean/GibbsWickHierarchyTilt.lean:47:0: automatically included section variable(s) unused in theorem `Pphi2Clean.wickSequence_gibbsTilt_tendsto`:
+  [NormedSpace ℝ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ H] [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: AImathPPhi2Clean/GibbsWickHierarchyTilt.lean:64:0: 'Pphi2Clean.wickSequence_factorial_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickHierarchyTilt.lean:65:0: 'Pphi2Clean.wickSequence_gibbsTilt_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8880/9053] Replayed AImathPPhi2Clean.GibbsWickHierarchyRealize
+warning: AImathPPhi2Clean/GibbsWickHierarchyRealize.lean:21:0: automatically included section variable(s) unused in theorem `Pphi2Clean.wickSequenceRealize_measurable`:
+  [NormedSpace ℝ H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/GibbsWickHierarchyRealize.lean:28:0: automatically included section variable(s) unused in theorem `Pphi2Clean.wickSequenceRealize_eq`:
+  [MeasurableSpace S]
+  [NormedSpace ℝ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace S] [NormedSpace ℝ H] [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/GibbsWickHierarchyRealize.lean:33:0: automatically included section variable(s) unused in theorem `Pphi2Clean.wickSequenceProject_ae_apply`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: AImathPPhi2Clean/GibbsWickHierarchyRealize.lean:48:0: 'Pphi2Clean.wickSequenceRealize_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickHierarchyRealize.lean:49:0: 'Pphi2Clean.wickSequenceRealize_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickHierarchyRealize.lean:50:0: 'Pphi2Clean.wickSequenceProject_ae_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8884/9053] Replayed AImathPPhi2Clean.WeakDualReconstruction
+warning: AImathPPhi2Clean/WeakDualReconstruction.lean:147:0: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.hilbertVectorConfiguration_continuous`:
+  [IsTopologicalAddGroup E]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalAddGroup E] [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8885/9053] Replayed AImathPPhi2Clean.GaussianConfiguration
+warning: AImathPPhi2Clean/GaussianConfiguration.lean:26:0: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.gaussianHilbertSeriesLimit_stronglyMeasurable`:
+  [MeasurableSpace H]
+  [BorelSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace H] [BorelSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/GaussianConfiguration.lean:45:0: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.gaussianSeriesConfiguration_measurable`:
+  [IsTopologicalAddGroup E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalAddGroup E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/GaussianConfiguration.lean:78:0: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.gaussianHilbertSeriesLimit_eq_tsum_ae`:
+  [MeasurableSpace H]
+  [BorelSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace H] [BorelSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/GaussianConfiguration.lean:90:0: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.gaussianSeriesConfiguration_eval_eq_tsum_ae`:
+  [IsTopologicalAddGroup E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalAddGroup E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/GaussianConfiguration.lean:105:0: automatically included section variable(s) unused in theorem `Pphi2Clean.Continuum.gaussianSeriesConfiguration_coeff_summable`:
+  [IsTopologicalAddGroup E]
+  [CompleteSpace H]
+  [MeasurableSpace H]
+  [BorelSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalAddGroup E] [CompleteSpace H] [MeasurableSpace H] [BorelSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AImathPPhi2Clean/GaussianConfiguration.lean:183:4: Unused tactic linter: `change Measurable (fun ω : WeakDual ℝ E => (ω : E → ℝ) f)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8886/9053] Replayed AImathPPhi2Clean.LatticeGaussianContinuumConsumer
+warning: AImathPPhi2Clean/LatticeGaussianContinuumConsumer.lean:21:4: Unused tactic linter: `change Measurable (fun ω : WeakDual ℝ E => (ω : E → ℝ) f)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/LatticeGaussianContinuumConsumer.lean:92:6: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+warning: AImathPPhi2Clean/LatticeGaussianContinuumConsumer.lean:155:23: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_smul, Pi.single_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/LatticeGaussianContinuumConsumer.lean:155:38: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_smul, Pi.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/LatticeGaussianContinuumConsumer.lean:242:13: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+⚠ [8887/9053] Replayed AImathPPhi2Clean.RealLatticeSpectralCovariance
+warning: AImathPPhi2Clean/RealLatticeSpectralCovariance.lean:28:6: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+warning: AImathPPhi2Clean/RealLatticeSpectralCovariance.lean:57:65: This simp argument is unused:
+  Finset.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.smul_apply, RingHom.id_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/RealLatticeSpectralCovariance.lean:101:21: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/RealLatticeSpectralCovariance.lean:115:13: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+⚠ [8888/9053] Replayed AImathPPhi2Clean.ConcreteLatticeOperator
+warning: AImathPPhi2Clean/ConcreteLatticeOperator.lean:236:27: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: AImathPPhi2Clean/ConcreteLatticeOperator.lean:237:4: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+warning: AImathPPhi2Clean/ConcreteLatticeOperator.lean:237:35: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: AImathPPhi2Clean/ConcreteLatticeOperator.lean:277:27: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: AImathPPhi2Clean/ConcreteLatticeOperator.lean:278:4: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+warning: AImathPPhi2Clean/ConcreteLatticeOperator.lean:278:35: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+⚠ [8889/9053] Replayed AImathPPhi2Clean.ConcreteLatticeCovariance
+warning: AImathPPhi2Clean/ConcreteLatticeCovariance.lean:65:4: Try `simp at hp` instead of `simpa using hp`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [8890/9053] Replayed AImathPPhi2Clean.PeriodicFourierLaplacian
+warning: AImathPPhi2Clean/PeriodicFourierLaplacian.lean:80:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/PeriodicFourierLaplacian.lean:87:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/PeriodicFourierLaplacian.lean:161:57: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [periodicFourierCharacter, Pi.neg_apply, mul_neg, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8891/9053] Replayed AImathPPhi2Clean.FourierMassResolvent
+warning: AImathPPhi2Clean/FourierMassResolvent.lean:92:2: Try `simp at h0` instead of `simpa using h0`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [8893/9053] Replayed AImathPPhi2Clean.ConcreteGaussianMoment
+warning: AImathPPhi2Clean/ConcreteGaussianMoment.lean:16:30: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mul_sum, mul_left_comm, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/ConcreteGaussianMoment.lean:16:56: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mul_sum, mul_assoc, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8895/9053] Replayed AImathPPhi2Clean.PhysicalLatticeGaussianBound
+warning: AImathPPhi2Clean/PhysicalLatticeGaussianBound.lean:22:27: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: AImathPPhi2Clean/PhysicalLatticeGaussianBound.lean:23:4: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+warning: AImathPPhi2Clean/PhysicalLatticeGaussianBound.lean:23:35: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: AImathPPhi2Clean/PhysicalLatticeGaussianBound.lean:19:31: Variable name `hmass` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmass
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8897/9053] Replayed AImathPPhi2Clean.PhysicalLatticeGaussianLaw
+warning: AImathPPhi2Clean/PhysicalLatticeGaussianLaw.lean:444:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ℹ [8898/9053] Replayed AImathPPhi2Clean.GibbsLatticeFourierPower
+info: AImathPPhi2Clean/GibbsLatticeFourierPower.lean:123:0: 'Pphi2Clean.UpstreamLattice.gibbsFourier_sum_kernel_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsLatticeFourierPower.lean:124:0: 'Pphi2Clean.UpstreamLattice.gibbsFourier_sum_prod_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsLatticeFourierPower.lean:125:0: 'Pphi2Clean.UpstreamLattice.gibbsFourier_sum_kernel_pow_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8899/9053] Replayed AImathPPhi2Clean.GibbsLatticeEnergyPairing
+info: AImathPPhi2Clean/GibbsLatticeEnergyPairing.lean:49:0: 'Pphi2Clean.UpstreamLattice.gibbsFourier_mesh_pair_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsLatticeEnergyPairing.lean:53:0: 'Pphi2Clean.UpstreamLattice.gibbs_integral_site_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsLatticeEnergyPairing.lean:54:0: 'Pphi2Clean.UpstreamLattice.gibbsFourier_sum_pair_kernel_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8901/9053] Replayed AImathPPhi2Clean.GibbsWickEnergyResidue
+info: AImathPPhi2Clean/GibbsWickEnergyResidue.lean:48:0: 'Pphi2Clean.UpstreamLattice.gibbsWickEnergy_error_eq_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8903/9053] Replayed AImathPPhi2Clean.GibbsWickPairing
+info: AImathPPhi2Clean/GibbsWickPairing.lean:73:0: 'Pphi2Clean.eval_wick_eq_wickMonomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickPairing.lean:74:0: 'Pphi2Clean.wick_pairing_of_stein' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8904/9053] Replayed AImathPPhi2Clean.GibbsWickEnergyStein
+info: AImathPPhi2Clean/GibbsWickEnergyStein.lean:69:0: 'Pphi2Clean.UpstreamLattice.gibbsWickEnergy_error_eq_residue_of_stein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8905/9053] Replayed AImathPPhi2Clean.GibbsGaussianPolynomial
+info: AImathPPhi2Clean/GibbsGaussianPolynomial.lean:40:0: 'Pphi2Clean.Continuum.finiteCovarianceGaussianMeasure_polynomial_pair_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8906/9053] Replayed AImathPPhi2Clean.GibbsPolynomialStein
+info: AImathPPhi2Clean/GibbsPolynomialStein.lean:58:0: 'Pphi2Clean.Continuum.gaussianReal_one_polynomial_stein' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8907/9053] Replayed AImathPPhi2Clean.GibbsProductStein
+info: AImathPPhi2Clean/GibbsProductStein.lean:33:0: 'Pphi2Clean.Continuum.productGaussian_coordinate_stein' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8908/9053] Replayed AImathPPhi2Clean.GibbsLinearStein
+info: AImathPPhi2Clean/GibbsLinearStein.lean:69:0: 'Pphi2Clean.Continuum.productGaussian_linear_polynomial_stein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8909/9053] Replayed AImathPPhi2Clean.GibbsPolynomialExpectation
+info: AImathPPhi2Clean/GibbsPolynomialExpectation.lean:64:0: 'Pphi2Clean.Continuum.finiteCovarianceGaussianMeasure_pairMoments_of_stein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8910/9053] Replayed AImathPPhi2Clean.GibbsCovarianceStein
+info: AImathPPhi2Clean/GibbsCovarianceStein.lean:78:0: 'Pphi2Clean.Continuum.finiteCovarianceGaussianMeasure_polynomial_stein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsCovarianceStein.lean:93:0: 'Pphi2Clean.Continuum.finiteCovarianceGaussianMeasure_wick_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8911/9053] Replayed AImathPPhi2Clean.GibbsFiniteCovarianceEnergy
+info: AImathPPhi2Clean/GibbsFiniteCovarianceEnergy.lean:50:0: 'Pphi2Clean.Continuum.gibbsWickEnergy_error_eq_residue_of_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8912/9053] Replayed AImathPPhi2Clean.GibbsMaskedSiteTest
+info: AImathPPhi2Clean/GibbsMaskedSiteTest.lean:78:0: 'Pphi2Clean.UpstreamLattice.gibbsMaskedSiteTest_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsMaskedSiteTest.lean:104:0: 'Pphi2Clean.UpstreamLattice.gibbsMaskedSiteTest_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsMaskedSiteTest.lean:129:0: 'Pphi2Clean.UpstreamLattice.gibbsMaskedSiteTest_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8913/9053] Replayed AImathPPhi2Clean.PeriodicFrequencyBox
+warning: AImathPPhi2Clean/PeriodicFrequencyBox.lean:40:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/PeriodicFrequencyBox.lean:44:58: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/PeriodicFrequencyBox.lean:50:28: This simp argument is unused:
+  ZMod.natCast_zmod_val
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [frequencyBoxMode]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8914/9053] Replayed AImathPPhi2Clean.PeriodicFourierCovarianceLimit
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:112:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:112:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:139:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:139:10: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:169:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:182:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:210:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:302:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:302:8: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:362:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:362:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:461:15: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:594:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:694:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:810:15: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.norm_conj, hDnorm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:848:56: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [div_eq_mul_inv, Finset.sum_mul, Finset.mul_sum, Complex.conj_ofReal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:1001:13: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:1154:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:1158:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:1346:5: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:1447:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:1427:13: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/PeriodicFourierCovarianceLimit.lean:1428:8: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8915/9053] Replayed AImathPPhi2Clean.GibbsActualLatticeEnergy
+warning: AImathPPhi2Clean/GibbsActualLatticeEnergy.lean:22:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/GibbsActualLatticeEnergy.lean:112:0: 'Pphi2Clean.UpstreamLattice.gibbsMaskedSiteTest_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualLatticeEnergy.lean:113:0: 'Pphi2Clean.UpstreamLattice.gibbsMaskedSiteTest_covariance_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualLatticeEnergy.lean:161:0: 'Pphi2Clean.UpstreamLattice.gibbsActualLatticeEnergy_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8916/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffVariance
+info: AImathPPhi2Clean/GibbsFixedCutoffVariance.lean:40:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarsePointVariance_eq_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffVariance.lean:41:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarsePointVariance_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8917/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffAmplitude
+info: AImathPPhi2Clean/GibbsFixedCutoffAmplitude.lean:66:0: 'Pphi2Clean.UpstreamLattice.gibbsMaskedSite_eq_mode_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffAmplitude.lean:67:0: 'Pphi2Clean.UpstreamLattice.gibbsModeAmplitude_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8918/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffAliasing
+info: AImathPPhi2Clean/GibbsFixedCutoffAliasing.lean:63:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_reduce_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffAliasing.lean:64:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_reduce_selfNeg_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffAliasing.lean:92:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_sum_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffAliasing.lean:96:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_sum_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8919/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffPolynomial
+info: AImathPPhi2Clean/GibbsFixedCutoffPolynomial.lean:56:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_sum_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffPolynomial.lean:57:0: 'Pphi2Clean.UpstreamLattice.gibbsZeroModePolynomial_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8920/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffL2
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:341:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_average_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:342:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_sum_power_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:343:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_sum_eval_fourier_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:344:0: 'Pphi2Clean.UpstreamLattice.gibbsZeroModeLp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:345:0: 'Pphi2Clean.UpstreamLattice.gibbsZeroModeLp_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:346:0: 'Pphi2Clean.UpstreamLattice.gibbsOutputModeLp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:347:0: 'Pphi2Clean.UpstreamLattice.gibbsOutputModeLp_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:348:0: 'Pphi2Clean.UpstreamLattice.gibbsOutputModeLp_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffL2.lean:349:0: 'Pphi2Clean.UpstreamLattice.gibbsOutputModesLp_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8921/9053] Replayed AImathPPhi2Clean.GibbsResidueTail
+warning: AImathPPhi2Clean/GibbsResidueTail.lean:23:19: `if_true` has been deprecated: Use `ite_true` instead
+warning: AImathPPhi2Clean/GibbsResidueTail.lean:28:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/GibbsResidueTail.lean:32:59: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: AImathPPhi2Clean/GibbsResidueTail.lean:39:0: 'Pphi2Clean.UpstreamLattice.gibbsResidueTail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsResidueTail.lean:73:0: 'Pphi2Clean.UpstreamLattice.gibbsLatticeResidueTail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8922/9053] Replayed AImathPPhi2Clean.GibbsResidueHolder
+warning: AImathPPhi2Clean/GibbsResidueHolder.lean:41:14: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+info: AImathPPhi2Clean/GibbsResidueHolder.lean:60:0: 'Pphi2Clean.UpstreamLattice.gibbsZeroSum_sum_prod_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsResidueHolder.lean:81:0: 'Pphi2Clean.UpstreamLattice.gibbs_prod_erase_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsResidueHolder.lean:127:0: 'Pphi2Clean.UpstreamLattice.gibbsZeroSum_holder_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsResidueHolder.lean:158:0: 'Pphi2Clean.UpstreamLattice.gibbsZeroSum_holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsResidueHolder.lean:202:0: 'Pphi2Clean.UpstreamLattice.gibbsResidue_single_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8923/9053] Replayed AImathPPhi2Clean.GibbsLatticeEnergyBound
+info: AImathPPhi2Clean/GibbsLatticeEnergyBound.lean:78:0: 'Pphi2Clean.UpstreamLattice.gibbsMassWeight_le_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsLatticeEnergyBound.lean:79:0: 'Pphi2Clean.UpstreamLattice.gibbsLatticeResidueTail_le_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsLatticeEnergyBound.lean:80:0: 'Pphi2Clean.UpstreamLattice.gibbsActualLatticeEnergy_le_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8924/9053] Replayed AImathPPhi2Clean.GibbsFrequencyShell
+info: AImathPPhi2Clean/GibbsFrequencyShell.lean:76:0: 'Pphi2Clean.UpstreamLattice.gibbsFrequencyShell_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFrequencyShell.lean:134:0: 'Pphi2Clean.UpstreamLattice.gibbsShellMajorant_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFrequencyShell.lean:135:0: 'Pphi2Clean.UpstreamLattice.gibbsMassWeight_shell_power_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFrequencyShell.lean:170:0: 'Pphi2Clean.UpstreamLattice.gibbsMassWeight_power_le_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8925/9053] Replayed AImathPPhi2Clean.GibbsCoarseVariance
+warning: AImathPPhi2Clean/GibbsCoarseVariance.lean:92:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsCoarseVariance.lean:101:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarseVariance_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8926/9053] Replayed AImathPPhi2Clean.GibbsCoarseStability
+warning: AImathPPhi2Clean/GibbsCoarseStability.lean:27:10: This simp argument is unused:
+  le_max_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: AImathPPhi2Clean/GibbsCoarseStability.lean:74:0: 'Pphi2Clean.wickMonomial_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCoarseStability.lean:75:0: 'Pphi2Clean.wickMonomial_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8927/9053] Replayed AImathPPhi2Clean.GibbsWickStability
+warning: AImathPPhi2Clean/GibbsWickStability.lean:21:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsWickStability.lean:93:0: 'Pphi2Clean.wickPolynomial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8928/9053] Replayed AImathPPhi2Clean.GibbsCoarseEnergyLower
+warning: AImathPPhi2Clean/GibbsCoarseEnergyLower.lean:34:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsCoarseEnergyLower.lean:41:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarseEnergy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8929/9053] Replayed AImathPPhi2Clean.GibbsNelsonCutoff
+info: AImathPPhi2Clean/GibbsNelsonCutoff.lean:74:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarseEnergy_polynomial_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8930/9053] Replayed AImathPPhi2Clean.GibbsFrequencyTail
+warning: AImathPPhi2Clean/GibbsFrequencyTail.lean:21:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/GibbsFrequencyTail.lean:22:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsFrequencyTail.lean:60:0: 'Pphi2Clean.UpstreamLattice.gibbsMassWeight_tail_power_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFrequencyTail.lean:61:0: 'Pphi2Clean.UpstreamLattice.gibbsShellMajorant_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8931/9053] Replayed AImathPPhi2Clean.GibbsLatticeEnergyRate
+warning: AImathPPhi2Clean/GibbsLatticeEnergyRate.lean:65:18: `if_true` has been deprecated: Use `ite_true` instead
+warning: AImathPPhi2Clean/GibbsLatticeEnergyRate.lean:37:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsLatticeEnergyRate.lean:100:0: 'Pphi2Clean.UpstreamLattice.gibbsActualLatticeEnergy_uniform_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8932/9053] Replayed AImathPPhi2Clean.GibbsPolynomialEnergyRate
+info: AImathPPhi2Clean/GibbsPolynomialEnergyRate.lean:122:0: 'Pphi2Clean.UpstreamLattice.gibbsActualLatticePolynomialEnergy_uniform_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8933/9053] Replayed AImathPPhi2Clean.GibbsNelsonEvent
+info: AImathPPhi2Clean/GibbsNelsonEvent.lean:34:0: 'Pphi2Clean.UpstreamLattice.gibbsNelson_negative_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8934/9053] Replayed AImathPPhi2Clean.GibbsWickCoefficients
+info: AImathPPhi2Clean/GibbsWickCoefficients.lean:74:0: 'Pphi2Clean.UpstreamLattice.gibbsWickPotential_complex_coeff_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsWickCoefficients.lean:75:0: 'Pphi2Clean.UpstreamLattice.gibbsWickPotential_natDegree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickCoefficients.lean:76:0: 'Pphi2Clean.UpstreamLattice.gibbsMaskedPolynomialEnergy_eq_eval_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8935/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffSiteBox
+info: AImathPPhi2Clean/GibbsFixedCutoffSiteBox.lean:25:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarseSite_eq_torus_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffSiteBox.lean:64:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarsePolynomialEnergy_eq_boxZeroMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8936/9053] Replayed AImathPPhi2Clean.GibbsSiteModeGaussian
+info: AImathPPhi2Clean/GibbsSiteModeGaussian.lean:71:0: 'Pphi2Clean.UpstreamLattice.gibbsSiteMode_family_hasGaussianLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsSiteModeGaussian.lean:72:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteMode_family_hasGaussianLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsSiteModeGaussian.lean:73:0: 'Pphi2Clean.UpstreamLattice.gibbsSiteMode_part_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsSiteModeGaussian.lean:74:0: 'Pphi2Clean.UpstreamLattice.gibbsSiteMode_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8937/9053] Replayed AImathPPhi2Clean.GibbsSiteModeCovariance
+info: AImathPPhi2Clean/GibbsSiteModeCovariance.lean:87:0: 'Pphi2Clean.UpstreamLattice.gibbsSiteModeProbe_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsSiteModeCovariance.lean:88:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteMode_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsSiteModeCovariance.lean:89:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteMode_covariance_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8938/9053] Replayed AImathPPhi2Clean.GibbsSiteModeBlock
+warning: AImathPPhi2Clean/GibbsSiteModeBlock.lean:30:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/GibbsSiteModeBlock.lean:35:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/GibbsSiteModeBlock.lean:35:69: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsSiteModeBlock.lean:72:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteMode_covariance_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8939/9053] Replayed AImathPPhi2Clean.GibbsSiteModeIndependent
+info: AImathPPhi2Clean/GibbsSiteModeIndependent.lean:94:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteMode_iIndepFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsSiteModeIndependent.lean:95:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteMode_map_eq_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8940/9053] Replayed AImathPPhi2Clean.GibbsCommonNoiseScalar
+warning: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:18:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:24:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:42:13: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:60:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:75:0: 'Pphi2Clean.UpstreamLattice.gibbsCommonNoiseCoupling_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:76:0: 'Pphi2Clean.UpstreamLattice.gibbsCommonNoiseCoupling_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:77:0: 'Pphi2Clean.UpstreamLattice.gibbsCommonNoiseCoupling_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:78:0: 'Pphi2Clean.UpstreamLattice.gibbsCommonNoiseCoupling_cost_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsCommonNoiseScalar.lean:79:0: 'Pphi2Clean.UpstreamLattice.gibbsSiteMode_commonNoiseCost_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8941/9053] Replayed AImathPPhi2Clean.GibbsCommonNoiseFinite
+info: AImathPPhi2Clean/GibbsCommonNoiseFinite.lean:50:0: 'Pphi2Clean.UpstreamLattice.gibbsFiniteCommonNoiseCoupling_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsCommonNoiseFinite.lean:51:0: 'Pphi2Clean.UpstreamLattice.gibbsFiniteCommonNoiseCoupling_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8942/9053] Replayed AImathPPhi2Clean.GibbsActualCommonNoise
+info: AImathPPhi2Clean/GibbsActualCommonNoise.lean:46:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteMode_commonNoise_firstMarginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualCommonNoise.lean:95:0: 'Pphi2Clean.UpstreamLattice.gibbsResolvedSiteMode_commonNoise_firstMarginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualCommonNoise.lean:126:0: 'Pphi2Clean.UpstreamLattice.gibbsResolvedModeAmplitude_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualCommonNoise.lean:127:0: 'Pphi2Clean.UpstreamLattice.gibbsResolvedCommonNoise_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualCommonNoise.lean:153:0: 'Pphi2Clean.UpstreamLattice.gibbsResolvedCommonNoise_continuum_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8943/9053] Replayed AImathPPhi2Clean.GibbsResolvedJointEnergy
+info: AImathPPhi2Clean/GibbsResolvedJointEnergy.lean:91:0: 'Pphi2Clean.UpstreamLattice.gibbsResolvedSiteMode_coarseEnergy_joint_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8944/9053] Replayed AImathPPhi2Clean.GibbsCountableNoise
+info: AImathPPhi2Clean/GibbsCountableNoise.lean:129:0: 'Pphi2Clean.UpstreamLattice.gibbsNoiseRepresentative_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCountableNoise.lean:130:0: 'Pphi2Clean.UpstreamLattice.gibbsNoiseRepresentative_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCountableNoise.lean:131:0: 'Pphi2Clean.UpstreamLattice.gibbsResolvedNoiseIndex_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsCountableNoise.lean:132:0: 'Pphi2Clean.UpstreamLattice.gibbsCanonicalBoxParts_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCountableNoise.lean:133:0: 'Pphi2Clean.UpstreamLattice.gibbsCanonicalNoiseIndex_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCountableNoise.lean:134:0: 'Pphi2Clean.UpstreamLattice.gibbsCountableNoise_joint_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsCountableNoise.lean:193:0: 'Pphi2Clean.UpstreamLattice.gibbsActualCoarseEnergy_countableNoise_joint_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8945/9053] Replayed AImathPPhi2Clean.GibbsFullResidueNoise
+warning: AImathPPhi2Clean/GibbsFullResidueNoise.lean:117:42: `if_false` has been deprecated: Use `ite_false` instead
+warning: AImathPPhi2Clean/GibbsFullResidueNoise.lean:117:52: `if_true` has been deprecated: Use `ite_true` instead
+info: AImathPPhi2Clean/GibbsFullResidueNoise.lean:130:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFullResidue_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8946/9053] Replayed AImathPPhi2Clean.GibbsNelsonMarkov
+warning: AImathPPhi2Clean/GibbsNelsonMarkov.lean:30:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+info: AImathPPhi2Clean/GibbsNelsonMarkov.lean:76:0: 'Pphi2Clean.UpstreamLattice.gibbsNelson_exp_tail_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8947/9053] Replayed AImathPPhi2Clean.GibbsNelsonMomentGrowth
+info: AImathPPhi2Clean/GibbsNelsonMomentGrowth.lean:52:0: 'Pphi2Clean.UpstreamLattice.gibbsNelson_exp_tail_of_polynomial_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8948/9053] Replayed AImathPPhi2Clean.GibbsGaussianNoisePolynomial
+info: AImathPPhi2Clean/GibbsGaussianNoisePolynomial.lean:121:0: 'Pphi2Clean.UpstreamLattice.gibbsPolynomialEnergyError_noise_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsGaussianNoisePolynomial.lean:122:0: 'Pphi2Clean.UpstreamLattice.gibbsMaskedPolynomialEnergy_sub_eq_wickError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8949/9053] Replayed AImathPPhi2Clean.GibbsCoarseEnergyComparison
+info: AImathPPhi2Clean/GibbsCoarseEnergyComparison.lean:61:0: 'Pphi2Clean.UpstreamLattice.gibbsActualCoarseEnergy_pair_uniform_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8950/9053] Replayed AImathPPhi2Clean.GibbsFullSiteNoise
+info: AImathPPhi2Clean/GibbsFullSiteNoise.lean:95:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSite_countableNoise_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8951/9053] Replayed AImathPPhi2Clean.GibbsSharedResidueIndex
+warning: AImathPPhi2Clean/GibbsSharedResidueIndex.lean:61:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AImathPPhi2Clean/GibbsSharedResidueIndex.lean:65:65: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: AImathPPhi2Clean/GibbsSharedResidueIndex.lean:96:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedSiteSample_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsSharedResidueIndex.lean:97:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedResidueIndex_on_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8952/9053] Replayed AImathPPhi2Clean.GibbsSharedSiteError
+info: AImathPPhi2Clean/GibbsSharedSiteError.lean:84:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedSiteSample_fourier_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsSharedSiteError.lean:85:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedSiteSample_energy_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8953/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffTorus
+info: AImathPPhi2Clean/GibbsFixedCutoffTorus.lean:74:0: 'Pphi2Clean.UpstreamLattice.gibbsTorus_integral_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffTorus.lean:75:0: 'Pphi2Clean.UpstreamLattice.gibbsFixedCutoff_physicalIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8954/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffWickEnergy
+info: AImathPPhi2Clean/GibbsFixedCutoffWickEnergy.lean:56:0: 'Pphi2Clean.UpstreamLattice.gibbsWickFixedCutoff_average_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffWickEnergy.lean:95:0: 'Pphi2Clean.UpstreamLattice.gibbsGaussianLinear_memLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffWickEnergy.lean:96:0: 'Pphi2Clean.UpstreamLattice.gibbsGaussianLinear_prod_memLp_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsFixedCutoffWickEnergy.lean:154:0: 'Pphi2Clean.UpstreamLattice.gibbsWickSharedNoise_fixedCutoff_L2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8955/9053] Replayed AImathPPhi2Clean.GibbsCountableCutoffL2
+info: AImathPPhi2Clean/GibbsCountableCutoffL2.lean:109:0: 'Pphi2Clean.UpstreamLattice.gibbsResolvedCoarseEnergy_countable_L2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8956/9053] Replayed AImathPPhi2Clean.GibbsSharedModeOrientation
+info: AImathPPhi2Clean/GibbsSharedModeOrientation.lean:49:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedSiteSample_canonicalMode_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8957/9053] Replayed AImathPPhi2Clean.GibbsOrientedSiteSample
+info: AImathPPhi2Clean/GibbsOrientedSiteSample.lean:107:0: 'Pphi2Clean.UpstreamLattice.gibbsOrientedSiteSample_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsOrientedSiteSample.lean:108:0: 'Pphi2Clean.UpstreamLattice.gibbsOrientedSiteSample_canonicalMode_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8958/9053] Replayed AImathPPhi2Clean.GibbsNestedCutoff
+info: AImathPPhi2Clean/GibbsNestedCutoff.lean:190:0: 'Pphi2Clean.UpstreamLattice.gibbsCanonicalCoarseEnergy_pair_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsNestedCutoff.lean:253:0: 'Pphi2Clean.UpstreamLattice.gibbsCanonicalCoarseEnergy_pair_uniform_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8959/9053] Replayed AImathPPhi2Clean.GibbsTorusEnergyL2
+warning: AImathPPhi2Clean/GibbsTorusEnergyL2.lean:94:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsTorusEnergyL2.lean:99:0: 'Pphi2Clean.UpstreamLattice.gibbsCanonicalTorusEnergy_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: AImathPPhi2Clean/GibbsTorusEnergyL2.lean:151:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsTorusEnergyL2.lean:161:0: 'Pphi2Clean.UpstreamLattice.gibbsCanonicalCoarseEnergy_diagonal_L2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8960/9053] Replayed AImathPPhi2Clean.GibbsOrientedCoarseEnergy
+info: AImathPPhi2Clean/GibbsOrientedCoarseEnergy.lean:63:0: 'Pphi2Clean.UpstreamLattice.gibbsOrientedSiteSample_signedMode_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsOrientedCoarseEnergy.lean:64:0: 'Pphi2Clean.UpstreamLattice.gibbsOrientedSiteSample_coarseEnergy_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8961/9053] Replayed AImathPPhi2Clean.GibbsActualEnergyL2
+info: AImathPPhi2Clean/GibbsActualEnergyL2.lean:151:0: 'Pphi2Clean.UpstreamLattice.gibbsEvenNoise_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualEnergyL2.lean:173:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSharedEnergy_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualEnergyL2.lean:174:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedCutoffRadius_spec' depends on axioms: [propext, Quot.sound]
+⚠ [8962/9053] Replayed AImathPPhi2Clean.ArbitraryDimParameters
+info: AImathPPhi2Clean/ArbitraryDimParameters.lean:33:26: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: AImathPPhi2Clean/ArbitraryDimParameters.lean:33:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/ArbitraryDimParameters.lean:39:41: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: AImathPPhi2Clean/ArbitraryDimParameters.lean:39:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8963/9053] Replayed AImathPPhi2Clean.RealFourierTestFunctions
+warning: AImathPPhi2Clean/RealFourierTestFunctions.lean:11:56: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/RealFourierTestFunctions.lean:35:54: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/RealFourierTestFunctions.lean:68:15: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/RealFourierTestFunctions.lean:76:15: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8964/9053] Replayed AImathPPhi2Clean.RealFourierSecondMoment
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:172:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:172:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:187:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:215:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:172:19: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_pos hself]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:174:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:201:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:206:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:218:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:245:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:254:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:260:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:260:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:266:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:296:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:324:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:329:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:329:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:300:52: Variable name `hmass` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmass
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:346:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:346:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:351:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:351:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:364:52: Variable name `hmass` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmass
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:397:24: This simp argument is unused:
+  hnegqr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hqr', hqn', hnegn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:397:32: This simp argument is unused:
+  hnegn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hqr', hqn', hnegqr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:404:26: This simp argument is unused:
+  hqrr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hqr', hqn', hqnn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:404:32: This simp argument is unused:
+  hqnn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hqr', hqn', hqrr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:412:52: Variable name `hmass` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmass
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:466:52: Variable name `hmass` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmass
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/RealFourierSecondMoment.lean:580:52: Variable name `hmass` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmass
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8965/9053] Replayed AImathPPhi2Clean.GaussianModeArbitraryDim
+info: AImathPPhi2Clean/GaussianModeArbitraryDim.lean:108:0: 'Pphi2Clean.ArbitraryDimGaussian.rawFourierProbeMoment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GaussianModeArbitraryDim.lean:109:0: 'Pphi2Clean.ArbitraryDimGaussian.expectedRawEnergy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8966/9053] Replayed AImathPPhi2Clean.RawAtomicGaussianArbitraryDim
+info: AImathPPhi2Clean/RawAtomicGaussianArbitraryDim.lean:78:0: 'Pphi2Clean.ArbitraryDimGaussian.actualRawAtomicLift_integral_norm_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/RawAtomicGaussianArbitraryDim.lean:79:0: 'Pphi2Clean.ArbitraryDimGaussian.actualExpectedRawEnergy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8967/9053] Replayed AImathPPhi2Clean.RawAtomicGaussianTargetTailArbitraryDim
+warning: AImathPPhi2Clean/RawAtomicGaussianTargetTailArbitraryDim.lean:42:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/RawAtomicGaussianTargetTailArbitraryDim.lean:52:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/RawAtomicGaussianTargetTailArbitraryDim.lean:59:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: AImathPPhi2Clean/RawAtomicGaussianTargetTailArbitraryDim.lean:72:0: 'Pphi2Clean.ArbitraryDimGaussian.actualExpectedTargetTail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8968/9053] Replayed AImathPPhi2Clean.RawLiftDimensionArbitraryDim
+info: AImathPPhi2Clean/RawLiftDimensionArbitraryDim.lean:78:0: 'Pphi2Clean.ArbitraryDimRawLift.siteCoefficient_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/RawLiftDimensionArbitraryDim.lean:79:0: 'Pphi2Clean.ArbitraryDimRawLift.rawAtomicFourierLift_mem_energyCarrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8969/9053] Replayed AImathPPhi2Clean.RawAtomicGaussianSiteIdentityArbitraryDim
+warning: AImathPPhi2Clean/RawAtomicGaussianSiteIdentityArbitraryDim.lean:32:0: automatically included section variable(s) unused in theorem `Pphi2Clean.ArbitraryDimGaussian.physicalRawLiftDim_eq_site_sum`:
+  [Parameters]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Parameters] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: AImathPPhi2Clean/RawAtomicGaussianSiteIdentityArbitraryDim.lean:65:0: 'Pphi2Clean.ArbitraryDimGaussian.physicalRawLiftDim_eq_site_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8970/9053] Replayed AImathPPhi2Clean.RawAtomicGaussianAtomicIdentityArbitraryDim
+warning: AImathPPhi2Clean/RawAtomicGaussianAtomicIdentityArbitraryDim.lean:47:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: AImathPPhi2Clean/RawAtomicGaussianAtomicIdentityArbitraryDim.lean:33:33: Variable name `hmass` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmass
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: AImathPPhi2Clean/RawAtomicGaussianAtomicIdentityArbitraryDim.lean:59:0: 'Pphi2Clean.ArbitraryDimGaussian.actualRawAtomicLift_eq_rawAtomicFourierLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/RawAtomicGaussianAtomicIdentityArbitraryDim.lean:60:0: 'Pphi2Clean.ArbitraryDimGaussian.actualRawAtomicLift_target_weight_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8971/9053] Replayed AImathPPhi2Clean.RawAtomicGaussianTargetSpaceArbitraryDim
+warning: AImathPPhi2Clean/RawAtomicGaussianTargetSpaceArbitraryDim.lean:75:64: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: AImathPPhi2Clean/RawAtomicGaussianTargetSpaceArbitraryDim.lean:124:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTargetLift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/RawAtomicGaussianTargetSpaceArbitraryDim.lean:125:0: 'Pphi2Clean.ArbitraryDimGaussian.continuous_actualTargetLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8972/9053] Replayed AImathPPhi2Clean.ActualTargetGaussianMeasureArbitraryDim
+info: AImathPPhi2Clean/ActualTargetGaussianMeasureArbitraryDim.lean:76:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTargetGaussianMeasure_coordinate_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/ActualTargetGaussianMeasureArbitraryDim.lean:147:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTargetGaussianMeasure_integral_tail_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/ActualTargetGaussianMeasureArbitraryDim.lean:226:0: 'Pphi2Clean.ArbitraryDimGaussian.actualExpectedTargetTail_fixedVolume_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/ActualTargetGaussianMeasureArbitraryDim.lean:228:0: Pphi2Clean.ArbitraryDimGaussian.actualTargetProbabilityMeasure_fixedVolume [Parameters] (L mass : ℝ) (hL : 0 < L)
+  (hmass : 0 < mass) (n : ℕ) : ProbabilityMeasure ↥TargetCompletion
+info: AImathPPhi2Clean/ActualTargetGaussianMeasureArbitraryDim.lean:229:0: Pphi2Clean.ArbitraryDimGaussian.actualExpectedTargetTail_fixedVolume_tendsto_zero [Parameters] (L mass : ℝ) (hL : 0 < L)
+  (hmass : 0 < mass) (n : ℕ) :
+  Tendsto (fun R => actualExpectedTargetTail (n + 1) R (L / ↑(n + 1)) mass L ⋯ hmass hL) atTop (𝓝 0)
+info: AImathPPhi2Clean/ActualTargetGaussianMeasureArbitraryDim.lean:230:0: 'Pphi2Clean.ArbitraryDimGaussian.actualExpectedTargetTail_fixedVolume_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/ActualTargetGaussianMeasureArbitraryDim.lean:243:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTargetGaussianMeasure_isProbability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/ActualTargetGaussianMeasureArbitraryDim.lean:244:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTargetGaussianMeasure_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8973/9053] Replayed AImathPPhi2Clean.TargetTruncationArbitraryDim
+info: AImathPPhi2Clean/TargetTruncationArbitraryDim.lean:382:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTargetProbabilityMeasure_fixedVolume_prokhorov_subsequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/TargetTruncationArbitraryDim.lean:383:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTargetProbabilityMeasure_fixedVolume_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/TargetTruncationArbitraryDim.lean:384:0: 'Pphi2Clean.ArbitraryDimGaussian.isCompact_targetEnergyBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/TargetTruncationArbitraryDim.lean:386:0: 'Pphi2Clean.ArbitraryDimGaussian.target_isCompact_of_uniform_truncation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/TargetTruncationArbitraryDim.lean:388:0: 'Pphi2Clean.ArbitraryDimGaussian.targetFrequency_tail_norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/TargetTruncationArbitraryDim.lean:389:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTargetGaussianMeasure_integral_truncation_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8974/9053] Replayed AImathPPhi2Clean.TargetCylinderArbitraryDim
+info: AImathPPhi2Clean/TargetCylinderArbitraryDim.lean:123:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTarget_fixedVolume_exists_weak_limit_of_finite_marginal_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/TargetCylinderArbitraryDim.lean:124:0: 'Pphi2Clean.ArbitraryDimGaussian.target_cylinder_sigma_eq_borel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/TargetCylinderArbitraryDim.lean:125:0: 'Pphi2Clean.ArbitraryDimGaussian.target_probabilityMeasure_ext_of_finite_marginals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/TargetCylinderArbitraryDim.lean:126:0: 'Pphi2Clean.ArbitraryDimGaussian.target_weak_limits_eq_of_finite_marginals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8977/9053] Replayed AImathPPhi2Clean.FiniteRealFamilyMeasure
+warning: AImathPPhi2Clean/FiniteRealFamilyMeasure.lean:7:18: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/FiniteRealFamilyMeasure.lean:7:31: Variable name `hmass` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmass
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8978/9053] Replayed AImathPPhi2Clean.FiniteRealFamilyCovarianceConvergence
+warning: AImathPPhi2Clean/FiniteRealFamilyCovarianceConvergence.lean:51:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8980/9053] Replayed AImathPPhi2Clean.FiniteRealFamilyCovarianceQuadratic
+warning: AImathPPhi2Clean/FiniteRealFamilyCovarianceQuadratic.lean:30:10: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+warning: AImathPPhi2Clean/FiniteRealFamilyCovarianceQuadratic.lean:32:10: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+⚠ [8981/9053] Replayed AImathPPhi2Clean.FiniteRealFamilyVarianceIdentity
+warning: AImathPPhi2Clean/FiniteRealFamilyVarianceIdentity.lean:44:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: AImathPPhi2Clean/FiniteRealFamilyVarianceIdentity.lean:57:6: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: AImathPPhi2Clean/FiniteRealFamilyVarianceIdentity.lean:61:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: AImathPPhi2Clean/FiniteRealFamilyVarianceIdentity.lean:89:14: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+⚠ [8982/9053] Replayed AImathPPhi2Clean.PeriodicTorusL2
+warning: AImathPPhi2Clean/PeriodicTorusL2.lean:76:77: This simp argument is unused:
+  div_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [UnitAddTorus.mFourier, ContinuousMap.coe_mk, fourier_coe_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/PeriodicTorusL2.lean:86:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/PeriodicTorusL2.lean:86:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8984/9053] Replayed AImathPPhi2Clean.PeriodicTorusH1
+warning: AImathPPhi2Clean/PeriodicTorusH1.lean:89:63: This simp argument is unused:
+  Ne.symm hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [periodicEnergyGradient_apply, lp.single_apply, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/PeriodicTorusH1.lean:132:50: This simp argument is unused:
+  Finset.sum_pi_single
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lp.coeFn_sum, lp.coeFn_single]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/PeriodicTorusH1.lean:134:50: This simp argument is unused:
+  Finset.sum_pi_single
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lp.coeFn_sum, lp.coeFn_single]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8986/9053] Replayed AImathPPhi2Clean.FiniteRealFamilyWeakLimitInterface
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:41:40: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:48:43: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:66:46: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:110:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:120:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:146:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:157:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:172:5: Variable name `T` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:406:46: This simp argument is unused:
+  real_inner_smul_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [v, real_inner_comm, inner_sum, real_inner_smul_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:545:5: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:547:5: Variable name `hfactor` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hfactor
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:596:10: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:601:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:698:10: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:701:12: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: AImathPPhi2Clean/FiniteRealFamilyWeakLimitInterface.lean:708:14: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+⚠ [8988/9053] Replayed AImathPPhi2Clean.TargetFiniteMarginalArbitraryDim
+warning: AImathPPhi2Clean/TargetFiniteMarginalArbitraryDim.lean:122:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/TargetFiniteMarginalArbitraryDim.lean:130:0: 'Pphi2Clean.ArbitraryDimGaussian.targetFiniteGaussianLimit_isGaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/TargetFiniteMarginalArbitraryDim.lean:131:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTarget_fixedVolume_finite_marginal_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8989/9053] Replayed AImathPPhi2Clean.ActualWeakLimitArbitraryDim
+info: AImathPPhi2Clean/ActualWeakLimitArbitraryDim.lean:65:0: 'Pphi2Clean.ArbitraryDimGaussian.actualTarget_fixedVolume_weak_limit_existsUnique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8990/9053] Replayed AImathPPhi2Clean.OptimalRegularityNyquistLift
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:114:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:211:44: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:959:4: Unused tactic linter: `change Real.sin _ = (Complex.exp ((↑_ : ℂ) * Complex.I)).im` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1224:16: This simp argument is unused:
+  Complex.add_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.add_im, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1224:32: This simp argument is unused:
+  Complex.add_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.add_re, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1224:48: This simp argument is unused:
+  Complex.mul_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.add_re, Complex.add_im, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1224:64: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.add_re, Complex.add_im, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1250:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1251:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1259:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1346:15: `if_true` has been deprecated: Use `ite_true` instead
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1337:15: This simp argument is unused:
+  actualSymmetricNyquistCarrierLift
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [actualSymmetricNyquistCarrierLiftDirect, symmetricNyquistCarrierSiteVector,
+    symmetricNyquistLatticeFourierCarrierLift, optimalRegularityFourierEmbedding, optimalRegularityWeightedCoefficients,
+    symmetricNyquistSplitCoefficients, symmetricNyquistLatticeCoefficient, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1338:6: This simp argument is unused:
+  actualSymmetricNyquistCarrierLiftDirect
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [actualSymmetricNyquistCarrierLift, symmetricNyquistCarrierSiteVector,
+    symmetricNyquistLatticeFourierCarrierLift, optimalRegularityFourierEmbedding, optimalRegularityWeightedCoefficients,
+    symmetricNyquistSplitCoefficients, symmetricNyquistLatticeCoefficient, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1386:10: This simp argument is unused:
+  actualSymmetricNyquistCarrierLift
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [actualSymmetricNyquistCarrierLiftDirect, symmetricNyquistCarrierSiteVector,
+    symmetricNyquistLatticeFourierCarrierLift, optimalRegularityFourierEmbedding, optimalRegularityWeightedCoefficients,
+    symmetricNyquistSplitCoefficients, symmetricNyquistLatticeCoefficient, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1387:6: This simp argument is unused:
+  actualSymmetricNyquistCarrierLiftDirect
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [actualSymmetricNyquistCarrierLift, symmetricNyquistCarrierSiteVector,
+    symmetricNyquistLatticeFourierCarrierLift, optimalRegularityFourierEmbedding, optimalRegularityWeightedCoefficients,
+    symmetricNyquistSplitCoefficients, symmetricNyquistLatticeCoefficient, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1393:6: This simp argument is unused:
+  symmetricNyquistLatticeCoefficient
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [actualSymmetricNyquistCarrierLift, actualSymmetricNyquistCarrierLiftDirect,
+    symmetricNyquistCarrierSiteVector, symmetricNyquistLatticeFourierCarrierLift, optimalRegularityFourierEmbedding,
+    optimalRegularityWeightedCoefficients, symmetricNyquistSplitCoefficients, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1536:8: `if_true` has been deprecated: Use `ite_true` instead
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1645:10: This simp argument is unused:
+  Complex.norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.norm_real, Complex.norm_pow, norm_inv, Complex.norm_natCast,
+    Real.norm_of_nonneg (Real.sqrt_nonneg weight), ← inv_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1645:47: This simp argument is unused:
+  Complex.norm_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.norm_mul, Complex.norm_real, norm_inv, Complex.norm_natCast,
+    Real.norm_of_nonneg (Real.sqrt_nonneg weight), ← inv_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1646:16: This simp argument is unused:
+  Complex.norm_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.norm_mul, Complex.norm_real, Complex.norm_pow, norm_inv,
+    Real.norm_of_nonneg (Real.sqrt_nonneg weight), ← inv_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1652:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1652:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1681:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1688:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1681:10: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1688:10: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1776:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1776:14: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1869:14: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [actualSymmetricNyquistCarrierLift_coordinate_eq_zero_outside d N s _ k.val hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:1931:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2114:55: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv, mul_inv_rev, mul_assoc, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2124:0: Definition `_private.AImathPPhi2Clean.OptimalRegularityNyquistLift.0.Pphi2Clean.Continuum.optimalRegularityAuxiliaryParameters` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2138:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2205:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2258:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2260:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2324:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2356:0: 'Pphi2Clean.Continuum.optimalRegularityFiniteGaussianLimit_eq_resolvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2357:0: 'Pphi2Clean.Continuum.optimalRegularityLift_weak_limit_existsUnique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2358:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistProbabilityMeasure_finite_marginal_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2359:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistCarrierLift_interior_eq_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2360:0: 'Pphi2Clean.Continuum.symmetricNyquistModes_mem_and_share_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2361:0: 'Pphi2Clean.Continuum.integerLatticeMode_eventually_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2362:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_coordinate_second_moment_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2363:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_norm_sq_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2364:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_compact_containment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2365:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_uniform_fourier_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2366:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_coordinate_sq_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2367:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_norm_sq_eq_coordinate_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2368:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_norm_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2369:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistCarrierLift_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2370:0: 'Pphi2Clean.Continuum.optimalRegularityFourierCompletion_norm_sq_eq_modes_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2371:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistCarrierLift_coordinate_eq_zero_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2372:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistCarrierLift_norm_sq_eq_modes_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2373:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_coordinate_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2374:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_coordinate_second_moment_eq_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2375:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_coordinate_second_moment_eq_resolvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2376:0: 'Pphi2Clean.Continuum.symmetricNyquistCarrier_normalization_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2377:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_coordinate_second_moment_eq_normalized_resolvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2378:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_coordinate_second_moment_le_resolvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2379:0: 'Pphi2Clean.Continuum.symmetricNyquistFiberShare_sq_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2380:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_coordinate_second_moment_le_summable_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2381:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_total_coordinate_second_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2549:0: 'Pphi2Clean.Continuum.symmetricNyquistCoordinate_mem_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2550:0: 'Pphi2Clean.Continuum.symmetricNyquistSplitCoefficients_eq_zero_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2551:0: 'Pphi2Clean.Continuum.nyquistShare_mul_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2552:0: 'Pphi2Clean.Continuum.symmetricNyquistModes_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2553:0: 'Pphi2Clean.Continuum.symmetricNyquistSplitCoefficients_conjSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2554:0: 'Pphi2Clean.Continuum.continuous_symmetricNyquistFourierLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2555:0: 'Pphi2Clean.Continuum.symmetricNyquistFourierLift_conjSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2556:0: 'Pphi2Clean.Continuum.symmetricNyquistLatticeCoefficient_conjSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2557:0: 'Pphi2Clean.Continuum.continuous_symmetricNyquistLatticeFieldLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2558:0: 'Pphi2Clean.Continuum.symmetricNyquistLatticeFieldLift_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2559:0: 'Pphi2Clean.Continuum.continuousFourierCharacter_at_latticeSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2560:0: 'Pphi2Clean.Continuum.symmetricNyquistFourierLift_at_latticeSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2561:0: 'Pphi2Clean.Continuum.symmetricNyquistLatticeFieldLift_at_latticeSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2562:0: 'Pphi2Clean.Continuum.symmetricNyquistLatticeFieldLift_reconstructs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2563:0: 'Pphi2Clean.Continuum.optimalRegularityWeightedCoefficients_memLp2_of_finite_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2564:0: 'Pphi2Clean.Continuum.optimalRegularity_frequency_norm_sq_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2565:0: 'Pphi2Clean.Continuum.optimalRegularity_resolvent_weight_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2566:0: 'Pphi2Clean.Continuum.fixedVolumeMassSymbolReal_ge_signed_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2567:0: 'Pphi2Clean.Continuum.symmetricNyquistLatticeFourierCarrierLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2568:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistCarrierLiftDirect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2569:0: 'Pphi2Clean.Continuum.continuous_actualSymmetricNyquistCarrierLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2570:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistCarrierLift_eq_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2571:0: 'Pphi2Clean.Continuum.finiteFourierCoefficient_actual_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2572:0: 'Pphi2Clean.Continuum.finiteFourierCoefficient_actual_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2573:0: 'Pphi2Clean.Continuum.weakDual_fin_coordinate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2574:0: 'Pphi2Clean.Continuum.finiteFourierCoefficient_actual_re_eq_probe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2575:0: 'Pphi2Clean.Continuum.finiteFourierCoefficient_actual_im_eq_probe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2576:0: 'Pphi2Clean.Continuum.actualLatticeFourierRealProbe_reindex_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2577:0: 'Pphi2Clean.Continuum.actualLatticeFourierImagProbe_reindex_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2578:0: 'Pphi2Clean.Continuum.actualLatticeFourier_real_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2579:0: 'Pphi2Clean.Continuum.actualLatticeFourier_imag_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2580:0: 'Pphi2Clean.Continuum.actualLatticeFourier_real_covariance_eq_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2581:0: 'Pphi2Clean.Continuum.actualLatticeFourier_imag_covariance_eq_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2582:0: 'Pphi2Clean.Continuum.actualLatticeFourierCoefficient_norm_sq_eq_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2583:0: 'Pphi2Clean.Continuum.discreteFourierGreenPairing_cos_sin_eq_resolvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2584:0: 'Pphi2Clean.Continuum.actualLatticeFourierCoefficient_norm_sq_eq_resolvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2585:0: 'Pphi2Clean.Continuum.continuous_actualSymmetricNyquistCarrierLiftDirect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2586:0: 'Pphi2Clean.Continuum.measurable_actualSymmetricNyquistCarrierLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2587:0: 'Pphi2Clean.Continuum.actualSymmetricNyquistGaussianMeasure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2588:0: 'Pphi2Clean.Continuum.symmetricNyquistResidueFiber_shares_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2589:0: 'Pphi2Clean.Continuum.symmetricNyquistResidueFiber_shares_sq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2590:0: 'Pphi2Clean.Continuum.symmetricNyquistLatticeResidueFiber_shares_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2591:0: 'Pphi2Clean.Continuum.symmetricNyquistCoordinate_residue_surjective' depends on axioms: [propext, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2592:0: 'Pphi2Clean.Continuum.symmetricNyquistModes_residue_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2593:0: 'Pphi2Clean.Continuum.symmetricNyquistModes_fiberWeighted_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2594:0: 'Pphi2Clean.Continuum.symmetricNyquistResidueFiber_card_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2595:0: 'Pphi2Clean.Continuum.symmetricNyquistFiberShare_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/OptimalRegularityNyquistLift.lean:2597:0: 'Pphi2Clean.Continuum.symmetricNyquistModes_subset_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8991/9053] Replayed AImathPPhi2Clean.GibbsSharedNyquistCoordinates
+warning: AImathPPhi2Clean/GibbsSharedNyquistCoordinates.lean:24:91: `if_true` has been deprecated: Use `ite_true` instead
+info: AImathPPhi2Clean/GibbsSharedNyquistCoordinates.lean:93:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedNyquist_coordinate_tendsto_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8992/9053] Replayed AImathPPhi2Clean.GibbsSharedNyquistMoment
+warning: AImathPPhi2Clean/GibbsSharedNyquistMoment.lean:97:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/GibbsSharedNyquistMoment.lean:98:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/GibbsSharedNyquistMoment.lean:98:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: AImathPPhi2Clean/GibbsSharedNyquistMoment.lean:122:0: 'Pphi2Clean.UpstreamLattice.gibbsNyquistMomentMajorant_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsSharedNyquistMoment.lean:123:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedNyquist_coordinate_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsSharedNyquistMoment.lean:124:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedNyquist_coordinate_second_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8993/9053] Replayed AImathPPhi2Clean.GibbsSharedNyquistCarrier
+warning: AImathPPhi2Clean/GibbsSharedNyquistCarrier.lean:25:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AImathPPhi2Clean/GibbsSharedNyquistCarrier.lean:28:19: `if_true` has been deprecated: Use `ite_true` instead
+info: AImathPPhi2Clean/GibbsSharedNyquistCarrier.lean:68:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedTorusCoefficient_lintegral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsSharedNyquistCarrier.lean:69:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedTorusCoefficient_memℓp_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+warning: AImathPPhi2Clean/GibbsSharedNyquistCarrier.lean:81:31: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+info: AImathPPhi2Clean/GibbsSharedNyquistCarrier.lean:100:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedTorusField_coordinate_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsSharedNyquistCarrier.lean:101:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedTorusField_aemeasurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8994/9053] Replayed AImathPPhi2Clean.GibbsSharedNyquistConvergence
+warning: AImathPPhi2Clean/GibbsSharedNyquistConvergence.lean:110:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/GibbsSharedNyquistConvergence.lean:111:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/GibbsSharedNyquistConvergence.lean:121:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedNyquist_capped_sq_sum_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsSharedNyquistConvergence.lean:171:0: 'Pphi2Clean.UpstreamLattice.gibbsSharedNyquist_tendstoInMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8995/9053] Replayed AImathPPhi2Clean.GibbsWickDegreeSpan
+info: AImathPPhi2Clean/GibbsWickDegreeSpan.lean:133:0: 'Pphi2Clean.mvPolynomial_eval_mem_wickDegreeSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickDegreeSpan.lean:153:0: 'Pphi2Clean.UpstreamLattice.gibbsPolynomialEnergyError_mem_wickDegreeSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8996/9053] Replayed AImathPPhi2Clean.GibbsWickL2Span
+info: AImathPPhi2Clean/GibbsWickL2Span.lean:90:0: 'Pphi2Clean.UpstreamLattice.gibbsPolynomialEnergyError_toLp_mem_wickL2DegreeSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsWickL2Span.lean:92:0: 'Pphi2Clean.wickMultiEval_memLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickL2Span.lean:93:0: 'Pphi2Clean.wickDegreeSpan_toLp_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickL2Span.lean:94:0: 'Pphi2Clean.mvPolynomial_eval_toLp_mem_wickL2DegreeSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8997/9053] Replayed AImathPPhi2Clean.GibbsWickOrthogonality
+info: AImathPPhi2Clean/GibbsWickOrthogonality.lean:91:0: 'Pphi2Clean.gaussianReal_one_wick_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickOrthogonality.lean:92:0: 'Pphi2Clean.wickMultiEval_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickOrthogonality.lean:93:0: 'Pphi2Clean.wickMultiEval_sq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickOrthogonality.lean:94:0: 'Pphi2Clean.wickL2MultiEval_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickOrthogonality.lean:95:0: 'Pphi2Clean.wickL2MultiEval_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickOrthogonality.lean:96:0: 'Pphi2Clean.wickL2MultiEval_inner_eq_zero_of_degree_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickOrthogonality.lean:97:0: 'Pphi2Clean.wickL2MultiEval_sum_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8998/9053] Replayed AImathPPhi2Clean.GibbsWickMultiblock
+info: AImathPPhi2Clean/GibbsWickMultiblock.lean:82:0: 'Pphi2Clean.wick_stein_of_stein' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickMultiblock.lean:83:0: 'Pphi2Clean.wick_multiblock_of_stein' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickMultiblock.lean:84:0: 'Pphi2Clean.gaussianReal_one_wick_multiblock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickMultiblock.lean:85:0: 'Pphi2Clean.wickMultiEval_multiblock_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8999/9053] Replayed AImathPPhi2Clean.GibbsWickCoordinateRecurrence
+info: AImathPPhi2Clean/GibbsWickCoordinateRecurrence.lean:151:0: 'Pphi2Clean.wickMultiEval_multiblock_factorization_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickCoordinateRecurrence.lean:152:0: 'Pphi2Clean.wickMultiEval_coordinate_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickCoordinateRecurrence.lean:153:0: 'Pphi2Clean.wickMultiEval_labeled_coordinate_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickCoordinateRecurrence.lean:154:0: 'Pphi2Clean.wickMultiEval_finite_family_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9000/9053] Replayed AImathPPhi2Clean.GibbsWickPairingCount
+info: AImathPPhi2Clean/GibbsWickPairingCount.lean:201:0: 'Pphi2Clean.wickMultiEval_eq_pairingCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickPairingCount.lean:202:0: 'Pphi2Clean.wickPairingCount_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickPairingCount.lean:203:0: 'Pphi2Clean.wickPairingCount_labeled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickPairingCount.lean:204:0: 'Pphi2Clean.wickPairingCount_recurrence_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickPairingCount.lean:205:0: 'Pphi2Clean.wickMultiEval_moment_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickPairingCount.lean:206:0: 'Pphi2Clean.wickPairingCount_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickPairingCount.lean:207:0: 'Pphi2Clean.wickMultiEval_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9001/9053] Replayed AImathPPhi2Clean.GibbsWickSlotRecurrence
+warning: AImathPPhi2Clean/GibbsWickSlotRecurrence.lean:97:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+ℹ [9002/9053] Replayed AImathPPhi2Clean.GibbsWickSlotDiagrams
+info: AImathPPhi2Clean/GibbsWickSlotDiagrams.lean:292:0: 'Pphi2Clean.wickSlotMoment_le_card_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9003/9053] Replayed AImathPPhi2Clean.GibbsWickDiagramContraction
+info: AImathPPhi2Clean/GibbsWickDiagramContraction.lean:133:0: 'Pphi2Clean.wickDiagramEndpoint_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickDiagramContraction.lean:134:0: 'Pphi2Clean.wickDiagramIncidentSlotEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickDiagramContraction.lean:135:0: 'Pphi2Clean.wickDiagram_tensor_contraction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9004/9053] Replayed AImathPPhi2Clean.GibbsWickTensorNormalization
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:170:0: 'Pphi2Clean.wickTupleCounts_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:171:0: 'Pphi2Clean.wickTupleCounts_comp_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:172:0: 'Pphi2Clean.wickTupleCounts_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:173:0: 'Pphi2Clean.wickTupleCounts_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:174:0: 'Pphi2Clean.mem_wickTupleProfiles_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:175:0: 'Pphi2Clean.wickTuple_weighted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:176:0: 'Pphi2Clean.wickOrderedTensor_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:177:0: 'Pphi2Clean.wickOrderedTensor_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:178:0: 'Pphi2Clean.wickOrderedTensor_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorNormalization.lean:179:0: 'Pphi2Clean.wickOrderedTensor_L2_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9005/9053] Replayed AImathPPhi2Clean.GibbsWickTensorMoments
+info: AImathPPhi2Clean/GibbsWickTensorMoments.lean:79:0: 'Pphi2Clean.wickMultiEval_multiblock_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorMoments.lean:80:0: 'Pphi2Clean.wickExpansion_moment_eq_pairingCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorMoments.lean:81:0: 'Pphi2Clean.wickTensor_mixed_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorMoments.lean:82:0: 'Pphi2Clean.wickTensor_power_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9006/9053] Replayed AImathPPhi2Clean.GibbsWickDiagramSum
+info: AImathPPhi2Clean/GibbsWickDiagramSum.lean:135:0: 'Pphi2Clean.wickSlotDiagram_weighted_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickDiagramSum.lean:136:0: 'Pphi2Clean.wickSlotDiagram_weighted_tensor_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickDiagramSum.lean:176:0: 'Pphi2Clean.wickSlotMoment_weighted_tensor_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickDiagramSum.lean:196:0: 'Pphi2Clean.wickSlotIntegral_weighted_tensor_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9007/9053] Replayed AImathPPhi2Clean.GibbsWickTensorBound
+info: AImathPPhi2Clean/GibbsWickTensorBound.lean:114:0: 'Pphi2Clean.wickTensor_product_eq_slot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorBound.lean:115:0: 'Pphi2Clean.wickTensor_mixed_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorBound.lean:116:0: 'Pphi2Clean.wickTensor_power_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickTensorBound.lean:117:0: 'Pphi2Clean.wickHomogeneous_power_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9008/9053] Replayed AImathPPhi2Clean.GibbsWickLpBound
+info: AImathPPhi2Clean/GibbsWickLpBound.lean:148:0: 'Pphi2Clean.wickExpansion_power_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickLpBound.lean:149:0: 'Pphi2Clean.wickHomogeneous_power_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickLpBound.lean:150:0: 'Pphi2Clean.wickHomogeneous_even_lintegral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickLpBound.lean:151:0: 'Pphi2Clean.wickHomogeneous_even_eLpNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickLpBound.lean:152:0: 'Pphi2Clean.wickHomogeneous_eLpNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickLpBound.lean:153:0: 'Pphi2Clean.wickHomogeneous_eLpNorm_polynomial_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickLpBound.lean:154:0: 'Pphi2Clean.wickHomogeneous_lintegral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9009/9053] Replayed AImathPPhi2Clean.GibbsWickChaosDecomposition
+info: AImathPPhi2Clean/GibbsWickChaosDecomposition.lean:136:0: 'Pphi2Clean.wickDegreeSpan_exists_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickChaosDecomposition.lean:137:0: 'Pphi2Clean.wickDegreeProfiles_sum_by_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickChaosDecomposition.lean:138:0: 'Pphi2Clean.wickHomogeneous_norm_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickChaosDecomposition.lean:139:0: 'Pphi2Clean.wickExpansion_toLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickChaosDecomposition.lean:140:0: 'Pphi2Clean.wickDegreeSpan_exists_L2_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickChaosDecomposition.lean:141:0: 'Pphi2Clean.wickDegreeSpan_norm_eq_sqrt_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9010/9053] Replayed AImathPPhi2Clean.GibbsStandardNoiseMoments
+info: AImathPPhi2Clean/GibbsStandardNoiseMoments.lean:68:0: 'Pphi2Clean.UpstreamLattice.gibbsActualEnergy_moments_of_standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsStandardNoiseMoments.lean:83:0: 'Pphi2Clean.UpstreamLattice.gibbsActualEnergy_exp_tail_of_standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9011/9053] Replayed AImathPPhi2Clean.GibbsStandardNoiseWeights
+info: AImathPPhi2Clean/GibbsStandardNoiseWeights.lean:71:0: 'Pphi2Clean.UpstreamLattice.gibbsActualEnergy_weightSq_of_standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9012/9053] Replayed AImathPPhi2Clean.GibbsGaussianPolynomialMoments
+info: AImathPPhi2Clean/GibbsGaussianPolynomialMoments.lean:166:0: 'Pphi2Clean.wickDegreeSpan_eLpNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsGaussianPolynomialMoments.lean:167:0: 'Pphi2Clean.wickDegreeSpan_lintegral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsGaussianPolynomialMoments.lean:168:0: 'Pphi2Clean.UpstreamLattice.standardGaussianPolynomialMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsGaussianPolynomialMoments.lean:169:0: 'Pphi2Clean.UpstreamLattice.gibbsActualEnergy_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsGaussianPolynomialMoments.lean:170:0: 'Pphi2Clean.UpstreamLattice.gibbsActualEnergy_exp_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsGaussianPolynomialMoments.lean:171:0: 'Pphi2Clean.UpstreamLattice.gibbsActualEnergy_weightSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9013/9053] Replayed AImathPPhi2Clean.GibbsActualWeightUI
+info: AImathPPhi2Clean/GibbsActualWeightUI.lean:118:0: 'Pphi2Clean.eLpNorm_one_restrict_le_eLpNorm_two_mul_sqrt_measure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWeightUI.lean:119:0: 'Pphi2Clean.lintegral_ofReal_restrict_le_eLpNorm_two_mul_sqrt_measure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWeightUI.lean:120:0: 'Pphi2Clean.normalizedDensityMeasure_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWeightUI.lean:121:0: 'Pphi2Clean.normalizedDensityMeasure_event_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWeightUI.lean:178:0: 'Pphi2Clean.uniformIntegrable_of_uniform_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWeightUI.lean:179:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSharedWeight_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWeightUI.lean:180:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSharedWeight_uniformIntegrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9014/9053] Replayed AImathPPhi2Clean.GibbsActualMeasureLimit
+info: AImathPPhi2Clean/GibbsActualMeasureLimit.lean:241:0: 'Pphi2Clean.gibbsWithDensity_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualMeasureLimit.lean:242:0: 'Pphi2Clean.gibbsTiltLaw_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualMeasureLimit.lean:243:0: 'Pphi2Clean.gibbsTiltLaw_id_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualMeasureLimit.lean:244:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteLaw_nyquist_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualMeasureLimit.lean:245:0: 'Pphi2Clean.UpstreamLattice.gibbsSiteNyquistLift_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualMeasureLimit.lean:246:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSharedTilt_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9015/9053] Replayed AImathPPhi2Clean.GibbsActualNNRealKernelBridge
+warning: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:41:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:301:0: 'Pphi2Clean.UpstreamLattice.gibbsLatticeMultiplier_one_eq_massWeightNN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:302:0: 'Pphi2Clean.UpstreamLattice.gibbsLatticeMultiplier_coarse_eq_massWeightNNCoarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:303:0: 'Pphi2Clean.UpstreamLattice.gibbsLatticeMultiplier_tuple_sum_eq_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:304:0: 'Pphi2Clean.UpstreamLattice.gibbsLatticeMultiplier_coarse_tuple_sum_eq_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:305:0: 'Pphi2Clean.UpstreamLattice.gibbsLatticeMultiplier_cutoff_tuple_difference_eq_power_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:306:0: 'Pphi2Clean.UpstreamLattice.gibbsMassWeightNN_power_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:307:0: 'Pphi2Clean.UpstreamLattice.gibbsMassWeightNN_tail_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:308:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFiniteGroupCutoffWick_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualNNRealKernelBridge.lean:309:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFiniteGroupCutoffWick_shell_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9016/9053] Replayed AImathPPhi2Clean.GibbsSobolevWeightShell
+info: AImathPPhi2Clean/GibbsSobolevWeightShell.lean:98:0: 'Pphi2Clean.UpstreamLattice.gibbsSobolevWeightShellMajorant_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsSobolevWeightShell.lean:99:0: 'Pphi2Clean.UpstreamLattice.gibbsSobolevWeight_power_sum_le_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9017/9053] Replayed AImathPPhi2Clean.GibbsWickConvolutionBounds
+info: AImathPPhi2Clean/GibbsWickConvolutionBounds.lean:95:0: 'Pphi2Clean.exists_wick_convolution_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickConvolutionBounds.lean:96:0: 'Pphi2Clean.wickYoung_reciprocal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickConvolutionBounds.lean:97:0: 'Pphi2Clean.finiteGroupConvolution_sum_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickConvolutionBounds.lean:98:0: 'Pphi2Clean.young_summand_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9018/9053] Replayed AImathPPhi2Clean.GibbsWickWeightedHolder
+info: AImathPPhi2Clean/GibbsWickWeightedHolder.lean:58:0: 'Pphi2Clean.finiteGroupWeightedHolder_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickWeightedHolder.lean:59:0: 'Pphi2Clean.exists_wick_sobolev_holder_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9019/9053] Replayed AImathPPhi2Clean.GibbsWickCutoffExponentSequence
+info: AImathPPhi2Clean/GibbsWickCutoffExponentSequence.lean:126:0: 'Pphi2Clean.exists_wick_cutoff_exponent_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9020/9053] Replayed AImathPPhi2Clean.GibbsActualSobolevCutoff
+info: AImathPPhi2Clean/GibbsActualSobolevCutoff.lean:203:0: 'Pphi2Clean.UpstreamLattice.gibbsSobolevWeightNN_power_sum_le_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualSobolevCutoff.lean:204:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSobolevCutoffWeighted_power_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualSobolevCutoff.lean:205:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSobolevCutoffWeighted_power_bound_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9021/9053] Replayed AImathPPhi2Clean.GibbsActualWickNyquistTail
+warning: AImathPPhi2Clean/GibbsActualWickNyquistTail.lean:16:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AImathPPhi2Clean/GibbsActualWickNyquistTail.lean:54:25: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/GibbsActualWickNyquistTail.lean:124:34: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: AImathPPhi2Clean/GibbsActualWickNyquistTail.lean:159:0: 'Pphi2Clean.UpstreamLattice.symmetricNyquistSobolev_weighted_budget_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickNyquistTail.lean:160:0: 'Pphi2Clean.UpstreamLattice.gibbsNyquistSobolevWeight_le_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickNyquistTail.lean:161:0: 'Pphi2Clean.UpstreamLattice.symmetricNyquistModes_share_sq_budget_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickNyquistTail.lean:162:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickNyquistVariance_mass_budget_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9022/9053] Replayed AImathPPhi2Clean.GibbsLatticeFourierPairing
+warning: AImathPPhi2Clean/GibbsLatticeFourierPairing.lean:36:12: This simp argument is unused:
+  F
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_add, two_mul, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: AImathPPhi2Clean/GibbsLatticeFourierPairing.lean:38:0: 'Pphi2Clean.UpstreamLattice.gibbsFourier_sum_pair_kernel_pow_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9023/9053] Replayed AImathPPhi2Clean.GibbsWickFourierVariance
+info: AImathPPhi2Clean/GibbsWickFourierVariance.lean:352:0: 'Pphi2Clean.UpstreamLattice.integral_weighted_sum_mul_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickFourierVariance.lean:353:0: 'Pphi2Clean.UpstreamLattice.gibbsWickFourier_coefficient_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsWickFourierVariance.lean:354:0: 'Pphi2Clean.UpstreamLattice.integral_weighted_two_sums_mul_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsWickFourierVariance.lean:355:0: 'Pphi2Clean.UpstreamLattice.gibbsWickFourier_cross_coefficient_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsWickFourierVariance.lean:356:0: 'Pphi2Clean.UpstreamLattice.gibbsWickFourier_error_second_moment_of_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsWickFourierVariance.lean:357:0: 'Pphi2Clean.UpstreamLattice.integral_wick_difference_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9024/9053] Replayed AImathPPhi2Clean.GibbsActualWickFourierVariance
+warning: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:62:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:83:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickPair_local_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:223:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickDifference_four_term_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:277:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickDifference_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:390:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickDifference_fourier_coefficient_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+warning: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:438:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:480:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickFourier_coefficient_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+warning: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:550:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:571:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickFourier_coarse_coefficient_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+warning: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:647:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: AImathPPhi2Clean/GibbsActualWickFourierVariance.lean:669:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickFourier_coarse_cross_coefficient_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9025/9053] Replayed AImathPPhi2Clean.GibbsActualWickFourierCutoffError
+warning: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:13:9: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:196:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:197:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:198:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:199:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:182:66: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, sub_mul, mul_sub, Pi.add_apply, Pi.sub_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:183:8: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, sub_mul, mul_sub, Pi.add_apply, Pi.sub_apply, Pi.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:310:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickFourier_cutoff_error_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFourierCutoffError.lean:341:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickFourier_cutoff_error_second_moment_power_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9026/9053] Replayed AImathPPhi2Clean.GibbsActualWickNormalizedCoefficient
+info: AImathPPhi2Clean/GibbsActualWickNormalizedCoefficient.lean:93:0: 'Pphi2Clean.UpstreamLattice.gibbsActualNormalizedWickFourier_cutoff_error_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9027/9053] Replayed AImathPPhi2Clean.GibbsActualWickNyquistCarrier
+info: AImathPPhi2Clean/GibbsActualWickNyquistCarrier.lean:206:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickCutoffErrorCarrier_norm_sq_eq_modes_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickNyquistCarrier.lean:207:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickDifference_site_pair_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickNyquistCarrier.lean:208:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickCutoffErrorCarrier_integral_norm_sq_eq_modes_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickNyquistCarrier.lean:209:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickCutoffErrorCarrier_coordinate_eq_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9028/9053] Replayed AImathPPhi2Clean.GibbsActualWickCoordinateIntegrability
+info: AImathPPhi2Clean/GibbsActualWickCoordinateIntegrability.lean:158:0: 'Pphi2Clean.UpstreamLattice.integrable_weighted_sum_mul_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickCoordinateIntegrability.lean:159:0: 'Pphi2Clean.UpstreamLattice.gibbsActualNormalizedWickFourierCutoffErrorCoefficient_mul_star_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickCoordinateIntegrability.lean:160:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickCutoffErrorCarrier_coordinate_sq_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickCoordinateIntegrability.lean:161:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickCutoffErrorCarrier_gaussian_integral_norm_sq_eq_modes_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9029/9053] Replayed AImathPPhi2Clean.GibbsActualWickGaussianEnergy
+warning: AImathPPhi2Clean/GibbsActualWickGaussianEnergy.lean:237:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/GibbsActualWickGaussianEnergy.lean:291:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickCutoffErrorCarrier_gaussian_uniform_tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickGaussianEnergy.lean:292:0: '_private.AImathPPhi2Clean.GibbsActualWickGaussianEnergy.0.Pphi2Clean.UpstreamLattice.complex_norm_sq_eq_mul_star_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickGaussianEnergy.lean:293:0: 'Pphi2Clean.UpstreamLattice.gibbsActualNormalizedWickFourierCutoffErrorCoefficient_integral_norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickGaussianEnergy.lean:294:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickCutoffErrorCarrier_gaussian_integral_norm_sq_eq_variance_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickGaussianEnergy.lean:295:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickCutoffErrorCarrier_gaussian_integral_norm_sq_le_lattice_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9030/9053] Replayed AImathPPhi2Clean.GibbsWickVanishingTail
+info: AImathPPhi2Clean/GibbsWickVanishingTail.lean:57:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWick_gaussian_vanishing_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9031/9053] Replayed AImathPPhi2Clean.GibbsActualWickOneTail
+info: AImathPPhi2Clean/GibbsActualWickOneTail.lean:79:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickOne_gaussian_vanishing_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9032/9053] Replayed AImathPPhi2Clean.GibbsWickSharedTail
+warning: AImathPPhi2Clean/GibbsWickSharedTail.lean:25:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: AImathPPhi2Clean/GibbsWickSharedTail.lean:104:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWick_shared_gaussian_vanishing_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9033/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffWickLift
+info: AImathPPhi2Clean/GibbsFixedCutoffWickLift.lean:68:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarseWickNyquistLift_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9034/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffWickSupport
+info: AImathPPhi2Clean/GibbsFixedCutoffWickSupport.lean:89:0: 'Pphi2Clean.UpstreamLattice.gibbsCoarseWickNyquistLift_coordinate_eq_zero_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9035/9053] Replayed AImathPPhi2Clean.GibbsFixedCutoffWickCarrierL2
+info: AImathPPhi2Clean/GibbsFixedCutoffWickCarrierL2.lean:187:0: 'Pphi2Clean.UpstreamLattice.gibbsActualCoarseWickCarrier_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9036/9053] Replayed AImathPPhi2Clean.GibbsWickRemoveCutoff
+info: AImathPPhi2Clean/GibbsWickRemoveCutoff.lean:43:0: 'Pphi2Clean.UpstreamLattice.gibbsWick_remove_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9037/9053] Replayed AImathPPhi2Clean.GibbsActualWickFullL2
+warning: AImathPPhi2Clean/GibbsActualWickFullL2.lean:31:84: `if_true` has been deprecated: Use `ite_true` instead
+warning: AImathPPhi2Clean/GibbsActualWickFullL2.lean:92:4: Unused tactic linter: `change X n z = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: AImathPPhi2Clean/GibbsActualWickFullL2.lean:110:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFullWickCarrier_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9038/9053] Replayed AImathPPhi2Clean.GibbsWickFiniteFamily
+warning: AImathPPhi2Clean/GibbsWickFiniteFamily.lean:32:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+info: AImathPPhi2Clean/GibbsWickFiniteFamily.lean:44:0: 'Pphi2Clean.tendstoInMeasure_pi_of_forall' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9039/9053] Replayed AImathPPhi2Clean.GibbsActualWickVector
+info: AImathPPhi2Clean/GibbsActualWickVector.lean:90:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSharedWickVector_tendstoInMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9040/9053] Replayed AImathPPhi2Clean.GibbsWickExplicitShellBounds
+info: AImathPPhi2Clean/GibbsWickExplicitShellBounds.lean:74:0: 'Pphi2Clean.UpstreamLattice.gibbsShiftedPSeries_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsWickExplicitShellBounds.lean:75:0: 'Pphi2Clean.UpstreamLattice.gibbsShellMajorant_explicit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsWickExplicitShellBounds.lean:76:0: 'Pphi2Clean.UpstreamLattice.gibbsSobolevWeightShell_explicit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9041/9053] Replayed AImathPPhi2Clean.GibbsWickFactorialBudget
+warning: AImathPPhi2Clean/GibbsWickFactorialBudget.lean:31:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: AImathPPhi2Clean/GibbsWickFactorialBudget.lean:77:0: 'Pphi2Clean.UpstreamLattice.gibbsHierarchy_covarianceShell_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsWickFactorialBudget.lean:78:0: 'Pphi2Clean.UpstreamLattice.gibbsHierarchy_factorial_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9042/9053] Replayed AImathPPhi2Clean.GibbsWickWeightedConvolutionBound
+warning: AImathPPhi2Clean/GibbsWickWeightedConvolutionBound.lean:51:52: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AImathPPhi2Clean/GibbsWickWeightedConvolutionBound.lean:51:52: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: AImathPPhi2Clean/GibbsWickWeightedConvolutionBound.lean:59:0: 'Pphi2Clean.finiteGroupConvolutionPower_weighted_holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9043/9053] Replayed AImathPPhi2Clean.GibbsWickActualWeightedMomentBound
+info: AImathPPhi2Clean/GibbsWickActualWeightedMomentBound.lean:79:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSobolevWeightedConvolutionPower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9044/9053] Replayed AImathPPhi2Clean.GibbsActualWickFullCoefficient
+info: AImathPPhi2Clean/GibbsActualWickFullCoefficient.lean:81:0: 'Pphi2Clean.UpstreamLattice.gibbsActualNormalizedWickFourierCoefficient_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9045/9053] Replayed AImathPPhi2Clean.GibbsActualWickFullCarrierMoment
+info: AImathPPhi2Clean/GibbsActualWickFullCarrierMoment.lean:140:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFullWickCarrier_norm_sq_eq_modes_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFullCarrierMoment.lean:141:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFullWickCarrier_coordinate_eq_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFullCarrierMoment.lean:142:0: 'Pphi2Clean.UpstreamLattice.gibbsActualNormalizedWickFourierCoefficient_mul_star_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFullCarrierMoment.lean:143:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFullWickCarrier_coordinate_sq_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9046/9053] Replayed AImathPPhi2Clean.GibbsActualWickFullCarrierBudget
+info: AImathPPhi2Clean/GibbsActualWickFullCarrierBudget.lean:160:0: 'Pphi2Clean.UpstreamLattice.gibbsActualNormalizedWickFourierCoefficient_integral_norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFullCarrierBudget.lean:161:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFullWickCarrier_gaussian_integral_norm_sq_eq_modes_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickFullCarrierBudget.lean:162:0: 'Pphi2Clean.UpstreamLattice.gibbsActualFullWickCarrier_gaussian_integral_norm_sq_le_lattice_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9047/9053] Replayed AImathPPhi2Clean.GibbsActualWickFactorialMoment
+info: AImathPPhi2Clean/GibbsActualWickFactorialMoment.lean:140:0: 'Pphi2Clean.UpstreamLattice.gibbsActualWickHierarchy_factorial_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9048/9053] Replayed AImathPPhi2Clean.GibbsActualWickHierarchyLp
+info: AImathPPhi2Clean/GibbsActualWickHierarchyLp.lean:82:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSharedWickCarrier_memLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickHierarchyLp.lean:83:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSharedWickCarrier_factorial_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9049/9053] Replayed AImathPPhi2Clean.GibbsActualWickHierarchy
+warning: AImathPPhi2Clean/GibbsActualWickHierarchy.lean:18:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/GibbsActualWickHierarchy.lean:151:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteWickHierarchy_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickHierarchy.lean:152:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteWickHierarchy_tendsto_of_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9050/9053] Replayed AImathPPhi2Clean.GibbsActualWickHierarchyLimit
+info: AImathPPhi2Clean/GibbsActualWickHierarchyLimit.lean:86:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteWickHierarchy_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9051/9053] Replayed AImathPPhi2Clean.GibbsActualWickHierarchyProjection
+warning: AImathPPhi2Clean/GibbsActualWickHierarchyProjection.lean:11:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/GibbsActualWickHierarchyProjection.lean:42:0: 'Pphi2Clean.UpstreamLattice.gibbsWickHierarchyProject_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AImathPPhi2Clean/GibbsActualWickHierarchyProjection.lean:43:0: 'Pphi2Clean.UpstreamLattice.gibbsWickHierarchyProject_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9052/9053] Built AImathPPhi2Clean.GibbsActualWickVectorLimit (6.0s)
+warning: AImathPPhi2Clean/GibbsActualWickVectorLimit.lean:14:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/GibbsActualWickVectorLimit.lean:87:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteWickVector_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9053/9053] Built AImathPPhi2Clean.GibbsActualWickHierarchyMarginals (6.5s)
+warning: AImathPPhi2Clean/GibbsActualWickHierarchyMarginals.lean:11:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: AImathPPhi2Clean/GibbsActualWickHierarchyMarginals.lean:44:0: 'Pphi2Clean.UpstreamLattice.gibbsActualSiteWickHierarchy_project_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (9053 jobs).
