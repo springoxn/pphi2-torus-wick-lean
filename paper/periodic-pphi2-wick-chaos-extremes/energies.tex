@@ -1,0 +1,260 @@
+\section{Wick energies and finite-group convolution}\label{sec:energies}
+
+The energy comparison must retain the arithmetic of the actual grid.
+We use counting convolution on the dual group $G_N=(\mathbb Z/N\mathbb Z)^2$.
+All constants below may depend on $L$, the mass and the polynomial, but
+are independent of $N$ and the truncation radius.
+
+\begin{lemma}[Wick covariance]\label{lem:wickcov}
+Let $U,V$ be jointly centred real Gaussian variables, with variances
+$c,d$ and covariance $a$. Then
+\[
+ \E[W_j(U;c)W_\ell(V;d)]=\ind_{j=\ell}\,j!a^j.
+\]
+\end{lemma}
+\begin{proof}
+The expectation of the product of the two generating functions
+in~\eqref{eq:wick} is $\exp(at u)$. Comparing derivatives at the origin
+gives the formula. Gaussian exponential integrability justifies these
+finite differentiations.
+\end{proof}
+
+For $N>4R$, let $\phi_{N,R}$ retain the signed Fourier frequencies
+$|k|_\infty\le R$ of $\phi_N$. For $N\le4R$, put
+$\phi_{N,R}=\phi_N$. Write $c_{N,R}=\E\phi_{N,R}(x)^2$ and set
+\[
+ V_{N,R}=h^2\sum_x\sum_{j=0}^r a_jW_j(\phi_{N,R}(x);c_{N,R}).
+\]
+The retained set is symmetric, so the field is real. Denote its
+covariance coefficients on $G_N$ by $b_{N,R}$. They satisfy
+$0\le b_{N,R}\le b_N$.
+
+\begin{proposition}[Uniform energy truncation]\label{prop:cutoff}
+There is $C<\infty$ such that, for all integer $R\ge1$,
+\[
+ \sup_N\norm{V_N-V_{N,R}}_{L^2(\Prob)}
+       \le C(R+1)^{-1/r}.
+\]
+The corresponding continuum energies satisfy the same bound for the
+removal of frequencies above $R$.
+\end{proposition}
+\begin{proof}
+Put $A_{j,N}=h^2\sum_xW_j(\phi_N(x);c_N)$ and define $A_{j,N,R}$
+likewise. The coarse field is a Gaussian orthogonal projection.
+Consequently its cross-covariance with the full field is the coarse
+covariance $C_{N,R}(x-y)$. In the squared difference of the two integrated Wick powers, the two cross terms have this covariance and cancel one copy of the coarse square term. Lemma~\ref{lem:wickcov} thus gives
+\[
+ \norm{A_{j,N}-A_{j,N,R}}_2^2
+   =j!h^4\sum_{x,y}\bigl(C_N(x-y)^j-C_{N,R}(x-y)^j\bigr).
+\]
+Write each covariance as its finite Fourier expansion. Each ordered $j$-tuple contributes the product of its coefficients times a character whose frequency is the sum of the tuple entries in $G_N$. The sum over $x,y$ is $N^4$ for the zero residue and vanishes for every other residue. Since $h^4N^4=L^4$, this gives
+\begin{equation}\label{eq:energyconvolution}
+ \norm{A_{j,N}-A_{j,N,R}}_2^2
+   =j!L^4\bigl[b_N^{*j}(0)-b_{N,R}^{*j}(0)\bigr].
+\end{equation}
+The terms of degrees zero and one have zero difference. Different
+degrees are orthogonal in $L^2(\Prob)$.
+
+For $j\ge2$, set $u=j/(j-1)$. Using signed representatives and
+\eqref{eq:chord}, shell counting in two dimensions yields
+\[
+ \norm{b_N}_{\ell^u(G_N)}\le C_j,\qquad
+ \norm{b_N-b_{N,R}}_{\ell^u(G_N)}
+                  \le C_j(R+1)^{-2/j}.
+\]
+Indeed, the $u$th power of the second norm is bounded by
+$C\sum_{n>R}n^{1-2u}\le C(R+1)^{2-2u}$. If $N\le4R$ the
+difference vanishes. Telescoping the convolution difference produces
+$j$ terms, each with one tail factor and $j-1$ full or coarse factors.
+Young's inequality bounds each term at zero by the product of the
+$j$ indicated $\ell^u$ norms. After $\ell$ factors, the reciprocal
+output exponent is $1-\ell/j$, ending at zero after $j$ factors.
+Thus the bracket in~\eqref{eq:energyconvolution} is at most
+$C_j(R+1)^{-2/j}$. Taking square roots and summing the finitely many
+degrees proves the assertion. The argument on $\mathbb Z^2$, with
+$b(k)$ in place of $b_N$, proves the continuum statement.
+\end{proof}
+
+\begin{proposition}[Common-noise energy limit]\label{prop:energy}
+The continuum energies $V_R$ converge in $L^2(\Prob)$ to a finite
+random variable $V$, and $V_N\to V$ in $L^2(\Prob)$. A Borel version
+of $V$ is a function of the continuum field $X$.
+\end{proposition}
+\begin{proof}
+The continuum part of Proposition~\ref{prop:cutoff} makes $V_R$
+Cauchy in $L^2$. Fix $R$. For sufficiently large $N$, every frequency
+of the coarse field is shared with the continuum noise. Each of its
+finitely many coefficients converges in every finite Gaussian moment.
+Its variance also converges. In an integrated monomial of degree at
+most $r$, a sum of frequencies of size at most $R$ has each coordinate
+bounded by $rR$. Once $N>rR$, the condition that this sum is zero
+modulo $N$ is equivalent to equality to zero in $\mathbb Z^2$.
+Therefore the discrete coarse energy converges to $V_R$ in $L^2$.
+The triangle inequality gives
+\[
+ \limsup_{N\to\infty}\norm{V_N-V}_2
+ \le C(R+1)^{-1/r}+\norm{V_R-V}_2,
+\]
+which tends to zero.
+
+Each $V_R$ is a polynomial of finitely many continuous Fourier
+coordinate maps on $\Hs$. Choose an almost surely convergent
+subsequence of $V_R$. Its convergence set is Borel. Taking the limit
+there and assigning zero elsewhere produces the required Borel
+functional of $X$.
+\end{proof}
+
+Formula~\eqref{eq:energyconvolution} includes every congruence among
+the lattice frequencies, including the Nyquist faces. Its uniform
+tail bound controls these contributions before a fixed truncation is
+identified with the continuum energy. This ordering also preserves
+the site definition of the interaction throughout the argument.
+
+\subsection{Joint convergence of Wick powers}
+\label{sec:wickpowers}
+
+The common coupling controls Wick powers in the distribution topology;
+no continuity of pointwise polynomial evaluation on the negative-order
+Sobolev space is used. For each $j\geq0$, set
+\[
+  \mathcal W_{j,N}:=I_N\bigl[W_j(\phi_N;c_N)\bigr],
+\]
+where the Wick polynomial is evaluated sitewise.
+For $j\geq1$, let $\mathcal W_j$ be the $L^2(\Prob;\Hs)$ limit of
+the continuum spectral Wick cutoffs.
+
+\begin{theorem}[Joint Wick-power convergence]
+\label{thm:wickpowers}
+For each finite $K$ and every $s>0$, under the actual lattice Gibbs
+measures and the continuum Gibbs measure defined in
+Theorem~\ref{thm:main},
+\[
+ \Law_{\nu_N}\bigl((\mathcal W_{j,N})_{j=1}^K\bigr)
+   \Longrightarrow
+ \Law_{\nu}\bigl((\mathcal W_j)_{j=1}^K\bigr)
+ \quad\text{on }(\Hs)^K.
+\]
+In particular, this is convergence for the site-defined lattice Wick
+polynomials followed by the symmetric equal-share Nyquist lift, the real tensor-product cosine interpolation of Section~\ref{sec:setup}.
+\end{theorem}
+
+\begin{proof}
+We first work under the common Gaussian reference coupling. Let
+$b_{N,R}$ be $b_N$ restricted to signed frequencies
+$|q|_\infty\leq R$ when $N>4R$, and let $b_{N,R}=b_N$ otherwise.
+The sine chord estimate~\eqref{eq:chord} and square-shell counting imply,
+for each $u>1$,
+\begin{equation}\label{eq:wick-multiplier-tail}
+ \sup_N\norm{b_N}_{\ell^u(G_N)}<\infty,\qquad
+ \norm{b_N-b_{N,R}}_{\ell^u(G_N)}
+       \leq C_u(R+1)^{2/u-2}.
+\end{equation}
+The same estimates hold for $b$ and its sharp truncation on $\Z^2$.
+
+Fix $j\geq2$. Choose $u>1$ close enough to one that
+$\beta=j/u-(j-1)\in(0,1)$, and put $p=1/\beta$ and
+$p'=p/(p-1)$. Since $p'\to\infty$ as $u\downarrow1$, we may also
+require $sp'>1$. Repeated Young inequalities for counting convolution,
+with reciprocal intermediate exponents $\ell/u-(\ell-1)$, give
+\begin{align}
+ \norm{b_N^{*j}}_{\ell^p(G_N)}&\leq C_{j,u},\\
+ \norm{b_N^{*j}-b_{N,R}^{*j}}_{\ell^p(G_N)}
+       &\leq C_{j,u}(R+1)^{2/u-2}.
+ \label{eq:wick-convolution-tail}
+\end{align}
+For clarity, the finite-group Young inequality used here follows directly
+from three-factor Holder. Let $f,g:G\to[0,\infty)$ on a finite group and
+let $1<a,b<q$ satisfy $a^{-1}+b^{-1}=1+q^{-1}$. For fixed $x$, factor
+each summand of $(f*g)(x)$ as
+\[
+ f(y)g(x-y)=
+ \bigl(f(y)^{a/q}g(x-y)^{b/q}\bigr)
+ f(y)^{1-a/q}g(x-y)^{1-b/q}.
+\]
+Holder with reciprocal exponents $q^{-1}$, $a^{-1}-q^{-1}$, and
+$b^{-1}-q^{-1}$ gives
+\[
+ (f*g)(x)^q\leq
+ \Bigl(\sum_y f(y)^a g(x-y)^b\Bigr)
+ \Bigl(\sum_y f(y)^a\Bigr)^{q/a-1}
+ \Bigl(\sum_y g(x-y)^b\Bigr)^{q/b-1}.
+\]
+Summing over $x$ and changing variables from $(x,y)$ to $(y,x-y)$ yields
+\[
+ \sum_x(f*g)(x)^q\leq
+ \Bigl(\sum_y f(y)^a\Bigr)^{q/a}
+ \Bigl(\sum_y g(y)^b\Bigr)^{q/b},
+\]
+which is Young's inequality for counting convolution. All exponents are
+positive: $a,b<q$ follows from $a,b>1$ and the reciprocal-exponent
+identity. Apply this estimate successively with reciprocal exponents
+$p_\ell^{-1}=\ell/u-(\ell-1)$; the identity
+$p_\ell^{-1}+u^{-1}=1+p_{\ell+1}^{-1}$ is exactly its hypothesis.
+For the cutoff difference, use
+\[
+ b_N^{*j}-b_{N,R}^{*j}=
+ \sum_{\ell=0}^{j-1}
+ b_N^{*\ell}*(b_N-b_{N,R})*b_{N,R}^{*(j-1-\ell)}.
+\]
+Each term has one tail factor and $j-1$ uniformly bounded factors, so
+the same iterated Young estimate proves~\eqref{eq:wick-convolution-tail}
+with constants independent of the size of $G_N$. On $\Z^2$, first apply
+the finite-support result to truncations and then use monotone convergence.
+
+Write $\mathcal W_{j,N,R}$ for the lift of
+$W_j(\phi_{N,R};c_{N,R})$. By Lemma~\ref{lem:wickcov}, the covariance
+of the full and coarse fields is the coarse covariance, so discrete
+Fourier orthogonality yields
+\[
+ \E\abs{\widehat{\mathcal W_{j,N}-\mathcal W_{j,N,R}}(q)}^2
+   =j!\,(b_N^{*j}-b_{N,R}^{*j})(q),
+\]
+where convolution and the frequency constraint are taken modulo $N$.
+On every symmetric Nyquist fiber, all representatives have the same
+absolute frequency and share the residue coefficient equally. The sum
+of squared shares is the reciprocal of the fiber cardinality, at most
+one. Therefore
+\begin{align*}
+ \E\norm{\mathcal W_{j,N}-\mathcal W_{j,N,R}}_{\Hs}^2
+ &\leq j!\sum_{q\in G_N}(1+|q^\circ|^2)^{-s}
+             (b_N^{*j}-b_{N,R}^{*j})(q)\\
+ &\leq C_{j,s}(R+1)^{2/u-2},
+\end{align*}
+by Hölder's inequality,~\eqref{eq:wick-convolution-tail}, and
+$\sum_{q\in\Z^2}(1+|q|^2)^{-sp'}<\infty$. The identical argument on
+$\Z^2$ proves that the continuum spectral Wick powers are Cauchy in
+$L^2(\Prob;\Hs)$. The displayed error tends to zero uniformly in $N$.
+
+For fixed $R$, once $N>4jR$, every frequency sum arising in the degree
+$j$ polynomial stays inside the Nyquist box and has no modular alias.
+The finitely many shared Gaussian coordinates and the coarse Wick
+variance converge to their continuum values. Hence
+$\mathcal W_{j,N,R}\to W_j(X_R;c_R)$ in $L^2(\Prob;\Hs)$. Combining
+this with the two uniform cutoff estimates proves
+$\mathcal W_{j,N}\to\mathcal W_j$ in $L^2(\Prob;\Hs)$. The case
+$j=1$ is Proposition~\ref{prop:gaussian}; summing the component errors
+gives convergence in $L^2(\Prob;(\Hs)^K)$.
+
+Finally, put $D_N=e^{-V_N}$ and $D=e^{-V}$. Theorem~\ref{thm:main}
+gives $D_N\to D$ in $L^1(\Prob)$ and $Z_N\to Z>0$. For any bounded
+continuous $f:(\Hs)^K\to\R$, convergence in probability of the Wick
+vectors and integrability of $D$ imply
+\[
+ \E[D_N f((\mathcal W_{j,N})_{j=1}^K)]
+       \longrightarrow
+ \E[D f((\mathcal W_j)_{j=1}^K)].
+\]
+Indeed, split off the term bounded by
+$\norm{f}_\infty\E|D_N-D|$; the remaining term tends to zero by
+truncating $D$ and using bounded convergence in probability. Division
+by the partition functions proves the asserted weak convergence for
+the tilted laws. Their identification with the actual site Gibbs laws
+is the sampler and pushforward identity of Theorem~\ref{thm:main}.
+\end{proof}
+
+\begin{corollary}[Mixed Wick moments]\label{cor:mixed-moments}
+Fix finitely many real continuous linear functionals on the respective $H^{-s}$ Wick coordinates, at any finite list of degrees. The expectation of every polynomial in the resulting real observations converges under the lattice Gibbs laws to the corresponding continuum Gibbs expectation.
+\end{corollary}
+\begin{proof}
+Each reference-law observation is a fixed homogeneous Gaussian chaos with uniformly bounded second moment by the proof of Theorem~\ref{thm:wickpowers}. Hypercontractivity bounds every finite moment uniformly. Combine H\"older's inequality with the uniform finite-$p$ bounds on the normalized densities of Theorem~\ref{thm:main} to obtain a uniform moment of order strictly larger than one for each polynomial observation. The joint weak limit of the Wick coordinates and uniform integrability give the result.
+\end{proof}

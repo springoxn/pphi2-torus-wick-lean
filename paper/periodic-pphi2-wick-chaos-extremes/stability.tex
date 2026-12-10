@@ -1,0 +1,97 @@
+\section{Stability and exponential integrability}\label{sec:nelson}
+
+The negative part of a Wick polynomial grows with its reference
+variance. A coarse field makes that dependence explicit while leaving
+a small error in every finite moment.
+
+\begin{lemma}[Coarse stability]\label{lem:stability}
+Uniformly in $N,R\ge1$,
+\[
+ c_{N,R}\le C\log(2+R),\qquad
+ V_{N,R}\ge-C[\log(2+R)]^{r/2}.
+\]
+\end{lemma}
+\begin{proof}
+The covariance estimate~\eqref{eq:chord} and two-dimensional shell
+counting bound the retained variance by $C\log(2+R)$. When $N\le4R$,
+the full field has the same bound.
+
+For $c\ge0$, the generating function gives
+\[
+ W_j(t;c)=\sum_{\ell=0}^{\lfloor j/2\rfloor}
+  \frac{j!(-c)^\ell t^{j-2\ell}}
+       {2^\ell\ell!(j-2\ell)!}.
+\]
+Set $A=\sqrt{1+c}$ and $t=Ay$. After division by $A^r$, every
+coefficient of $\sum_j a_jW_j(Ay;c)$ is bounded uniformly in $c$,
+since $c^\ell A^{j-2\ell-r}\le1$. Its leading coefficient is the
+fixed positive number $a_r$, and $r$ is even. Absorbing each lower
+power into a small multiple of $|y|^r$ proves a uniform lower bound.
+Thus $\sum_j a_jW_j(t;c)\ge-C(1+c)^{r/2}$. Sum over the sites
+with weights $h^2$, whose total is $L^2$.
+\end{proof}
+
+\begin{remark}
+For the pure quartic interaction, $W_4(t;c)=t^4-6ct^2+3c^2$
+has minimum $-6c^2$. A constant site configuration attains this
+minimum simultaneously at every site. The full lattice energy
+therefore has minimum $-6L^2c_N^2$. The variance $c_N$ grows
+logarithmically with $N$, as follows from the upper sine bound and
+shell counting over interior frequencies. The probabilistic estimate
+below controls the weight of configurations near these growing
+negative minima.
+\end{remark}
+
+\begin{proposition}[Nelson-type lower tail]\label{prop:nelson}
+There are $c,\theta>0$ and $t_0<\infty$ such that
+\begin{equation}\label{eq:tail}
+ \sup_N\Prob(V_N\le-t)
+       \le\exp\!\left[-ct^{2/r}\exp(\theta t^{2/r})\right]
+                      \qquad(t\ge t_0).
+\end{equation}
+In particular, for every $q>0$,
+\begin{equation}\label{eq:expbound}
+ \sup_N\E e^{-qV_N}<\infty.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $u=t^{2/r}$. Choose $\varepsilon>0$ sufficiently small and put
+$R=\lfloor\exp(\varepsilon u)\rfloor$. If the constant in
+Lemma~\ref{lem:stability} is $A$, take
+$A(2\varepsilon)^{r/2}\le1/2$.
+Since $\log(2+R)\le\varepsilon u+\log3\le2\varepsilon u$
+for sufficiently large $u$, the lemma gives $V_{N,R}\ge-t/2$,
+uniformly in $N$. Thus $V_N\le-t$ implies
+$|V_N-V_{N,R}|\ge t/2$. Choose
+\[
+ 0<\theta<\frac{2\varepsilon}{r^2},\qquad
+ \delta=\frac{\varepsilon}{r}-\frac r2\theta>0,
+ \qquad p=\lfloor\exp(\theta u)\rfloor.
+\]
+Enlarge the constant $C$ in \eqref{eq:lpenergy} so that $C\ge1$.
+For large $t$ we have $p\ge2$. Markov's inequality and
+\eqref{eq:lpenergy} imply
+\[
+ \Prob(V_N\le-t)
+   \le\left(\frac{2Cp^{r/2}(R+1)^{-1/r}}{t}\right)^p.
+\]
+The logarithm of the right side is bounded by
+\[
+ p\left[\log(2C)+\frac r2\log p-\log t
+                   -\frac{\varepsilon}{r}u\right]
+ \le p[\log(2C)-\log t-\delta u].
+\]
+For large $t$, the bracket is at most $-\delta u/2$ and
+$p\ge\exp(\theta u)/2$. This proves~\eqref{eq:tail} with
+$c=\delta/4$. All estimates include meshes with $N\le4R$;
+in that case the coarse field equals the full field and the error
+vanishes, so the lower-tail event is empty at these thresholds.
+
+Writing $V_N^-=\max(-V_N,0)$, Tonelli gives
+\[
+ \E e^{-qV_N}\le\E e^{qV_N^-}
+   =1+q\int_0^\infty e^{qt}\Prob(V_N^->t)\,dt.
+\]
+The bound~\eqref{eq:tail} makes this integral uniformly finite for
+every fixed $q$.
+\end{proof}

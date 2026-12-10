@@ -1,0 +1,146 @@
+\section{The full-subcritical atomic GMC limit}
+
+For real $t$ define the actual site Wick exponential and its positive
+atomic measure by
+\[
+ W_{N,t}(x)=\exp\left(t\phi_N(x)-\frac{t^2c_N}{2}\right),
+ \qquad M_N^t=h^2\sum_{x\in G_N}W_{N,t}(x)\,\delta_{hx}.
+\]
+Let $C_N(hx)=\E[\phi_N(hx)\phi_N(0)]$ and let $C$ be the covariance
+kernel of $X$. The normalization in~\eqref{eq:continuumcov} gives
+\[
+ C(y)=\frac{1}{2\pi}\log\frac1{|y|}+O(1)\quad(y\to0),
+ \qquad \beta=\frac{t^2}{2\pi}.
+\]
+The classical strict subcritical condition is therefore $\beta<4$.
+
+\begin{theorem}[Actual atomic chaos and Gibbs transfer]
+\label{thm:gmc}
+Fix $L,m>0$, a stable even-degree polynomial $P$ as in
+Section~\ref{sec:setup}, and $t\in\mathbb R$ with $t^2<8\pi$. On the
+common Gaussian coupling of Section~\ref{sec:coupling}, the measures
+$M_N^t$ converge in probability, for the weak topology of finite
+positive measures on $\T$, to the massive Gaussian multiplicative chaos
+$M^t$ associated with $tX$ and normalized by $\E M^t(dx)=dx$. For every
+$f\in C(\T)$,
+\[
+ \int f\,dM_N^t\longrightarrow\int f\,dM^t
+ \quad\text{in }L^1(\Prob).
+\]
+Under the actual lattice Gibbs laws, jointly,
+\[
+ \Law_{\nu_N}(M_N^t,I_N\phi_N,V_N)
+ \Longrightarrow
+ \Law_{\nu}(M^t,X,V)
+\]
+in $\mathcal M_+(\T)\times H^{-s}(\T)\times\mathbb R$ for every
+$s>0$. Moreover, for $t\ne0$ and
+$1<q<\min\{2,8\pi/t^2\}$, the total masses have uniformly bounded
+$q$-moments under both the Gaussian and Gibbs laws.
+\end{theorem}
+
+\begin{proof}
+We give the covariance and moment estimates that verify the approximation
+hypotheses for the actual lattice fields. Write $a=h=L/N$ and
+$d(y)=\operatorname{dist}_{\T}(y,0)$. Uniformly for small $a$ and
+$d(y)\le 2r_0$, with a fixed $r_0>0$,
+\begin{equation}\label{eq:gmc-local-cov}
+ C_N(y)=\frac{1}{2\pi}\log\frac{1}{d(y)+a}+O(1).
+\end{equation}
+Away from zero $C_N$ is uniformly bounded, and $C_N\ge0$ by its periodic random-walk heat representation. To check the logarithmic coefficient in \eqref{eq:gmc-local-cov}, let $\tau=N^{-2}$ and write $\widehat C(k)=L^{-2}(m^2+4\pi^2|k|^2/L^2)^{-1}$. On centered residues compare $b_N(k)$ to $\widehat C(k)e^{-4\pi^2\tau |k|^2/L^2}$. For $k\ne0$, the two unsmoothed denominators differ by at most $C|k|^4/N^2$, and their product is bounded below by $c(1+|k|^2)^2$. The Gaussian smoothing changes each continuum coefficient by at most $C\tau$, using $1-e^{-x}\le x$. The $k=0$ coefficients are equal. Summing $O(N^{-2})$ over the centered box costs $O(1)$. Outside the box the smoothed Fourier coefficients have bounded sum, by the estimate
+\[
+ \sum_{|k|\ge N/2}(1+|k|^2)^{-1}e^{-c |k|^2/N^2}\le C.
+\]
+Thus the smoothed continuum kernel differs from $C_N$ by a bounded amount at every site, including the origin.
+
+In periodic heat-kernel coordinates, smoothing changes the resolvent integral to one over heat times $v\ge\tau$ with mass factor $e^{-m^2(v-\tau)}$. For $d(y)$ smaller than a fixed fraction of $L$, the nearest heat-kernel image and $v\le1$ give, up to a bounded additive term,
+\[
+ \frac{1}{4\pi}\int_{\tau}^1 e^{-d(y)^2/(4v)}\,\frac{\dd v}{v}.
+\]
+The remaining images and larger times contribute a bounded term. To compare with the logarithm, put $v_0=\max(\tau,d(y)^2)$. Replacing the exponential by one on $[v_0,1]$ costs at most $C d(y)^2/v_0$, and the integral on $[\tau,d(y)^2]$ is uniformly bounded by the change of variables $u=d(y)^2/v$. The main integral is $\log(1/v_0)/(4\pi)$. Since $\sqrt{v_0}$ is comparable to $d(y)+a$, this proves \eqref{eq:gmc-local-cov}.
+
+Choose $0<\delta<1$ so that $\beta(1+\delta)<4$. For a lattice ball
+$B(x,r)$ with $a\le r\le r_0$, its area is at most $Cr^2$, and
+\eqref{eq:gmc-local-cov} implies that every pair of sites in the ball
+has covariance at least
+\[
+ v_r=\max\left\{0,\frac{1}{2\pi}\log\frac1r-C_0\right\}.
+\]
+Kahane's concave comparison, applied to the Wick-normalized sum over the
+ball and a common Gaussian of variance $v_r$, gives
+\begin{equation}\label{eq:gmc-ball}
+ \E\bigl[M_N^t(B(x,r))^\delta\bigr]
+ \le (Cr^2)^\delta
+       \exp\left(-\frac{t^2\delta(1-\delta)}2v_r\right)
+ \le C r^{2\delta+\beta\delta(1-\delta)/2}.
+\end{equation}
+For completeness, interpolate the site covariance from the common value
+$v_r$ to $C_N(x-y)$, and write $\Delta_{xy}=C_N(x-y)-v_r\ge0$.
+If $S_\theta$ is the sum of the Wick-normalized exponentials for the
+interpolated Gaussian vector, Gaussian integration by parts gives
+\[
+ \frac{d}{d\theta}\E S_\theta^\delta
+ =\frac{t^2}{2}\delta(\delta-1)\E\!\left[
+ S_\theta^{\delta-2}\sum_{x,y\in B(x_0,r)}
+ \Delta_{xy}W_x^\theta W_y^\theta\right]\le0.
+\]
+The derivative formula includes the diagonal terms: differentiating the
+Wick variance normalization cancels the first-derivative contribution,
+leaving the displayed Hessian term. Since all Wick weights are positive,
+the sign follows from $\delta<1$ and entrywise nonnegative covariance
+increments. At the common-covariance endpoint the fractional moment is
+$|B(x_0,r)|^\delta\exp(-t^2\delta(1-\delta)v_r/2)$, giving
+\eqref{eq:gmc-ball}.
+
+Let $T_N=M_N^t(\T)$. Gaussian tilting by $W_{N,t}(x)$ yields the exact
+identity
+\[
+ \E T_N^{1+\delta}=h^2\sum_x
+ \E\left[\left(h^2\sum_yW_{N,t}(y)e^{t^2C_N(x-y)}\right)^\delta\right].
+\]
+To estimate the right side, let $r_j=2^{-j}r_0$ and choose the last index $J$ so that $a\le r_J<2a$. Split the sum into the region outside $r_0$, the annuli $r_{j+1}<d(x-y)\le r_j$ for $0\le j<J$, and the ball of radius $r_J$. On an annulus, \eqref{eq:gmc-local-cov} gives $e^{t^2C_N(x-y)}\le C r_j^{-\beta}$. Hence, after raising the annular sum to $\delta$, its expectation is bounded by
+\begin{align*}
+ C r_j^{-\beta\delta}\E[M_N^t(B(x,r_j))^\delta]
+ &\le C r_j^{-\beta\delta+2\delta+\beta\delta(1-\delta)/2}\nonumber\\
+ &=C r_j^{\delta[2-\beta(1+\delta)/2]}.
+\end{align*}
+On the last ball use $C a^{-\beta}$ for the tilt factor and $r_J\asymp a$ in the fractional moment estimate. This gives the same bound there, including the term $y=x$. Outside $r_0$ the tilt factor is bounded, and Jensen's inequality gives $\E[T_N^\delta]\le L^{2\delta}$. By subadditivity of the fractional power, the expectations of these bounds can be added. The exponent $\delta[2-\beta(1+\delta)/2]$ is positive. The sum is thus bounded uniformly in the number of annuli and in the site $x$. Multiplication by $h^2$ and summation over $x$ give
+\begin{equation}\label{eq:gmc-ui}
+ \sup_N\E T_N^{1+\delta}<\infty.
+\end{equation}
+The same argument applies to continuum heat regularizations, uniformly
+as the heat time tends to zero.
+
+For identification, replace each atom by the constant density on its
+grid cell. For $f\in C(\T)$ the change in its integral is at most
+$\omega_f(\sqrt2a)T_N$, which tends to zero in $L^1$. Regard the cell
+fields and continuum heat fields as Gaussian coefficient maps from the
+same real Fourier noise Hilbert space into $L^2(\T)$. For every fixed
+shift vector these maps converge in $L^2(\T)$: this holds first for
+finitely supported Fourier vectors, and then for every vector by density
+and the uniform operator bound $|t|/m$. Their covariance kernels converge
+in $L^2(\T\times\T)$. Indeed, in the orthonormal cell Fourier basis the
+covariance eigenvalues are
+\[
+ \frac{t^2}{m^2+4a^{-2}\sum_{i=1}^2\sin^2(\pi k_i/N)},
+\]
+and the squared high-frequency tail is dominated by
+$C\sum_{|k|>R}(1+|k|^2)^{-2}$; every fixed mode converges. Together with
+the uniform integrability~\eqref{eq:gmc-ui}, these are the hypotheses of
+Shamov's approximation theorem~\cite[Theorem~25]{Shamov}. It gives
+$L^1$ convergence on continuous tests to the same subcritical chaos as
+the continuum heat regularization. A countable dense family of tests,
+including the constant function, metrizes weak convergence on finite
+positive measures and yields convergence in probability in that topology.
+
+Finally, under the common Gaussian coupling we already have
+$I_N\phi_N\to X$ in probability in $H^{-s}$ and $V_N\to V$ in
+probability; Section~\ref{sec:nelson} gives $e^{-V_N}\to e^{-V}$ in
+$L^1$ and finite $L^p$ bounds for every finite $p$. If $F$ is a bounded
+continuous function of the three coordinates, replacing the normalized
+lattice density by the continuum density changes its expectation by at
+most $\|F\|_\infty\|\rho_N-\rho\|_1$. With the density fixed, joint
+convergence follows by truncating that integrable density. Hölder's
+inequality and~\eqref{eq:gmc-ui}, with a slightly larger Gaussian moment,
+give the stated Gibbs moment bounds.
+\end{proof}

@@ -1,0 +1,145 @@
+\section{The lattice measures and the common state space}\label{sec:setup}
+
+Throughout the article, fix $L,m>0$ and
+\[
+ \T=(\R/L\Z)^2,\qquad
+ P(t)=\sum_{j=0}^r a_jt^j,\qquad
+ r\ge2,\quad r\text{ even},\quad a_r>0.
+\]
+All lower coefficients are arbitrary real numbers. Constants may depend
+on $L,m,P$, and on a fixed Sobolev exponent. Every bound declared uniform
+in the mesh is independent of the lattice size.
+
+\subsection{The actual site Gaussian and its interaction}
+
+For a positive integer $N$, let $G_N=(\Z/N\Z)^2$ and $h=L/N$.
+The real site space is $\R^{G_N}$. Define the periodic lattice Laplacian by
+\[
+ (\Delta_h\phi)(x)=h^{-2}\sum_{i=1}^2
+  \bigl(\phi(x+e_i)+\phi(x-e_i)-2\phi(x)\bigr).
+\]
+Let $\mu_N$ be the centered Gaussian with precision
+$h^2(m^2-\Delta_h)$, where the matrix is taken in the site coordinate
+basis. Equivalently, its Lebesgue density is proportional to
+\[
+ \exp\left[-\frac{h^2}{2}\sum_{x\in G_N}
+                  \phi(x)(m^2-\Delta_h)\phi(x)\right].
+\]
+The positive mass makes this precision strictly positive definite.
+
+For $q\in G_N$, the discrete Fourier transform and its covariance are
+\begin{align}
+ \widehat\phi_N(q)&=N^{-2}\sum_{x\in G_N}\phi(x)e^{-2\pi i q\cdot x/N},
+       \label{eq:dft}\\
+ \lambda_N(q)&=m^2+4h^{-2}\sum_{i=1}^2\sin^2(\pi q_i/N),\notag\\
+ b_N(q)&=\frac{L^{-2}}{\lambda_N(q)}.\label{eq:bn}
+\end{align}
+Thus
+\[
+ \E_{\mu_N}\widehat\phi_N(q)\overline{\widehat\phi_N(q')}
+       =\ind_{q=q'}b_N(q),\qquad
+ c_N=\E_{\mu_N}\phi(x)^2=\sum_{q\in G_N}b_N(q).
+\]
+The normalization follows by diagonalizing the precision and using
+the discrete Parseval identity
+\[
+ \sum_x|\phi(x)|^2=N^2\sum_q|\widehat\phi_N(q)|^2.
+\]
+
+For $c\ge0$, define the Wick monomials by
+\begin{equation}\label{eq:wick}
+ e^{zt-cz^2/2}=\sum_{j\ge0}W_j(t;c)\frac{z^j}{j!},
+ \qquad :P(t):_c=\sum_{j=0}^r a_jW_j(t;c).
+\end{equation}
+In particular, $W_0=1$, $W_1=t$, $W_2=t^2-c$, and
+$W_4=t^4-6ct^2+3c^2$. The lattice energy and Gibbs measure are
+\begin{equation}\label{eq:sitegibbs}
+ V_N(\phi)=h^2\sum_{x\in G_N}:P(\phi(x)):\!_{c_N},
+ \qquad \nu_N=\frac{e^{-V_N}}{Z_N}\mu_N,
+ \qquad Z_N=\E_{\mu_N}e^{-V_N}.
+\end{equation}
+For every fixed $N$, the polynomial $:P(t):_{c_N}$ retains the positive
+leading coefficient and even degree of $P$. It is bounded below on
+$\R$, so $V_N$ is bounded below and $0<Z_N<\infty$.
+
+\subsection{The Fourier Hilbert carrier and the Nyquist lift}
+
+Write $e_k(x)=e^{2\pi i k\cdot x/L}$ for $k\in\Z^2$. For a smooth
+function, use the coefficient convention
+$\widehat u(k)=L^{-2}\int_{\T}u(x)\overline{e_k(x)}\,dx$.
+For $s>0$, let $\Hs$ be the real Hilbert space of coefficient families
+satisfying
+\begin{equation}\label{eq:carrier}
+ \widehat u(-k)=\overline{\widehat u(k)},\qquad
+ \norm{u}_{\Hs}^2=\sum_{k\in\Z^2}(1+|k|^2)^{-s}|\widehat u(k)|^2<\infty,
+ \quad |k|^2=k_1^2+k_2^2.
+\end{equation}
+These families define real distributions by pairing with rapidly
+decaying Fourier coefficients of smooth functions. For fixed $L$, the
+norm in~\eqref{eq:carrier} is equivalent to the usual Sobolev norm on
+$\T$. In particular, $\Hs$ is separable and complete.
+
+The symmetric closed Nyquist box and the residue multiplicity are
+\[
+ B_N=\{k\in\Z^2:2|k_i|\le N\text{ for }i=1,2\},\qquad
+ M_N(q)=\#\{k\in B_N:[k]=q\}.
+\]
+Define the continuous, band-limited lift by
+\begin{equation}\label{eq:lift}
+ I_N\phi=\sum_{k\in B_N}
+       \frac{\widehat\phi_N([k])}{M_N([k])}e_k.
+\end{equation}
+For odd $N$, every residue has a unique representative in $B_N$.
+For even $N$, the multiplicity is two on a single boundary direction
+and four at a boundary corner. Conjugation of coefficients and symmetry
+of $B_N$ show that $I_N\phi$ is real-valued. At a site $hx$,
+all representatives of the same residue have the same exponential.
+Their shares sum to one, giving
+\begin{equation}\label{eq:samples}
+ (I_N\phi)(hx)=\phi(x).
+\end{equation}
+For each $N$, the map $I_N:\R^{G_N}\to\Hs$ is continuous.
+
+\subsection{The massive field and the continuum interaction}
+
+Let $X$ be the real massive Gaussian Fourier field with
+\begin{equation}\label{eq:continuumcov}
+ \E\widehat X(k)\overline{\widehat X(\ell)}
+   =\ind_{k=\ell}b(k),\qquad
+ b(k)=\frac{L^{-2}}{m^2+(2\pi/L)^2|k|^2}.
+\end{equation}
+Its law on $\Hs$ is denoted by $\mu$. The construction and the
+integrability of its Hilbert norm are given in
+Section~\ref{sec:coupling}. For integers $R\ge1$, put
+\begin{equation}\label{eq:spectralenergy}
+ X_R=\sum_{|k|_\infty\le R}\widehat X(k)e_k,
+ \qquad c_R=\sum_{|k|_\infty\le R}b(k),
+ \qquad V_R=\int_{\T}:P(X_R(x)):\!_{c_R}\,dx.
+\end{equation}
+The sequence $V_R$ will be shown to converge in Gaussian $L^2$ to a
+finite random variable $V$. It has a Borel version as a functional of
+$X$. Define
+\begin{equation}\label{eq:continuumgibbs}
+ \int f\,d\nu=\frac{\E[f(X)e^{-V}]}{Z},\qquad Z=\E e^{-V}.
+\end{equation}
+The finiteness and positivity of $Z$ follow from the estimates below.
+
+\begin{theorem}\label{thm:main}
+For every $L,m>0$, every polynomial $P$ as above, and every $s>0$,
+the spectral energies~\eqref{eq:spectralenergy} converge in Gaussian
+$L^2$ to a Borel energy $V$. The measure~\eqref{eq:continuumgibbs}
+is a probability measure on $\Hs$, and
+\[
+ Z_N\longrightarrow Z\in(0,\infty),\qquad
+ (I_N)_*\nu_N\ \Longrightarrow\ \nu
+       \quad\text{on }\Hs\quad (N\to\infty).
+\]
+The convergence holds along all positive lattice sizes. In a common
+Gaussian coupling one also has
+\[
+ \E\norm{I_N\phi_N-X}_{\Hs}^2\longrightarrow0,\qquad
+ \norm{V_N(\phi_N)-V}_{L^2}\longrightarrow0,
+ \qquad \norm{e^{-V_N(\phi_N)}-e^{-V}}_{L^1}\longrightarrow0.
+\]
+For every finite $q>0$, $\sup_N\E_{\mu_N}e^{-qV_N}<\infty$.
+\end{theorem}

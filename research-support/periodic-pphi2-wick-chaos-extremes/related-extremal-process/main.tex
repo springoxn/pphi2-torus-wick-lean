@@ -1,0 +1,168 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\T}{\mathbb T^2}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\D}{\mathcal D}
+\title[Extremes of the lattice $P(\phi)_2$ field]{Critical Chaos and the Extremal Process\\ of the Lattice $P(\phi)_2$ Field on the Torus}
+\author{YJ ZHENG}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+We prove convergence of the all-site extremal process of the massive nearest-neighbor lattice $P(\phi)_2$ field on a fixed two-dimensional torus, jointly with the field and its critical chaos. The limit is a decorated Cox process directed by the critical derivative measure of the continuum Gibbs field. The decoration law is that of the planar discrete Gaussian free field, with heights rescaled to the covariance convention of $P(\phi)_2$. We compute the intensity coefficient and identify the mixing law in the maximum theorem of Barashkov, Gunaratnam and Hofstetter.
+\end{abstract}
+\maketitle
+
+\section{Statement}
+The planar discrete Gaussian free field has a decorated Poisson limit at its extremes \cite{BL}. Biskup, Gufler and Louidor proved joint convergence with the near-maximal process and the continuum field and identified the common directing measure \cite{BGL}. Barashkov, Gunaratnam and Hofstetter proved a randomly shifted Gumbel limit for the lattice $P(\phi)_2$ maximum on the torus, constructed a derivative-type measure, and proposed a spatial limit \cite[Theorem 1.3 and (1.16)]{BGH}. Hofstetter proved a Cox limit for extreme local maxima of the sine-Gordon field \cite{Hof}. We obtain the all-site limit for the periodic lattice $P(\phi)_2$ field by a fixed-square comparison and a change of measure.
+
+On $\Lambda_N=N^{-1}\Z^2/\Z^2\subset\T=(\mathbb R/\Z)^2$, use the nearest-neighbor Laplacian $\Delta_N$ with prefactor $N^2$, and let $G_N$ have covariance operator $(-\Delta_N+m^2)^{-1}$ in the lattice-area inner product, with $m>0$. Put $c_N=\Var G_N(0)$. For a real polynomial $P$ of positive even degree with positive leading coefficient, the Gibbs field $F_N$ is defined by tilting $G_N$ with the normalized density proportional to
+\[
+ \exp\!\left(-N^{-2}\sum_{x\in\Lambda_N}:P(G_N(x)):_{c_N}\right).
+\]
+The continuum Gibbs field $F$ is defined by the corresponding Wick integral relative to the massive Gaussian field $G$. A constant $P$ gives the Gaussian case. Fields are lifted by the tensor product real Fourier interpolation, using the cosine for each self-conjugate even-grid Nyquist coordinate. The following observables use the site values.
+
+Set $\beta=\sqrt{8\pi}$, $a_N=2\log N/\sqrt{2\pi}$ and
+\[
+ m_N=\frac{2\log N-\tfrac34\log\log N}{\sqrt{2\pi}},\qquad
+ \eta_N=\sum_x\delta_{(x,F_N(x)-m_N)}.
+\]
+Point measures have the vague topology on $\T\times(-\infty,+\infty]$, so $\T\times[u,+\infty]$ is compact. The two critical measures are
+\begin{align*}
+ M_N&=\sqrt{\tfrac\pi2\log N}\,N^{-2}\sum_x e^{\beta F_N(x)-\beta^2c_N/2}\delta_x,\\
+ B_N&=N^{-2}\sum_x(a_N-F_N(x))e^{\beta F_N(x)-2\log N}\delta_x.
+\end{align*}
+Write $\D(f)$ for the limiting mollified Wick derivative measure of $X=\sqrt{2\pi}f$, whose mollified density is $(2v_\epsilon-X_\epsilon)e^{2X_\epsilon-2v_\epsilon}$ with reference Gaussian variance $v_\epsilon$. The measure is a measurable function of the Gaussian field and extends to the continuum Gibbs law by absolute continuity. To apply \cite[Theorems 5.3--5.4]{JSW}, subtract a cut-off logarithm $\log(1/|x-y|)$ from the standardized massive covariance. The resolvent equation has remaining right-hand side in $H^\sigma$ in the difference variable for $0<\sigma<1$, and gains two derivatives. The resulting remainder is in $H^{2+\sigma}$ on the product chart by the Fourier support on pairs $(k,-k)$. Strict positivity on nonzero tests follows from the massive Fourier multipliers. The Dirichlet massless covariance remainder on compact interiors is smooth by the local Green equations.
+
+Use $g=2/\pi$ and $c_0=(2\gamma_{\rm E}+\log 8)/\pi$, where $\gamma_{\rm E}$ is Euler's constant. These are the coefficients in the simple-walk potential kernel $g\log|z|+c_0+o(1)$ in \cite[(2.2)]{BGL}. Let $\bar c,\nu$ be the coefficient and law of the nonnegative gap array in \cite[(1.4)]{BGL}.
+\begin{theorem}\label{thm:main}
+The finite part $d_m=\lim_N(2\pi c_N-\log N)$ exists. Set
+\[
+ B(f)=\frac{e^{2d_m}}{\sqrt{2\pi}}\D(f),\qquad
+ \rho=4\bar c\sqrt{2\pi}\,e^{-2c_0/g}.
+\]
+Along all integer meshes, $(F_N,M_N,B_N,\eta_N)$ converges jointly in law to $(F,\D(F),B(F),\eta)$ in $H^{-s}$ for every $s>0$, weak topology for the finite measures (signed for $B_N$), and the stated vague topology. Given $F$, sample a Poisson process of triples $(x,h,\varphi)$ with intensity $\rho B(F)(\dd x)e^{-\beta h}\dd h\,\nu(\dd\varphi)$. Then $\eta$ is the sum of the point masses at $(x,h-\varphi_z/2)$ over these triples and $z\in\Z^2$. The assertion also holds under the Gaussian reference law.
+\end{theorem}
+\begin{corollary}\label{cor:max}
+For $(b,Z^P)$ in \cite[Theorem 1.3]{BGH}, the laws of $e^{\beta b}Z^P$ and $(\rho/\beta)B(F)(\T)$ agree. The limiting centered maximum has conditional distribution $\exp[-(\rho/\beta)B(F)(\T)e^{-\beta u}]$ at height $u$, given $F$.
+\end{corollary}
+
+\section{Square localization}
+For an embedded open square $D$, choose a lattice square $D_N$ with its boundary lines rounded inward and at least two mesh steps inside $D$. Trim the longer side to the shorter length. The resulting origin and side differ from those of $D$ by $O(N^{-1})$, and the interiors satisfy \cite[(2.11)--(2.12)]{BGL}. The Markov decomposition gives $G_N=G_N^{m,D}+H_N$ on $D_N$, with $H_N$ the independent massive-harmonic conditional mean. Use common sine coordinates to write $G_N^{m,D}=G_N^{0,D}+S_N$.
+
+\begin{lemma}\label{lem:corrections}
+On compact square interiors, $S_N$ converges on the sine coupling in $L^2$ of the continuous norm, and the bilinear interpolants of $H_N$ converge in law in the continuous norm. The diagonal corrections $\Var S_N$, $\Cov(G_N^{0,D},S_N)$ and $\Var H_N$ converge uniformly. For a finite family of separated lattice interiors, the harmonic fields converge jointly to the harmonic vector of the continuum Markov decomposition.
+\end{lemma}
+
+\begin{proof}
+For sine eigenvalues $\lambda_{pq,N}\ge c(p^2+q^2)$, the amplitude difference is $O(\lambda_{pq,N}^{-3/2})$. With an interior cutoff the squared $H^r$ norms of the interpolated modes are $O((1+p^2+q^2)^r)$ by interpolation between $L^2$ and $H^2$. The expected squared tails are summable for $1<r<2$. Fixed modes converge and Sobolev embedding gives the continuous norm claim. The diagonal series have terms bounded by $C(p^2+q^2)^{-3}$ and $C(p^2+q^2)^{-2}$.
+
+The harmonic covariance is the periodic minus the killed massive Green kernel. Let $a=1/N$ and let $\delta>0$ be the distance from the compact interior to the boundary. The short-time difference of the corresponding heat densities is bounded by
+\begin{equation}\label{eq:heat}
+ 0\le p_N^{\rm per}(t;x,y)-p_N^D(t;x,y)
+ \le \frac{C}{a^2+t}\exp\!\left(-\frac{c\delta^2}{t+a\delta}\right),\qquad 0<t\le1.
+\end{equation}
+Indeed, in lattice time $u=t/a^2$ the one-dimensional Fourier kernel is the integral of $e^{2u(\cos\theta-1)-ik\theta}$. Shifting the contour by $-i\lambda$ for $k\ge0$ gives $C(1+u\cosh\lambda)^{-1/2}e^{-k\lambda+2u(\cosh\lambda-1)}$. Taking $\lambda=\operatorname{arsinh}(k/2u)$ makes the exponent at most $-ck^2/(u+k)$ by integrating $\operatorname{arsinh}$ on the upper half of $[0,k/(2u)]$. The product and periodization give the area-density bound $C(a^2+t)^{-1}\exp(-cd^2/(t+ad))$ at torus distance $d$. The image sum converges uniformly because its exponent grows at least linearly in the image index. The coordinate exponential martingales give the same displacement exponent for the exit probability. In the strong Markov formula for the difference, exits before $t/2$ use the heat-density maximum and the exit bound. For later exits the remaining time $v\le t/2$ and distance at least $\delta/2$ give the off-diagonal bound. After reserving half its exponential, the ratio $(a^2+t)/(a^2+v)$ is absorbed by the remaining exponential. For $v\ge a\delta$ use $C/v$ and for $v<a\delta$ use $C/a^2$.
+
+Split the integral of \eqref{eq:heat} over $(0,\epsilon)$ at $a\delta$. The upper part is bounded by $C\int_0^\epsilon t^{-1}e^{-c'\delta^2/t}\dd t$. For $a\delta\le\epsilon$, the lower part is at most $C e^{-c'\delta/a}\log(1+\delta/a)$, whose supremum on that range tends to zero. For $a\delta>\epsilon$ it is bounded by $C\epsilon a^{-2}e^{-c'\delta/a}$. Positive-time Fourier and sine expansions converge uniformly by the eigenvalue bounds, and the mass controls the large-time integral. These estimates give uniform Green-difference convergence, including diagonals. The periodic off-diagonal kernel converges on separated compacts by the same estimates with $d$ bounded below.
+
+A harmonic kernel section satisfies the interior discrete equation. Testing it against its product with a squared cutoff bounds the first difference energy by the squared norm on a larger compact. Apply the same estimate to its first differences on nested compacts to bound second differences. After cutting off, the lattice $H^2$ bound yields a uniform $C^\gamma$ increment estimate for $0<\gamma<1$ by Fourier inversion and the integral of $|e^{i\xi\cdot(x-y)}-1|^2(1+c|\xi|^2)^{-2}$. Applying this in both kernel variables bounds the field's increment variance by $C|x-y|^\gamma$. Bilinear interpolation preserves the Gaussian moment bound, using neighboring differences at distances below $a$ and vertex comparisons above $a$. Kolmogorov's criterion gives tightness. For several squares the conditional precision is block diagonal, so the killed fields are independent and independent of the harmonic vector. Its cross-covariances on separated squares equal the periodic covariance, proving the joint claim.
+\end{proof}
+
+The simple random walk generator is one quarter of the unscaled lattice Laplacian, so the planar DGFF in BGL's convention is $q=2G^{0,D}$. Its slope $\alpha=2/\sqrt g$ satisfies $2\alpha=\beta$. Dividing its centering by two gives $m_N$, and the leader height density acquires the factor two. The directing measure in \cite[(2.6)]{BGL} is
+\begin{equation}\label{eq:dir}
+ Z^D=\alpha\sqrt{2/\pi}\,r_D^2\D_D=2r_D^2\D_D,
+\end{equation}
+where $r_D$ is conformal radius and $\D_D=\D(G^{0,D})$. This follows from the circle-average form in (2.6), the normalization relating circle averages to mollifiers \cite[Corollary 5.8 and Remark 5.9]{JS}, and the Seneta--Heyde factor in \cite[Theorems 5.3--5.4]{JSW}.
+
+The walk Green function on the diagonal is the expected potential kernel evaluated at exit. The potential-kernel expansion and the Brownian exit limit yield, uniformly on compact interiors,
+\begin{equation}\label{eq:diag}
+ 2\pi\Var(G_N^{0,D}(x))=\log N+c_0/g+\log r_D(x)+o(1).
+\end{equation}
+The exit distances divided by $N$ stay bounded away from zero on each compact. Hence exit convergence applies to the bounded logarithmic boundary data for every convergent sequence of interior starting points. The harmonic extension of these data equals $\log r_D$, as in \cite[(3.2)]{BGL}.
+
+For the two square critical measures use the projections $\zeta_N^1,\zeta_N^t$ of BGL's near-maximal measure with weights $1$ and $t=(2m_N-q_N(x))/\sqrt{\log N}$. For bounded height cutoffs, their joint limit with the field and extremal process follows from \cite[Theorem 2.3 and Remark 2.4]{BGL}. To remove the cutoffs, a square with $j_N$ steps between its boundary lines is, by an integer translation, the canonical discretization (2.1) of the unit square at index $n=j_N+2$. The ratio $n/N$ tends to the side of $D$. The BGL centerings at $n$ and $N$ differ by $O(1)$, so the two normalized height coordinates are related by an affine map with slope tending to one and offset tending to zero. Their exponential weights, including the logarithmic prefactor, differ by a bounded deterministic multiplier. The two tail estimates in the proof of \cite[Corollary 2.5]{BGL} at index $n$ thus apply to the absolute weights $1$ and $|t|$ at index $N$. Integrating the limiting height density yields $c_*g Z^D$ and $c_*\sqrt{\pi/2}\,g^{3/2}Z^D$, with $c_*=e^{2c_0/g}/(2\sqrt g)$. At finite mesh the square $B_N$ is
+\[
+ \frac12\zeta_N^t+\frac{3\log\log N}{4\sqrt{2\pi\log N}}\zeta_N^1.
+\]
+Write $d_{D,N}=2\pi\Var G_N^{0,D}-\log N$. The square $M_N$ with its own Gaussian variance is $\sqrt{\pi/2}\exp(-2d_{D,N})\zeta_N^1$. The two limiting measures are
+\[
+ \frac{e^{2(c_0/g+\log r_D)}}{\sqrt{2\pi}}\D_D
+ \qquad\text{and}\qquad \D_D.
+\]
+The unscaled Wick exponential therefore tends to zero on compact interiors. Replacing $a_N$ by the variance-based derivative level costs a bounded multiplier times the unscaled Wick exponential. The signed derivative measures have tight local variation since the level exceeds $m_N$ by a diverging amount and the interior maximum is tight from above by BGL's point-process theorem.
+
+For joint convergence with the mass correction, first retain finitely many sine coordinates of the massless field. BGL field tests extend to each sine by cutting off a boundary strip. The pairing error in variance is bounded by the inverse Dirichlet spectral gap times the squared lattice-area $L^2$ error. BGL's cell interpolation gives the same pairings in the limit, using this bound on the difference between averaged and sampled test values. Lemma~\ref{lem:corrections} removes the sine-frequency cutoff. The limit $S$ is thus a function of the limiting square field. The independent harmonic correction is retained by the same lemma.
+
+In the continuum write $U=S+H$ and $V=\Var U+2\Cov(G^{0,D},S)$ for the diagonal variance difference. The lattice difference converges to $V$. Applying \eqref{eq:diag} at a fixed interior point proves the existence of $d_m$ and gives
+\begin{equation}\label{eq:finite}
+ 2\pi V(x)=d_m-c_0/g-\log r_D(x).
+\end{equation}
+Equivalently, $d_m=c_0/g+2\pi R_m$, where $R_m$ is the diagonal regular part of the periodic resolvent kernel after subtraction of $(2\pi)^{-1}\log(1/|x-y|)$. Indeed, the difference of the periodic and massless killed continuum kernels has diagonal $V$. The killed regular part is $(2\pi)^{-1}\log r_D$ by the Dirichlet Green formula.
+The Wick factorization gives
+\begin{equation}\label{eq:wick}
+ \D(G)|_D=e^{\beta U-\beta^2V/2}\D_D.
+\end{equation}
+To verify it on the joint decomposition, mollify on compact interiors and apply the exact Wick factorization to the positive Seneta--Heyde approximants. Continuity of the correction and its covariance, including the summable sine cross-kernel, gives uniform convergence of the multiplier. The positive approximation has tight mass on compact interiors, and its limit equals $\D$ by \cite[Theorems 5.3--5.4]{JSW}. At lattice sites write $A_N^0$ for the unscaled Wick exponential of $G_N^{0,D}$ and $J_N^0$ for the Wick derivative in standardized field units. For $U_N=S_N+H_N$ and its variance difference $V_N$, the periodic Wick derivative on the square obeys
+\[
+ J_N=e^{\beta U_N-\beta^2V_N/2}
+ \left[J_N^0+(2\sqrt{2\pi}V_N-\sqrt{2\pi}U_N)A_N^0\right].
+\]
+The last term vanishes by the unscaled mass bound. The other terms converge using local variation tightness and uniform convergence of the multipliers. The same factor without the additive term transports the positive Wick measures.
+
+The point-process map adding $U(x)$ to the height coordinate is continuous for a uniform limit of corrections on the spatial support of a test. All shifted tests have support in a fixed compact height strip and converge uniformly there. The map fixes $+\infty$. To use the conditional law in \cite[(2.10)]{BGL}, consider first the kernel that samples the Poisson process given the square field through $Z^D$. The Cameron--Martin formula and the shift rule for $Z^D$ give exactly (2.10) for this kernel. Uniqueness of finite-dimensional bilateral Laplace transforms, applied to each finite list of smooth field tests, identifies the joint law. This gives the conditional law used here, since a countable family of smooth tests determines the square field. By \eqref{eq:dir}--\eqref{eq:wick} its spatial leader intensity is
+\[
+ 2\bar c e^{\beta U}Z^D
+ =4\bar c r_D^2 e^{\beta^2V/2}\D(G)|_D
+ =4\bar c e^{2d_m-2c_0/g}\D(G)|_D.
+\]
+At each limiting spatial location the height shift acts identically on every point of its cluster, so the decoration is the BGL gap array divided by two.
+
+\section{Global limits}
+Tile the torus with finitely many embedded squares and choose disjoint lattice interiors as in Section~2. Conditional on the exterior, the killed fields are independent and their joint law is independent of the harmonic vector. The local limits and Lemma~\ref{lem:corrections} therefore give simultaneous convergence on all compact interiors. To retain the full periodic field, cut each of finitely many Fourier test functions off near the tiling lines. The omitted pairings have variance at most $m^{-2}$ times the squared lattice-area $L^2$ norm of the removed test. The continuum bound is identical. These errors vanish as the strip widths tend to zero after the mesh limit. The joint field is tight in $H^{-s}$ because its expected squared spectral tail beyond $R$ is bounded by $C\sum_{|k|>R}(1+|k|^2)^{-1-s}$, by the sine chord bound for periodic eigenvalues. The real Nyquist interpolants satisfy the same bound, with at most a fixed multiplicity when rewritten in complex modes.
+
+For each $u\in\mathbb R$ the total number $|A_N(u)|$ of Gaussian sites with centered height at least $u$ is tight. Cover the torus by finitely many compact interiors of overlapping square charts and apply local vague convergence in the one-sided height topology in each chart. For any deterministic lattice set $B$, stationarity gives
+\begin{equation}\label{eq:strip}
+ \mathbb P(A_N(u)\cap B\ne\varnothing)
+ \le \mathbb P(|A_N(u)|>J)+J|B|/N^2.
+\end{equation}
+To see this, replace $B$ by a uniform independent lattice translate and apply the union bound on $|A_N(u)|\le J$. The strips of width $\delta$ around the tiling lines occupy a lattice proportion $O(\delta+N^{-1})$. Let $N$ tend to infinity, then $\delta$ to zero, then $J$ to infinity. The continuum chaos gives zero mass to each deterministic area-null set since $\E[\D(G)/(1+\D(G)(\T))]$ is finite and translation invariant. Thus the limiting point processes ignore the tiling lines as well. The conditional intensities from the independent square processes add. Their sum is a function of $G$ by \eqref{eq:wick}, so conditioning on $G$ gives the same Poisson kernel. The compact chart cover and the absence of limiting atoms at $+\infty$ also give upper tightness of the centered maximum.
+
+For the critical measures use a smooth partition of unity in overlapping square charts. In each chart the local critical measures converge jointly with the full periodic field. Here one retains any finite collection of periodic pairings in the Markov split. The killed contributions to these pairings are handled by interior cutoffs and the Dirichlet inverse spectral bound. The remaining Gaussian pairings are independent of the killed field. Their covariances are periodic minus killed resolvent pairings. Their cross-covariances with harmonic point values are periodic minus killed inverses applied to the tests. These converge by the positive-time kernels used in Lemma~\ref{lem:corrections} and by controlling the short-time integrals by the supremum of the test. For integrated covariances one first restricts the killed test to an interior compact and uses the spectral bound to remove this restriction. Thus each weighted critical measure and the field converge to a law supported on the graph of the corresponding measurable function of $G$. In any joint subsequential law of the field, the finitely many weighted measures and the point process, these graph marginals and the field--point marginal determine the entire law. This proves the joint statement after summing the partition of unity. The signed lattice measures may be replaced by their positive parts throughout the tightness argument, since $a_N-m_N\to\infty$ and the upper centered maximum is tight. Convergence in the weak topology of finite signed measures then follows since the replacement agrees with the original measure with probability tending to one.
+
+For the change of measure, use the common Gaussian construction in \cite[Section 5.4 and Lemmas 5.8--5.9]{BGH}. Its $L^2$ Wick energy convergence and uniform exponential integrability give $L^1$ convergence of the normalized densities $w_N$ to $w(G)$. The real Fourier interpolation converges in probability in $H^{-s}$ on that coupling, by fixed-mode convergence and the uniform spectral tail above. The measures $M_N,B_N$ also converge in probability on any such Gaussian coupling with the same lattice marginal and $G_N\to G$ in probability. In fact the vector with both $G_N$ and $G$ is tight, every subsequential limit has its two field coordinates equal, and the graph law proved above forces the two measure coordinates to equal $\D(G),B(G)$. Appending these measurable limits of $G$ to the same tightness argument proves probability convergence by the diagonal criterion. Any common coupling of the interacting fields with convergence in probability of the field has the same conclusion for its measures by the joint Gibbs law below.
+
+Approximate $w(G)$ in $L^1$ by bounded continuous functions $f(G)$. For a bounded continuous joint test, replacing $w_N$ by $f(G_N)$ costs at most the supremum of the test times
+\[
+ \|w_N-w(G)\|_1+\|w(G)-f(G)\|_1+\E|f(G)-f(G_N)|.
+\]
+The first and third terms vanish, and the middle term can be made arbitrarily small. The Gaussian joint limit thus gives the Gibbs joint limit. Since the tilt is measurable in the limiting field, its conditional point-process law retains the same kernel. This proves Theorem~\ref{thm:main}.
+
+\section{The maximum and physical area}
+For lattice radii $r_N\to\infty$ with $r_N/N\to0$, the process retaining only the $r_N$-local maxima converges jointly to the leader process with intensity $\rho B(F)(\dd x)e^{-\beta h}\dd h$. Indeed, fix a height threshold $u$ and use the overlapping compact chart cover. The bounded-in-probability continuous corrections in Lemma~\ref{lem:corrections} and \cite[Lemma B.11]{BL} exclude, in the ordered limits $N\to\infty$ and $r\to\infty$, pairs above $u$ whose lattice distance lies between $r$ and $N/r$. Such pairs are eventually in a common chart for sufficiently large $r$, by a Lebesgue number of the cover. Constant changes to the endpoints can be absorbed by changing $r$ in the planar bound. The exclusion transfers to the Gibbs law by uniform integrability. For $2r<r_N<N/r$, clustering sites above $u$ by distance at most $r$ gives equivalence classes by the triangle inequality and the pair exclusion. Each class has one local maximum, since the Gaussian and Gibbs laws have no ties almost surely. On the compact strip above $u$, match the finitely many atoms to their limiting atoms using vague convergence and a Skorokhod representation. Choose $u$ with no limiting atom at height $u$. Distinct leader positions are distinct almost surely by diffuseness of critical chaos. At fixed $r$, matches to a common position have distance below $N/r$ eventually, and matches to distinct positions have distance above $r$ eventually. Outside the excluded-pair event the class maxima thus converge to the corresponding leader heights and positions. Sending $r$ to infinity and allowing all fixed thresholds gives the joint assertion.
+
+The one-sided vague topology makes the absence of points in $\T\times(u,+\infty]$ a continuity event for each fixed $u$. The leader heights have a continuous intensity and there are countably many decoration offsets. Each decoration contains a zero gap. The greatest height is finite and real almost surely because the directing measure is finite and nonzero, and convergence of these avoidance events gives convergence of the maximum jointly with the other observables. Its conditional distribution and the unconditional distribution in BGH's representation are respectively
+\[
+ \exp\!\bigl[-(\rho/\beta)B(F)(\T)e^{-\beta u}\bigr],\qquad
+ \E\exp\!\bigl[-e^{\beta b}Z^P e^{-\beta u}\bigr].
+\]
+Uniqueness of Laplace transforms proves Corollary~\ref{cor:max}. The critical mass gives a realization of the mixing variable on the continuum field space. The comparison with the original BGH variable is distributional. Compensating changes in $b$ and the scale of $Z^P$ leave $e^{\beta b}Z^P$ invariant.
+
+On a physical torus of side $L$, change coordinates by $y=x/L$, replace the reference mass by $mL$, and multiply the interaction integral in unit coordinates by $L^2$. The inverse operator gains $L^2$ under this rescaling, which cancels the $L^{-2}$ of the area-normalized point source. Hence the field values and the centering in terms of $N$ are unchanged. The physical-area critical measures are $L^2$ times the transported unit-area measures. In this convention the coefficient of the physical $B(F)$ in the Cox intensity is $\rho L^{-2}$, and the same factor $L^{-2}$ converts its total mass in Corollary~\ref{cor:max}.
+
+\begin{thebibliography}{9}
+\bibitem{BGH} N. Barashkov, T. S. Gunaratnam and M. Hofstetter, \emph{Multiscale coupling and the maximum of $P(\phi)_2$ models on the torus}, Comm. Math. Phys. \textbf{404} (2023), 833--882.
+\bibitem{BGL} M. Biskup, S. Gufler and O. Louidor, \emph{Near-maxima of the two-dimensional discrete Gaussian free field}, Ann. Inst. Henri Poincar\'e Probab. Stat. \textbf{60} (2024), 281--311. Equation references follow arXiv:2010.13939v3.
+\bibitem{BL} M. Biskup and O. Louidor, \emph{Full extremal process, cluster law and freezing for the two-dimensional discrete Gaussian free field}, Adv. Math. \textbf{330} (2018), 589--687.
+\bibitem{Hof} M. Hofstetter, \emph{Extreme local extrema of the sine-Gordon field}, arXiv:2111.04842.
+\bibitem{JS} J. Junnila and E. Saksman, \emph{Uniqueness of critical Gaussian chaos}, Electron. J. Probab. \textbf{22} (2017), paper no. 11.
+\bibitem{JSW} J. Junnila, E. Saksman and C. Webb, \emph{Decompositions of log-correlated fields with applications}, Ann. Appl. Probab. \textbf{29} (2019), 3786--3820.
+\end{thebibliography}
+\end{document}

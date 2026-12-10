@@ -1,0 +1,94 @@
+\section{Gaussian polynomial moments}\label{sec:moments}
+
+We give a finite-dimensional estimate with explicit dependence on
+the degree. Retaining the number of pairs in the Wick expansion gives
+the half-degree growth in the moment order.
+
+\begin{proposition}\label{prop:moments}
+Let $F$ be a real polynomial of total degree at most $r$ on standard
+Gaussian space of any finite dimension. For every real $p\ge2$,
+\begin{equation}\label{eq:moments}
+ \norm F_p\le C_r p^{r/2}\norm F_2,
+ \qquad C_r=\left(1+\sum_{j=1}^r\frac{(2j)^j}{j!}\right)^{1/2}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $H_n(t)=W_n(t;1)$ and $H_\alpha(g)=\prod_iH_{\alpha_i}(g_i)$.
+Expand $F=\sum_{j=0}^rF_j$ in homogeneous Hermite degrees,
+\[
+ F_j=\sum_{|\alpha|=j}c_\alpha H_\alpha,
+ \qquad \norm{F_j}_2^2=\sum_{|\alpha|=j}\alpha!c_\alpha^2.
+\]
+For an ordered tuple $a\in\{1,\ldots,D\}^j$, let $\alpha(a)$ record
+its multiplicities. Define
+\[
+ f_j(a)=\frac{\alpha(a)!}{j!}c_{\alpha(a)}.
+\]
+Then
+\begin{equation}\label{eq:tensornorm}
+ F_j=\sum_a f_j(a)H_{\alpha(a)}(g),\qquad
+ j!\norm{f_j}_{\mathrm{HS}}^2=\norm{F_j}_2^2.
+\end{equation}
+
+We first record a contraction bound. Give every vertex of a finite
+loop-free multigraph a tensor whose slots are indexed by its incident
+edges. Sum the product of the tensors over all edge indices. The
+absolute value of this scalar is bounded by the product of the
+Hilbert--Schmidt norms of the tensors. To see this, merge two adjacent
+vertices while contracting all their common edges. If $w$ denotes
+the common indices and $u,v$ the remaining indices, the new tensor is
+$C(u,v)=\sum_w A(u,w)B(v,w)$. Cauchy--Schwarz gives
+\[
+ \sum_{u,v}|C(u,v)|^2
+       \le\Bigl(\sum_{u,w}|A(u,w)|^2\Bigr)
+          \Bigl(\sum_{v,w}|B(v,w)|^2\Bigr).
+\]
+The merged graph remains loop-free. Repetition handles each connected
+component, including isolated scalar vertices.
+
+For even $q$, the joint generating identity
+\[
+ \E\prod_{b=1}^q
+    \exp(\langle t_b,g\rangle-|t_b|^2/2)
+       =\exp\Bigl(\sum_{b<c}\langle t_b,t_c\rangle\Bigr)
+\]
+expresses $\E F_j^q$ as a sum over pairings of $qj$ slots, with
+each pair joining distinct Hermite blocks. For each pairing the
+preceding contraction bound gives $\norm{f_j}_{\mathrm{HS}}^q$.
+There are at most $(qj-1)!!\le(qj)^{qj/2}$ pairings. For $j\ge1$,
+\[
+ \norm{F_j}_q
+   \le\frac{(qj)^{j/2}}{\sqrt{j!}}\norm{F_j}_2.
+\]
+The generating identity can be differentiated under the Gaussian
+integral because polynomials times bounded-parameter Gaussian
+exponentials are integrable.
+
+For real $p\ge2$, take its least even majorant $q\le2p$ and use
+monotonicity of probability-space norms. Put $b_0=1$ and
+$b_j=(2j)^{j/2}/\sqrt{j!}$ for $j\ge1$. Then
+$\norm{F_j}_p\le b_j p^{j/2}\norm{F_j}_2$, including $j=0$.
+The triangle inequality, Cauchy--Schwarz, and orthogonality give
+\[
+ \norm F_p\le\sum_{j=0}^r b_jp^{j/2}\norm{F_j}_2
+ \le\left(\sum_{j=0}^r b_j^2p^j\right)^{1/2}
+       \left(\sum_{j=0}^r\norm{F_j}_2^2\right)^{1/2}
+ \le C_rp^{r/2}\norm F_2.
+\]
+The zero-dimensional Gaussian space consists only of constants and
+obeys the estimate directly.
+\end{proof}
+
+Both lattice energies in Proposition~\ref{prop:cutoff} are
+polynomials of degree at most $r$ in one finite vector of independent
+standard real Gaussian variables. This description includes real
+self-opposite Fourier blocks. Combining the two propositions gives
+\begin{equation}\label{eq:lpenergy}
+ \sup_N\norm{V_N-V_{N,R}}_p
+        \le Cp^{r/2}(R+1)^{-1/r},\qquad p\ge2.
+\end{equation}
+The exponent $r/2$ improves the coarser $r$-power growth obtained by
+using only a generic degree-$r$ moment estimate. The argument above is
+self-contained and gives an explicit degree-dependent constant; it does
+not claim the sharper classical Nelson constant $(p-1)^{r/2}$ for a
+general polynomial containing several chaos orders.

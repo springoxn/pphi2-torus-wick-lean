@@ -1,0 +1,66 @@
+\section{A common Gaussian coupling}\label{sec:coupling}
+
+Choose one representative of each pair $\{k,-k\}$ of nonzero integer
+frequencies. A definite choice takes the first nonzero coordinate
+positive. On a single countable product of standard real Gaussian
+spaces, let $g_0$ be real standard Gaussian and set
+\[
+ \xi_0=g_0,\qquad \xi_k=(g_k+i\widetilde g_k)/\sqrt2,
+ \qquad \xi_{-k}=\overline{\xi_k}
+\]
+for the chosen representatives, using independent real normals.
+Set $\widehat X(k)=\sqrt{b(k)}\xi_k$. The summability
+\begin{equation}\label{eq:summable}
+ \sum_{k\in\Z^2}(1+|k|^2)^{-s}b(k)
+       \le C\sum_{k\in\Z^2}(1+|k|^2)^{-s-1}<\infty
+\end{equation}
+follows by counting square shells, each with $O(n)$ points. Tonelli's
+theorem constructs an $\Hs$-valued version of $X$ with finite second
+moment.
+
+For the lattice field, share these variables on a growing symmetric
+box strictly inside the Nyquist boundary. Scale each shared mode by
+$\sqrt{b_N([k])}$. The remaining residue conjugacy blocks use additional
+independent normals indexed by $N$ and the block. A non-self-opposite
+residue pair uses a complex normal of variance one and its conjugate.
+A self-opposite residue uses a real standard normal. Inverse discrete
+Fourier transformation defines a real site field $\phi_N$.
+
+This construction gives exactly $\Law(\phi_N)=\mu_N$. To see this,
+diagonalize the site covariance in discrete Fourier coordinates.
+Distinct conjugacy blocks are uncorrelated. Joint Gaussianity makes
+them independent. Within a non-self-opposite block, the real and
+imaginary coordinates have variance $b_N(q)/2$ and zero covariance.
+Within a self-opposite block, the Fourier coefficient is real with
+variance $b_N(q)$. These are precisely the blocks of the sampler.
+Fourier inversion then identifies the full site marginal.
+
+\begin{proposition}\label{prop:gaussian}
+The coupling above can be chosen so that every fixed frequency is
+eventually shared and
+\[
+ \E\norm{I_N\phi_N-X}_{\Hs}^2\longrightarrow0
+       \qquad\text{for every }s>0.
+\]
+\end{proposition}
+\begin{proof}
+For $|t|\le\pi/2$, $|\sin t|\ge2|t|/\pi$. Applied to signed Nyquist
+representatives, this gives
+\begin{equation}\label{eq:chord}
+ b_N([k])\le\frac{C}{1+|k|^2},\qquad k\in B_N.
+\end{equation}
+Every share in~\eqref{eq:lift} is at most one. Extend lifted
+coefficients by zero outside $B_N$. Their second moments are bounded
+by the right side of~\eqref{eq:chord}. The same bound holds for $b(k)$.
+For a fixed $k$, eventually the frequency is strictly interior and
+shared, and its coefficient error has second moment
+\[
+ \E\abs{\widehat{I_N\phi_N}(k)-\widehat X(k)}^2
+       =\bigl(\sqrt{b_N([k])}-\sqrt{b(k)}\bigr)^2\longrightarrow0.
+\]
+The sine quotient converges to its continuum value. Tonelli expresses
+the expected squared Hilbert error as the sum of its weighted
+coordinate errors. They are dominated by
+$C(1+|k|^2)^{-s-1}$, which is summable
+by~\eqref{eq:summable}. Dominated convergence proves the claim.
+\end{proof}

@@ -1,0 +1,55 @@
+\appendix
+\section{Covariance and normalization}\label{sec:normalization}
+
+\begin{lemma}\label{lem:jsw-regularity}
+On a sufficiently small coordinate patch the covariance of $\sqrt{2\pi}G$ is $\log(1/|x-y|)$ plus a remainder in $H^{2+\sigma}_{\rm loc}$ for every $0<\sigma<1$. Its covariance form is strictly positive on nonzero $L^2$ tests. On compact interiors the analogous massless Dirichlet remainder is smooth.
+\end{lemma}
+\begin{proof}
+Set $Q=2\pi(-\Delta+m^2)^{-1}(0,\cdot)$ and $\ell(y)=\chi(y)\log(1/|y|)$ for a smooth radial cutoff equal to one near zero. In distributions $-\Delta\ell=2\pi\delta_0+f$ with smooth $f$. Thus $\widehat\ell(k)=O((1+|k|^2)^{-1})$ and $\ell\in H^\sigma$ for $\sigma<1$. The equation
+$(-\Delta+m^2)(Q-\ell)=-f-m^2\ell$ gains two derivatives. The pullback of $Q-\ell$ under $(x,y)\mapsto x-y$ on the product torus has Fourier coefficients supported on $(k,-k)$, so it has the same Sobolev regularity. Localization preserves it. Extend a test by zero and sum the squared Fourier coefficients against the strictly positive massive multipliers. For the killed massless field the logarithmic source cancels in both variables. The resulting kernel is distributionally harmonic for the sum of their Laplacians on the product interior, hence smooth there. The inverse Dirichlet Laplacian is strictly positive by its spectral expansion. These facts give the hypotheses of \cite[Theorems~5.3--5.4]{JSW} in each chart.
+\end{proof}
+
+\subsection{Walk and field conventions}
+Use integer sites on a Dirichlet square and write $P_{\rm rw}$ for simple nearest-neighbor walk. The counting-measure Green matrix is $(1-P_{\rm rw})^{-1}$, and $1-P_{\rm rw}=-\Delta_{\rm unit}/4$. With mesh $a=N^{-1}$ the inverse of $-a^{-2}\Delta_{\rm unit}$ has matrix $a^2(-\Delta_{\rm unit})^{-1}$. Its covariance \emph{kernel} in the area inner product divides this matrix by $a^2$. Thus the BGL field $q_N$ can be realized as $2G_N^{0,D}$. By \cite[(2.2), (3.2) and Lemma~3.1]{BGL},
+\[
+ g=\frac{2}{\pi},\quad c_0=\frac{2\gamma_{\rm E}+\log 8}{\pi},\qquad
+ \frac{\Var q_N(x)}g-\log N\longrightarrow \frac{c_0}g+\log r_D(x).
+\]
+The variance of the standardized field $q_N/\sqrt g$ is $2\pi\Var G_N^{0,D}(x)$. The BGL centering of $q_N$ is $2m_N$, namely
+\[
+ \sqrt g\,(2\log N-\tfrac34\log\log N).
+\]
+The parameters are $\alpha=2/\sqrt g$ and $\beta=2\alpha=\sqrt{8\pi}$. Thus $\alpha q_N=\beta G_N^{0,D}$.
+
+\subsection{The positive and derivative projections}
+The near-maximum process of \cite[(1.8)]{BGL} assigns mass $(\log N)^{-1}e^{\alpha(q_N-2m_N)}$ per site. Its depth is $t=(2m_N-q_N)/\sqrt{\log N}$. Theorem~2.3 and Corollary~2.5 of that work give the joint limit and its projections. The limiting density in depth is $c_\star t e^{-t^2/(2g)}\mathbf1_{t\ge0}\,dt$, multiplying $Z^D$, where $c_\star=e^{2c_0/g}/(2\sqrt g)$. The zeroth and first moments of the depth density before multiplication by $c_\star$ are $g$ and $\sqrt{\pi/2}\,g^{3/2}$. For the standardized field $q/\sqrt g$, \cite[Theorems~5.3--5.4]{JSW} identify the positive normalization $\sqrt{\log(1/\epsilon)}$ with $\sqrt{2/\pi}\D_D$. The circle-average comparison of \cite[Corollary~5.8 and Remark~5.9]{JS} and the factor $\alpha r_D^2$ in \cite[(2.6)]{BGL} therefore give $Z^D=2r_D^2\D_D$.
+
+Since $\alpha(2m_N)=4\log N-\tfrac32\log\log N$, the near-maximum weight is $N^{-4}\sqrt{\log N}\,e^{\alpha q_N}$. The normalized positive site measure with coefficient $\sqrt{\log N}$ therefore has local limit
+\[
+ e^{-2(c_0/g+\log r_D)}c_\star g Z^D
+     =\sqrt{2/\pi}\D_D.
+\]
+This gives the coefficient $\sqrt{\pi/2}$ in the definition of $M_N$. For the derivative projection, $a_N-G_N^{0,D}$ equals $\tfrac12\sqrt{\log N}\,t+\tfrac{3\log\log N}{4\sqrt{2\pi}}$. Hence its local limit is
+\[
+ \tfrac12 c_\star\sqrt{\pi/2}\,g^{3/2}Z^D
+       =\frac{e^{2(c_0/g+\log r_D)}}{\sqrt{2\pi}}\D_D.
+\]
+These equations use the bounds for the two depth tails described in the square comparison. The limits of the factors that depend on $x$ are uniform on the support of an interior test.
+
+\subsection{Variance shifts and intensity}
+Write $X_N=\sqrt{2\pi}G_N$, $v_N=\Var X_N$, $d_N=v_N-\log N$, and define, on the unit torus,
+\[
+ A_N=N^{-2}\sum_x e^{2X_N(x)-2v_N}\delta_x,
+ \qquad J_N=N^{-2}\sum_x (2v_N-X_N(x))e^{2X_N(x)-2v_N}\delta_x.
+\]
+The exact identity $B_N=e^{2d_N}(J_N-2d_NA_N)/\sqrt{2\pi}$ also holds after evaluating all observables on the Gibbs field, keeping the same Gaussian variances. The positive theorem gives $A_N\to0$ in probability on the Gaussian coupling. Thus the uncentered derivative weight in \cite[(1.16)]{BGH} and the exact Gaussian variance weight have the same critical limit after the indicated deterministic rescaling.
+
+Apply (1.4) of \cite{BGL} and change the leader height from $h_q$ to $h=h_q/2+U(x)$. Then $e^{-\alpha h_q}\,dh_q=2e^{\beta U(x)}e^{-\beta h}\,dh$, while each gap is divided by two. The Dirichlet-to-periodic variance identity \eqref{eq:finite} and the critical Wick factorization \eqref{eq:critical-wick} give
+\begin{align*}
+ 2\bar c e^{\beta U}Z^D
+ &=4\bar c r_D^2 e^{4\pi V}\D(G)|_D
+   =4\bar c e^{2d_m-2c_0/g}\D(G)|_D,\\
+ \rho&=4\bar c\sqrt{2\pi}e^{-2c_0/g}
+       =\frac{\bar c}{2}\sqrt{2\pi}e^{-2\gamma_{\rm E}}.
+\end{align*}
+Changing $m$ to $mL$ in unit coordinates preserves the field values and replaces the physical polynomial $P$ by $L^2P$. Returning to physical area multiplies the transported chaos by $L^2$, so the coefficient multiplying the physical $B(F)$ is $\rho/L^2$.

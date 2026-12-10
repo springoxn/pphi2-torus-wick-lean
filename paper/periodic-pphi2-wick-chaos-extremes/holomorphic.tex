@@ -1,0 +1,114 @@
+\section{The sharp holomorphic Wick radius}
+
+The positive real chaos is not the only limit encoded by the same site
+variables. Define
+\[
+ \mathcal E_N(z)=I_N\!\left[
+       \exp\left(z\phi_N-\frac{z^2c_N}{2}\right)\right],
+ \qquad
+ \mathcal E(z)=1+\sum_{j\ge1}\frac{z^j}{j!}\mathcal W_j,
+\]
+where $\mathcal W_j={:}X^j{:}$ is the continuum Wick power constructed
+in Section~\ref{sec:wickpowers}. Equip holomorphic maps into $H^{-s}(\T;\C)$
+with the topology of uniform convergence on compact subsets.
+
+\begin{theorem}[Holomorphic Wick limit]
+\label{thm:holomorphic}
+For every $s>0$ and
+$R_s=\sqrt{4\pi\min(s,1)}$, the series $\mathcal E$ defines an almost
+surely holomorphic $H^{-s}(\T;\C)$-valued function on $|z|<R_s$.
+On the common Gaussian space, $\mathcal E_N\to\mathcal E$ in probability,
+uniformly on every compact subset of this disk. Moreover,
+\[
+ \sup_N\E\|\mathcal E_N(z)\|_{H^{-s}}^2<\infty
+ \quad\Longleftrightarrow\quad |z|^2<4\pi\min(s,1),
+\]
+and the same condition is necessary and sufficient for the continuum
+second moment to be finite. Whenever $t^2<4\pi\min(s,1)$, the measure
+$M^t$ has distributional density $\mathcal E(t)$. For each
+$0<\lambda<R_s$, the laws of the
+full weighted Wick hierarchy converge in quadratic Wasserstein distance
+under the actual lattice and continuum Gibbs measures.
+\end{theorem}
+
+\begin{proof}
+We use the complexification of $H^{-s}$ and extend $I_N$ complex linearly.
+The complex Hilbert inner product is linear in its first argument.
+For spectral cutoffs $X_R$ with covariance $C_R$, Gaussian pairing gives
+\[
+ \E\left[e^{zX_R(x)-z^2c_R/2}
+ \overline{e^{wX_R(y)-w^2c_R/2}}\right]
+       =e^{z\overline w C_R(x-y)}.
+\]
+Writing $K_s(h)=\sum_k(1+|k|^2)^{-s}e^{2\pi i k\cdot h/L}$, the limit
+of this identity is
+\begin{equation}\label{eq:holomorphic-second}
+ \E\langle\mathcal E(z),\mathcal E(w)\rangle_{H^{-s}}
+ =\int_{\T}K_s(h)e^{z\overline w C(h)}\,\frac{dh}{L^2}.
+\end{equation}
+Near the origin, $C(h)=(2\pi)^{-1}\log(1/|h|)+O(1)$.
+The heat representation of $K_s$ gives a singularity of order
+$|h|^{2s-2}$ for $s<1$, logarithmic for $s=1$, and bounded for $s>1$.
+The absolute convergence criterion for the kernel integral is
+$\operatorname{Re}(z\overline w)<4\pi\min(s,1)$. On the diagonal this is
+$|z|^2<4\pi\min(s,1)$, with divergence at equality. The Hilbert-space
+identity is used where both factors have finite second moment.
+
+On the lattice, stationarity and the exact equal-share Nyquist lift give
+\[
+ S_{N,s}(u):=\E\|\mathcal E_N(\sqrt u)\|_{H^{-s}}^2
+ =\sum_{j\ge0}\frac{u^j}{j!}
+    \sum_{q\in G_N}\gamma_{N,s}(q)b_N^{*j}(q),\qquad u\ge0,
+\]
+where $\gamma_{N,s}(q)=M_N(q)^{-2}\sum_{k\in F_N(q)}(1+|k|^2)^{-s}$.
+Fix $0<s_0<\min(s,1)$ and an integer $M>1$. On $\mathbb Z^2$ set
+\[
+ g_{N,s_0}(k)=(3/2)^M(1+|k|^2)^{-s_0}
+                         (1+|k|^2/N^2)^{-M}.
+\]
+For every centered residue $q$, $|q|^2\le N^2/2$, so
+$g_{N,s_0}(q)\ge(1+|q|^2)^{-s}\ge\gamma_{N,s}(q)$.
+Consequently the alias sum $G_N(q)=\sum_{k\equiv q\ (N)}g_{N,s_0}(k)$
+also dominates $\gamma_{N,s}(q)$. The Fourier coefficients of
+$e^{uC_N}$ are nonnegative for $u\ge0$. Fourier duality therefore
+gives
+\[
+ S_{N,s}(u)\le N^{-2}\sum_{x\in\Lambda_N}
+       K_{N,s_0}(x)e^{uC_N(x)},\qquad
+ K_{N,s_0}(x)=\sum_{k\in\mathbb Z^2}g_{N,s_0}(k)e^{2\pi i k\cdot x/L}.
+\]
+Both factors in $g_{N,s_0}$ are Gamma mixtures of heat multipliers;
+their product kernel is a positive convolution. The periodic heat
+representation gives, uniformly in $N$,
+\[
+ K_{N,s_0}(x)\le C(r+N^{-1})^{2s_0-2},\qquad
+ r=\operatorname{dist}(x,0),
+\]
+with a logarithmic upper bound when $s_0=1$ and a bounded kernel when
+$s_0>1$.
+
+For the stated kernel bound, the two Gamma integrals represent the kernel as an average of periodic heat kernels at time $v+N^{-2}w$, where $v,w$ have shapes $s_0,M$ and unit rate. At distance $r\ge N^{-1}$ one may drop the added time by bounding the convolution with the $N^{-2}$-scale Bessel kernel. More explicitly, that kernel has integral one, is bounded by $CN^2$, and is bounded by $C_A N^2(1+Nr)^{-A}$ for any $A$ away from the origin. These bounds follow by splitting the Gamma integral at $w=(Nr)^2$ and using the heat-kernel image formula. In the convolution, for $|y|\le r/2$ use the singular bound $C r^{2s_0-2}$ at $x-y$. On $|y|>r/2$ split again at $|x-y|=r/2$ and use the Bessel kernel decay on the ball $|x-y|<r/2$, where the integral of the singular factor is $O(r^{2s_0})$. For $r<N^{-1}$ the same split at scale $N^{-1}$ gives $O(N^{2-2s_0})$.
+
+By \eqref{eq:gmc-local-cov}, $e^{uC_N(x)}\le C(r+N^{-1})^{-u/(2\pi)}$ with an adjusted constant on the whole torus. Choose $s_0$ so that $u<4\pi s_0$. The Riemann shell sum is uniformly bounded since $2s_0-2-u/(2\pi)>-2$, including the single origin cell. To identify the continuum diagonal, use heat regularization. Each squared chaos coefficient increases to its limiting value as the heat time decreases, by nonnegativity of the Fourier convolution. Below the threshold the heat-kernel bound gives dominated convergence in the radial integral. At or above it Fatou's lemma gives divergence. Convergence of each fixed lattice chaos degree and nonnegativity then give divergence of the lattice second moments.
+We now pass from pointwise second moments to convergence of the random functions. Let $0<r<\lambda<R_s$ and write $\mathbf Y_N=(\mathcal W_{j,N})_{j\ge1}$ and $\mathbf Y=(\mathcal W_j)_{j\ge1}$. By orthogonality of different degrees, $S_{N,s}(\lambda^2)-1$ is the expected square of the weighted hierarchy norm at radius $\lambda$. The continuum has the same bound with its diagonal kernel integral. For any sequence $\mathbf u$ in that Hilbert space, Cauchy--Schwarz gives the deterministic estimate
+\[
+ \sup_{|z|\le r}\left\|\sum_{j>J}\frac{z^j}{j!}u_j\right\|_{H^{-s}}
+ \le \left(\sum_{j>J}(r/\lambda)^{2j}\right)^{1/2}\|\mathbf u\|_{s,\lambda}.
+\]
+For the continuum this gives almost sure convergence on compact subdisks by using a countable increasing sequence of admissible radii. Uniform convergence there of the Hilbert-valued polynomials gives holomorphy. The same estimate on the two tails, followed by Theorem~\ref{thm:wickpowers}'s Gaussian $L^2$ convergence of the finitely many retained Wick powers, gives convergence in $L^2$ of the sup norm on $|z|\le r$. In the hierarchy norm at any radius below $R_s$, the tail is controlled by the same geometric argument using its expected squared norm at a slightly larger radius. This gives probability convergence on the common coupling in both topologies.
+
+For real $t$ in the disk, compare with the atomic measure $M_N^t$. Given a fixed trigonometric polynomial $f$, every frequency of $f$ has a singleton Nyquist fiber for all sufficiently large $N$. The normalized finite Fourier transform then gives the exact pairing identity
+\[
+ \int_{\T} f(x)\mathcal E_N(t)(x)\,\dd x=\int_{\T} f\,\dd M_N^t.
+\]
+The left side converges in probability to the distributional pairing with $\mathcal E(t)$ by the Hilbert convergence. The right side converges in probability to $M^t(f)$ by the subcritical theorem. Applying uniqueness of the probability limit to the countable set of individual Fourier characters identifies the two distributions. Thus $\mathcal E(t)$ is the distributional density of $M^t$ on the overlap of the two regimes.
+
+For the Gibbs assertion, let
+$\|\mathbf u\|_{s,\lambda}^2=\sum_{j\ge1}\lambda^{2j}
+\|u_j\|_{H^{-s}}^2/(j!)^2$. Choose $q>2$ and $p>1$ with conjugate $p'$ such that $(qp'-1)\lambda^2<R_s^2$. For a Hilbert-valued degree-$j$ chaos, scalar hypercontractivity \cite{Nelson} applied to an orthonormal basis, followed by Minkowski for the sum of squares, gives $\|Y_j\|_{L^Q}^2\le (Q-1)^j\|Y_j\|_{L^2}^2$. Applying Minkowski once more gives
+\[
+ (\E\|\mathbf Y_N\|_{s,\lambda}^{Q})^{2/Q}
+ \le S_{N,s}((Q-1)\lambda^2)-1.
+\]
+Use $Q=qp'$ and H\"older's inequality with the uniform $L^p$ bound of the Gibbs densities. This gives a uniform Gibbs $q$-moment of the hierarchy norm. The continuum estimate is identical. The hierarchy converges in probability under the reference coupling, so Proposition~\ref{prop:tilt} gives weak convergence of the Gibbs hierarchy laws. Since $q>2$, the squared norm is uniformly integrable under these laws. Truncate the square norm at a fixed level, use weak convergence on this bounded continuous function, and remove the truncation. This proves convergence of the second moments in the hierarchy Hilbert space and hence convergence in quadratic Wasserstein distance.
+\end{proof}

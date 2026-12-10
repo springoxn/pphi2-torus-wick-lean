@@ -1,0 +1,122 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\numberwithin{equation}{section}
+\usepackage[margin=1.08in]{geometry}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
+ pdftitle={Wick Powers, Critical Chaos and Extremes of the Periodic Lattice P(phi)2 Field},
+ pdfauthor={YJ ZHENG}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\T}{\mathbb T_L^2}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Hs}{H^{-s}_L}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\wick}[1]{{:}\!#1\!{:}}
+\DeclareMathOperator{\Law}{Law}
+\DeclareMathOperator{\Contr}{Contr}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\dd}{\,\mathrm d}
+\title[Wick powers and extremes of lattice $P(\phi)_2$]{Wick Powers, Critical Chaos and Extremes\newline of the Periodic Lattice $P(\phi)_2$ Field}
+\author{YJ ZHENG}
+\subjclass[2020]{Primary 60G57, 60G70, 81T08\quad Secondary 60G60, 60B10}
+\keywords{Gibbs measures, Wick powers, Gaussian multiplicative chaos, extremal processes, discrete Gaussian free field}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+For a stable polynomial interaction on a fixed two-dimensional torus, we prove joint convergence of the actual massive nearest-neighbor lattice Gibbs field, its critical chaos and its all-site extremal process. The limiting process is a decorated Cox process directed by a deterministic multiple of the critical derivative measure of the continuum Gibbs field. The decoration is the planar discrete Gaussian free field cluster law in the height convention of the massive resolvent. The same joint limit retains an explicitly weighted infinite Wick hierarchy, its holomorphic generating function and any finite family of real subcritical chaos measures throughout $t^2<8\pi$. A common Fourier coupling controls the Wick energies and the Gibbs densities. A comparison on Dirichlet squares gives the critical normalization and identifies the law of the mixing variable in the maximum theorem of Barashkov, Gunaratnam and Hofstetter.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+The finite-volume $P(\phi)_2$ measure is a classical construction of Euclidean quantum field theory \cite{GlimmJaffe,Nelson}. For the periodic lattice approximation, Barashkov, Gunaratnam and Hofstetter proved convergence of the field and a randomly shifted Gumbel law for its maximum \cite[Proposition~5.6 and Theorem~1.3]{BGH}. In their discussion of \cite[(1.16)]{BGH}, they give a route from the derivative observable to a continuous shift of the Gaussian critical measure. Their maximum theorem identifies a scalar mixing law. For planar Dirichlet Gaussian fields, the decorated extremal process was established by Biskup and Louidor \cite{BL}. Biskup, Gufler and Louidor identified its random intensity jointly with the underlying continuum field and the near-maximum measure \cite[Theorem~2.3]{BGL}. For the sine-Gordon model, Hofstetter obtained the spatial process of extreme local maxima \cite{Hof}. These results give the starting point for a joint description of the field and the extremes of the periodic polynomial Gibbs law.
+
+Here the spatial intensity is identified as a measurable function of the continuum Gibbs field. Each limiting leader carries the full planar cluster, with its gaps rescaled by the change of Gaussian convention. The proof uses a fixed-square comparison of the actual massive periodic field with the planar Dirichlet walk Green function. This comparison also identifies the variance-normalized critical atomic measure on the full sequence of periodic meshes. Its normalization and the conversion of the intensity to physical area are derived in Section~\ref{sec:normalization}. The resulting maximum law identifies the distribution of the invariant combination $e^{\sqrt{8\pi}b}Z^P$ in \cite{BGH}.
+
+The subcritical and distribution-valued observables use the same lattice field. The real chaos limit is an approximation theorem for its actual site exponentials. The lattice-to-continuum convergence of polyharmonic fields and their chaoses on tori was developed in \cite{DelloSchiavo}. It uses the general GMC construction and approximation theory of \cite{Berestycki,Shamov,RhodesVargas} and an explicit fractional moment estimate at scales down to the lattice spacing. The continuum Wick powers arise as Sobolev limits of spectral cutoffs. A sharp Gaussian second-moment estimate controls all degrees together and gives a holomorphic Wick exponential on $|z|<\sqrt{4\pi\min(s,1)}$ in $H^{-s}$. Every fixed finite list of subcritical measures and the weighted hierarchy may be appended to the critical and extremal limit. The moment statements for Wick observables concern continuous linear tests on Sobolev space.
+
+The results are at fixed period and positive mass. The field and the Wick powers are interpolated exactly from the sites. The chaos and extreme observables are atomic and are defined directly from the same site values. See Theorem~\ref{thm:critical-extremes} for the joint limit and Corollary~\ref{cor:max} for the maximum.
+
+The proof uses the common Fourier coupling to compare lattice and continuum Wick powers degree by degree. The uniform energy truncation bound gives the stability estimate and convergence of the Gibbs densities. The next two steps control the real chaos through fractional moments and the analytic Wick series through its weighted second moment. The critical and extremal limits then follow from the Dirichlet comparison. In that argument we first obtain local limits with the field, use the joint law to assemble the torus observables, and apply the converging Gibbs densities to the resulting joint limit.
+
+\input{model}
+\input{coupling}
+\input{energies}
+\input{moments}
+\input{stability}
+\input{gibbs}
+\input{subcritical}
+\input{holomorphic}
+\input{critical}
+
+\section*{Formal verification}
+Existing Lean replays establish weak convergence for the site field, each finite Wick vector and the infinite hierarchy on an explicit sufficient weight interval. The carrier is a real weighted Fourier Hilbert space. Each of the three endpoints depends on the foundational axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The analytic proof above gives the larger hierarchy weight range and the chaos and extreme-value limits.
+
+\input{audit-normalization}
+\begin{thebibliography}{10}\footnotesize
+
+\bibitem{GlimmJaffe}
+J. Glimm and A. Jaffe,
+\emph{Quantum Physics. A Functional Integral Point of View},
+second edition, Springer, New York, 1987.
+\href{https://doi.org/10.1007/978-1-4612-4728-9}
+{doi:10.1007/978-1-4612-4728-9}.
+
+\bibitem{Nelson}
+E. Nelson, \emph{The free Markoff field}, J. Funct. Anal.
+\textbf{12} (1973), 211--227.
+
+\bibitem{Berestycki}
+N. Berestycki, \emph{An elementary approach to Gaussian multiplicative
+chaos}, Electron. Commun. Probab.\ \textbf{22} (2017), paper no. 27,
+12 pp.
+
+\bibitem{Shamov}
+A. Shamov, \emph{On Gaussian multiplicative chaos}, J. Funct. Anal.
+\textbf{270} (2016), 3224--3261.
+
+\bibitem{LacoinRhodesVargas}
+H. Lacoin, R. Rhodes, and V. Vargas, \emph{Complex Gaussian
+multiplicative chaos}, Commun. Math. Phys.\ \textbf{337} (2015),
+569--632.
+
+\bibitem{RhodesVargas}
+R. Rhodes and V. Vargas, \emph{Gaussian multiplicative chaos and
+applications: a review}, Probab. Surveys \textbf{11} (2014), 315--392.
+
+\bibitem{DelloSchiavo}
+L. Dello Schiavo, R. Herry, E. Kopfer, and K.-T. Sturm,
+\emph{Polyharmonic fields and Liouville quantum gravity measures on tori
+of arbitrary dimension: from discrete to continuous}, Math. Nachr.\
+\textbf{298} (2025), 244--281.
+\href{https://doi.org/10.1002/mana.202400169}
+{doi:10.1002/mana.202400169}.
+
+\bibitem{BGH}
+N. Barashkov, T. S. Gunaratnam, and M. Hofstetter,
+\emph{Multiscale coupling and the maximum of $\mathcal P(\phi)_2$ models
+on the torus}, Commun. Math. Phys.\ \textbf{404} (2023), 833--882.
+\href{https://doi.org/10.1007/s00220-023-04850-2}
+{doi:10.1007/s00220-023-04850-2}.
+
+\bibitem{BGL} M. Biskup, S. Gufler and O. Louidor, \emph{Near-maxima of the two-dimensional discrete Gaussian free field}, Ann. Inst. Henri Poincar\'e Probab. Stat. \textbf{60} (2024), 281--311. Equation references follow arXiv:2010.13939v3.
+\bibitem{BL} M. Biskup and O. Louidor, \emph{Full extremal process, cluster law and freezing for the two-dimensional discrete Gaussian free field}, Adv. Math. \textbf{330} (2018), 589--687.
+\bibitem{Hof} M. Hofstetter, \emph{Extreme local extrema of the sine-Gordon field}, Ann. Inst. Henri Poincar\'e Probab. Stat. \textbf{61} (2025), 1897--1927.
+\href{https://doi.org/10.1214/24-AIHP1478}{doi:10.1214/24-AIHP1478}.
+\bibitem{JS} J. Junnila and E. Saksman, \emph{Uniqueness of critical Gaussian chaos}, Electron. J. Probab. \textbf{22} (2017), paper no.~11.
+\href{https://doi.org/10.1214/17-EJP28}{doi:10.1214/17-EJP28}.
+\bibitem{JSW} J. Junnila, E. Saksman and C. Webb, \emph{Decompositions of log-correlated fields with applications}, Ann. Appl. Probab. \textbf{29} (2019), 3786--3820.
+\end{thebibliography}
+\end{document}

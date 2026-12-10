@@ -1,0 +1,66 @@
+\section{Passage to the interacting law}\label{sec:tilt}
+
+The remaining step is a general change-of-measure principle. It is
+useful to keep its hypotheses separate from their Gaussian proof.
+
+\begin{proposition}[Coupled Gibbs convergence]\label{prop:tilt}
+Let $E$ be a separable metric space. On a common probability space,
+suppose $Y_N\to Y$ and $U_N\to U$ in probability, where the energies
+are finite real random variables. Assume
+$\sup_N\E e^{-qU_N}<\infty$ for some $q>1$. Then
+\[
+ 0<Z:=\E e^{-U}<\infty,\quad
+ Z_N:=\E e^{-U_N}\longrightarrow Z,\quad
+ \norm{Z_N^{-1}e^{-U_N}-Z^{-1}e^{-U}}_1\longrightarrow0.
+\]
+The laws of $Y_N$ under the normalized weights $Z_N^{-1}e^{-U_N}$
+converge weakly to the law of $Y$ under $Z^{-1}e^{-U}$.
+\end{proposition}
+\begin{proof}
+The weights converge in probability by continuity of the exponential.
+Their uniform $L^q$ bound gives uniform integrability. Fatou along an
+almost surely convergent subsequence shows that $e^{-U}\in L^q$.
+Uniform integrability and convergence in probability give convergence
+in $L^1$, hence convergence of the normalizing constants. Since
+$e^{-U}>0$ almost surely, $Z>0$. The triangle inequality now gives
+the asserted convergence of normalized weights.
+
+For bounded continuous $f$, write these weights as $w_N,w$. Then
+\[
+ |\E[f(Y_N)w_N]-\E[f(Y)w]|
+ \le\norm f_\infty\norm{w_N-w}_1
+       +\E[|f(Y_N)-f(Y)|w].
+\]
+The last term tends to zero. Indeed, on $w\le M$ it is bounded by
+$M\E|f(Y_N)-f(Y)|$, which tends to zero by boundedness and convergence
+in probability. On $w>M$, it is bounded by
+$2\norm f_\infty\E[w\ind_{w>M}]$, which tends to zero as $M\to\infty$.
+This proves weak convergence.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Use the common Fourier coupling of Proposition~\ref{prop:gaussian}.
+Proposition~\ref{prop:energy} gives $V_N\to V$ in $L^2$.
+Proposition~\ref{prop:nelson} provides the exponential bound, in
+particular with $q=2$. Apply Proposition~\ref{prop:tilt} to
+$Y_N=I_N\phi_N$, $Y=X$, $U_N=V_N$, $U=V$ on the separable Hilbert
+space $\Hs$.
+
+The sampler has exactly the lattice Gaussian law established in
+Section~\ref{sec:coupling}. Therefore, for every bounded continuous
+$f$ on $\Hs$,
+\[
+ \int f\,d((I_N)_*\nu_N)
+      =Z_N^{-1}\E[f(I_N\phi_N)e^{-V_N}].
+\]
+The limit is $Z^{-1}\E[f(X)e^{-V}]$, the continuum Gibbs law in
+\eqref{eq:continuumgibbs}. Every comparison was for the full sequence
+$N\to\infty$, including both parity classes. Fatou applied to the
+bounds for arbitrary $q$ proves the continuum exponential moments
+stated in the theorem.
+\end{proof}
+
+The normalized weights converge in total variation on the common
+noise space. The fields themselves vary with $N$, and the bounded
+continuous test argument above transports this information to weak
+convergence on the Sobolev carrier.
