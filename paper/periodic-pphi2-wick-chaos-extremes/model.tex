@@ -3,7 +3,7 @@
 Throughout the article, fix $L,m>0$ and
 \[
  \T=(\R/L\Z)^2,\qquad
- P(t)=\sum_{j=0}^r a_jt^j,\qquad
+ P(u)=\sum_{j=0}^r a_ju^j,\qquad
  r\ge2,\quad r\text{ even},\quad a_r>0.
 \]
 All lower coefficients are arbitrary real numbers. Constants may depend
@@ -48,17 +48,17 @@ the discrete Parseval identity
 
 For $c\ge0$, define the Wick monomials by
 \begin{equation}\label{eq:wick}
- e^{zt-cz^2/2}=\sum_{j\ge0}W_j(t;c)\frac{z^j}{j!},
- \qquad :P(t):_c=\sum_{j=0}^r a_jW_j(t;c).
+ e^{zu-cz^2/2}=\sum_{j\ge0}W_j(u;c)\frac{z^j}{j!},
+ \qquad :P(u):_c=\sum_{j=0}^r a_jW_j(u;c).
 \end{equation}
-In particular, $W_0=1$, $W_1=t$, $W_2=t^2-c$, and
-$W_4=t^4-6ct^2+3c^2$. The lattice energy and Gibbs measure are
+In particular, $W_0=1$, $W_1=u$, $W_2=u^2-c$, and
+$W_4=u^4-6cu^2+3c^2$. The lattice energy and Gibbs measure are
 \begin{equation}\label{eq:sitegibbs}
  V_N(\phi)=h^2\sum_{x\in G_N}:P(\phi(x)):\!_{c_N},
  \qquad \nu_N=\frac{e^{-V_N}}{Z_N}\mu_N,
  \qquad Z_N=\E_{\mu_N}e^{-V_N}.
 \end{equation}
-For every fixed $N$, the polynomial $:P(t):_{c_N}$ retains the positive
+For every fixed $N$, the polynomial $:P(u):_{c_N}$ retains the positive
 leading coefficient and even degree of $P$. It is bounded below on
 $\R$, so $V_N$ is bounded below and $0<Z_N<\infty$.
 

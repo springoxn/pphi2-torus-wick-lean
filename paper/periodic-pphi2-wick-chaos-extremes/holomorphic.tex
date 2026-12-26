@@ -23,9 +23,9 @@ uniformly on every compact subset of this disk. Moreover,
  \sup_N\E\|\mathcal E_N(z)\|_{H^{-s}}^2<\infty
  \quad\Longleftrightarrow\quad |z|^2<4\pi\min(s,1),
 \]
-and the same condition is necessary and sufficient for the continuum
-second moment to be finite. Whenever $t^2<4\pi\min(s,1)$, the measure
-$M^t$ has distributional density $\mathcal E(t)$. For each
+and the continuum Wick series converges in Gaussian $L^2(\Omega;H^{-s})$
+precisely in this disk. Whenever $\gamma^2<4\pi\min(s,1)$, the measure
+$M^\gamma$ has distributional density $\mathcal E(\gamma)$. For each
 $0<\lambda<R_s$, the laws of the
 full weighted Wick hierarchy converge in quadratic Wasserstein distance
 under the actual lattice and continuum Gibbs measures.
@@ -60,7 +60,9 @@ On the lattice, stationarity and the exact equal-share Nyquist lift give
  =\sum_{j\ge0}\frac{u^j}{j!}
     \sum_{q\in G_N}\gamma_{N,s}(q)b_N^{*j}(q),\qquad u\ge0,
 \]
-where $\gamma_{N,s}(q)=M_N(q)^{-2}\sum_{k\in F_N(q)}(1+|k|^2)^{-s}$.
+where $F_N(q)=\{k\in B_N:[k]=q\}$ and
+$\gamma_{N,s}(q)=M_N(q)^{-2}\sum_{k\in F_N(q)}(1+|k|^2)^{-s}$.
+The corresponding physical grid is $\Lambda_N=hG_N$.
 Fix $0<s_0<\min(s,1)$ and an integer $M>1$. On $\mathbb Z^2$ set
 \[
  g_{N,s_0}(k)=(3/2)^M(1+|k|^2)^{-s_0}
@@ -68,7 +70,7 @@ Fix $0<s_0<\min(s,1)$ and an integer $M>1$. On $\mathbb Z^2$ set
 \]
 For every centered residue $q$, $|q|^2\le N^2/2$, so
 $g_{N,s_0}(q)\ge(1+|q|^2)^{-s}\ge\gamma_{N,s}(q)$.
-Consequently the alias sum $G_N(q)=\sum_{k\equiv q\ (N)}g_{N,s_0}(k)$
+Consequently the alias sum $\sum_{k\equiv q\ (N)}g_{N,s_0}(k)$
 also dominates $\gamma_{N,s}(q)$. The Fourier coefficients of
 $e^{uC_N}$ are nonnegative for $u\ge0$. Fourier duality therefore
 gives
@@ -97,11 +99,11 @@ We now pass from pointwise second moments to convergence of the random functions
 \]
 For the continuum this gives almost sure convergence on compact subdisks by using a countable increasing sequence of admissible radii. Uniform convergence there of the Hilbert-valued polynomials gives holomorphy. The same estimate on the two tails, followed by Theorem~\ref{thm:wickpowers}'s Gaussian $L^2$ convergence of the finitely many retained Wick powers, gives convergence in $L^2$ of the sup norm on $|z|\le r$. In the hierarchy norm at any radius below $R_s$, the tail is controlled by the same geometric argument using its expected squared norm at a slightly larger radius. This gives probability convergence on the common coupling in both topologies.
 
-For real $t$ in the disk, compare with the atomic measure $M_N^t$. Given a fixed trigonometric polynomial $f$, every frequency of $f$ has a singleton Nyquist fiber for all sufficiently large $N$. The normalized finite Fourier transform then gives the exact pairing identity
+For real $\gamma$ in the disk, compare with the atomic measure $M_N^\gamma$. Given a fixed trigonometric polynomial $f$, every frequency of $f$ has a singleton Nyquist fiber for all sufficiently large $N$. The normalized finite Fourier transform then gives the exact pairing identity
 \[
- \int_{\T} f(x)\mathcal E_N(t)(x)\,\dd x=\int_{\T} f\,\dd M_N^t.
+ \int_{\T} f(x)\mathcal E_N(\gamma)(x)\,\dd x=\int_{\T} f\,\dd M_N^\gamma.
 \]
-The left side converges in probability to the distributional pairing with $\mathcal E(t)$ by the Hilbert convergence. The right side converges in probability to $M^t(f)$ by the subcritical theorem. Applying uniqueness of the probability limit to the countable set of individual Fourier characters identifies the two distributions. Thus $\mathcal E(t)$ is the distributional density of $M^t$ on the overlap of the two regimes.
+The left side converges in probability to the distributional pairing with $\mathcal E(\gamma)$ by the Hilbert convergence. The right side converges in probability to $M^\gamma(f)$ by the subcritical theorem. Applying uniqueness of the probability limit to the countable set of individual Fourier characters identifies the two distributions. Thus $\mathcal E(\gamma)$ is the distributional density of $M^\gamma$ on the overlap of the two regimes.
 
 For the Gibbs assertion, let
 $\|\mathbf u\|_{s,\lambda}^2=\sum_{j\ge1}\lambda^{2j}

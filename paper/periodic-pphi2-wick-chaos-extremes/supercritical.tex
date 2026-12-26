@@ -1,0 +1,140 @@
+\section{The supercritical atomic GMC and fixed-volume freezing}
+\label{sec:supercritical}
+
+We use the unit-torus notation of Section~\ref{sec:extremes}. Put
+$X_N=\sqrt{2\pi}F_N$, $v_N=2\pi c_N$, and
+$b_N=\sqrt{2\pi}m_N=2\log N-\tfrac34\log\log N$. Then
+$v_N=\log N+d_m+o(1)$. The critical parameter in the $X_N$ convention
+is $2$. For fixed $t>2$, let $\gamma_t=t\sqrt{2\pi}$ and define
+\begin{equation}\label{eq:supercritical-normalization}
+ \widehat M_{N,t}:=N^2e^{-tb_N+t^2v_N/2}M_N^{\gamma_t}
+ =\sum_{x\in\Lambda_N}e^{t(X_N(x)-b_N)}\delta_x
+ =\sum_{x\in\Lambda_N}e^{\gamma_t(F_N(x)-m_N)}\delta_x.
+\end{equation}
+Here $M_N^{\gamma_t}$ is the site Wick measure on the same field values,
+with the reference Gaussian variance; its finite-mesh definition does
+not require $\gamma_t$ to be subcritical. This identity is exact at each
+mesh. Its total mass is
+$e^{-tb_N}Z_N(t)$, where $Z_N(t)=\sum_xe^{tX_N(x)}$; it is not the
+unrescaled subcritical measure. Let $\varphi$ have decoration law $\nu$
+from Theorem~\ref{thm:critical-extremes}, and set
+\[
+ D_t(\varphi)=\sum_{z\in\mathbb Z^2}e^{-\gamma_t\varphi_z/2},
+ \qquad a_t=\frac{\beta}{\gamma_t}=\frac2t\in(0,1),
+ \qquad m_t=\mathbb E_\nu[D_t^{a_t}],\quad \beta=\sqrt{8\pi}.
+\]
+The square-domain estimate of Biskup and Louidor
+\cite[Theorem~2.6, (2.20)--(2.21)]{BL} gives $D_t<\infty$ almost surely
+and $0<m_t<\infty$. Write
+\begin{equation}\label{eq:supercritical-constant}
+ C_t=\frac{\rho}{\beta}\Gamma(1-a_t)m_t.
+\end{equation}
+
+\begin{theorem}[Supercritical atomic measure and Gibbs transfer]
+\label{thm:supercritical-gmc}
+Fix $L,m>0$, a stable even-degree polynomial interaction $P$ as in
+Section~\ref{sec:setup}, and $t>2$. Use unit coordinates, with the
+mass and interaction rescaled as in Appendix~\ref{sec:normalization}.
+Conditionally on the continuum Gibbs
+field $F$, define
+\begin{equation}\label{eq:supercritical-limit}
+ \widehat M_t=\sum_i e^{\gamma_t h_i}D_t(\varphi_i)\delta_{x_i},
+ \qquad \{(x_i,h_i,\varphi_i)\}_i\text{ has intensity }
+ \rho B(F)(\dd x)e^{-\beta h}\dd h\,\nu(\dd\varphi).
+\end{equation}
+Under the actual periodic lattice Gibbs laws,
+\begin{equation}\label{eq:supercritical-joint}
+ (F_N,M_N,B_N,\eta_N,\widehat M_{N,t})
+ \Longrightarrow(F,\D(F),B(F),\eta,\widehat M_t)
+\end{equation}
+jointly in the topologies of Theorem~\ref{thm:critical-extremes} and
+weak convergence of finite measures on $\mathbb T^2$. The same holds
+under the Gaussian reference law. For bounded nonnegative measurable $f$,
+\begin{equation}\label{eq:supercritical-laplace}
+ \mathbb E[e^{-\langle f,\widehat M_t\rangle}\mid F]
+ =\exp\left[-C_t\int f(x)^{a_t}B(F)(\dd x)\right].
+\end{equation}
+Thus $\widehat M_t$ is conditionally an $a_t$-stable random measure with
+control measure $C_tB(F)$. Its total mass is finite and positive almost
+surely, with conditional Laplace transform
+$\exp[-C_tB(F)(\mathbb T^2)s^{a_t}]$; its conditional first moment is
+infinite. The normalized cluster masses have law $\mathrm{PD}(a_t,0)$,
+independent of $F$, and their locations, conditionally on $F$, are iid
+with law $B(F)/B(F)(\mathbb T^2)$. A cluster mass sums all
+decoration-site weights at one limiting cluster location; no ranking of
+individual site weights is asserted.
+\end{theorem}
+
+\begin{proof}
+On a bounded centered-height window $[u,v]$, the continuous mapping
+theorem applied to Theorem~\ref{thm:critical-extremes} gives the limit
+\begin{equation}\label{eq:supercritical-window}
+ \sum_i e^{\gamma_t h_i}\sum_z e^{-\gamma_t\varphi_{i,z}/2}
+ \ind_{\{u\le h_i-\varphi_{i,z}/2\le v\}}\delta_{x_i}.
+\end{equation}
+The boundary has zero limiting mass, and convergence of the maximum
+removes the upper cutoff. For the lower cutoff, Biskup--Louidor
+\cite[(6.56)--(6.58)]{BL} give a weighted lower-height tail estimate for
+the square DGFF. Cover the torus by finitely many compact square interiors
+and use Lemma~\ref{lem:corrections}: on each interior,
+$F_N-m_N$ is one half of the centered killed-walk field plus a correction
+tight in the uniform norm. Assign each site to one cover member. The
+square estimate and a finite union bound yield
+\begin{equation}\label{eq:supercritical-low-tail}
+ \lim_{K\to\infty}\limsup_{N\to\infty}
+ \mathbb P\big(\widehat M_{N,t}(\{x:F_N(x)-m_N\le-K\})>\epsilon\big)=0.
+\end{equation}
+This imported cutoff-removal estimate is not a consequence of extremal
+process convergence alone. Since the limiting decorated measure has finite
+mass, the converging-together theorem proves the Gaussian joint limit.
+
+Condition on $F$ and map a leader height to cluster mass
+$y=e^{\gamma_t h}D_t$. The image Poisson intensity is
+$(\rho/\gamma_t)m_t B(F)(\dd x)y^{-1-a_t}\dd y$. The identity
+$\int_0^\infty(1-e^{-sy})y^{-1-a}\dd y=\Gamma(1-a)s^a/a$
+gives \eqref{eq:supercritical-laplace} and the constant $C_t$. Since
+$a_t<1$, small jumps have finite total mass almost surely; there are
+finitely many jumps above one. The first moment diverges at large jumps.
+The normalized jumps of this stable Poisson measure have the
+$\mathrm{PD}(a_t,0)$ law and are independent of the directing field.
+
+Finally, Proposition~\ref{prop:joint-gibbs-transfer} transfers the whole
+Polish-valued observable vector through the convergent Gibbs densities.
+The limiting density is measurable with respect to $F$, so the
+conditional Cox and decoration kernel is unchanged by the tilt. This
+step uses no moment of the supercritical mass.
+\end{proof}
+
+\begin{corollary}[Fixed-volume freezing profile]
+\label{cor:supercritical-freezing}
+For every $u\in\mathbb R$,
+\begin{equation}\label{eq:supercritical-freezing}
+ \lim_{N\to\infty}\mathbb E_{\nu_N}
+ [\exp\{-e^{-\gamma_tu}e^{-tb_N}Z_N(t)\}]
+ =\mathbb E_{\nu}[\exp\{-C_tB(F)(\mathbb T^2)e^{-\beta u}\}].
+\end{equation}
+This is a fixed-torus distributional freezing statement, not a
+thermodynamic-limit phase transition.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{thm:supercritical-gmc} to the bounded continuous
+exponential of total mass and use \eqref{eq:supercritical-laplace};
+$a_t\gamma_t=\beta$.
+\end{proof}
+
+\begin{remark}[Fixed windows and the crossover]
+For fixed $u<v$, the window map in \eqref{eq:supercritical-window} is
+continuous in $t\in[2,2+\varepsilon]$. Thus for $t_k\downarrow2$ the
+limiting window measures converge almost surely under the common marked
+process to the $t=2$ window measure. A diagonal mesh choice gives the
+same limit for the actual lattice window measures. This does not give an
+untruncated $t=2$ stable measure: at stable index one the small-jump
+mass integral becomes $\int_0^1y^{-1}\dd y$. The next two sections
+instead use mesh-dependent renormalizations. In particular,
+Theorem~\ref{thm:intermediate-crossover} does not pass to $t=2$ in the
+stable Poisson construction. For physical side length $L$, the coordinate
+change is exact: $B_L=L^2(T_L)_*B_1$ and $\rho_L=L^{-2}\rho$, so the
+directing intensity is transported with no residual factor. Likewise,
+the stable control measure uses $C_{t,L}=L^{-2}C_t$ against $B_L$. No
+uniformity as $L\to\infty$ is claimed.
+\end{remark}

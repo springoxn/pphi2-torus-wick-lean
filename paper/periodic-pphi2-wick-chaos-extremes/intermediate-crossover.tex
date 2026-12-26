@@ -1,0 +1,352 @@
+\section{The Intermediate Supercritical Crossover}
+\label{sec:intermediate-crossover}
+
+Let $\delta_N>0$ be deterministic with $\delta_N\to0$ and
+$u_N:=\delta_N\sqrt\ell\to\infty$; no monotonicity or further rate is
+assumed. Give a site the depth mark $y_N(x)=\delta_N d_N(x)$ and set
+\begin{equation}\label{eq:crossover-marked}
+ J_N=\delta_N^2\sum_{x\in\Lambda_N}e^{-(2+\delta_N)d_N(x)}
+                 \delta_{(x,y_N(x))}.
+\end{equation}
+Its spatial marginal is precisely $\delta_N^2\widehat M_{N,2+\delta_N}
+=u_N^2\Xi_N^{u_N}$. The Rayleigh--Laplace profile satisfies
+$a^2\Phi(a)\to1$ as real $a\to+\infty$, by the substitution $z=ar$
+and domination by $z e^{-z}$. This predicts the normalization but does
+not allow a compact-open limit to be evaluated at $u_N\to\infty$.
+
+\begin{theorem}[Intermediate supercritical crossover]\label{thm:intermediate-crossover}
+Under either the Gaussian or the Gibbs law, jointly with the topologies
+of Theorem~\ref{thm:critical-extremes} and weak convergence of finite
+measures on $S\times\R$,
+\begin{equation}\label{eq:crossover-joint}
+ (F_N,M_N,B_N,\eta_N,J_N)
+ \Longrightarrow (F,\D(F),B(F),\eta,2B(F)\otimes\kappa),
+ \quad \kappa(\dd y)=\ind_{\{y>0\}}ye^{-y}\dd y.
+\end{equation}
+In particular, $\Xi_N^0$ and $\delta_N^2\widehat M_{N,2+\delta_N}$ converge
+jointly to the same $2B(F)$. The entire profiles of
+Theorem~\ref{thm:near-critical-profile} for any fixed finite family of
+spatial tests can be retained in \eqref{eq:crossover-joint}.
+\end{theorem}
+
+\begin{corollary}[Depth of a mass-sampled site]\label{cor:crossover-depth}
+Sample a site with weights proportional to $e^{-(2+\delta_N)d_N(x)}$.
+Its conditional position--depth law, as a random probability measure,
+converges jointly with the field and the extremal process to
+$[B(F)/B(F)(S)]\otimes\kappa$. Thus the scaled depth has law
+$\mathrm{Gamma}(2,1)$ (shape $2$, rate $1$) in the limit, independent
+of the sampled position given $F$.
+\end{corollary}
+
+\begin{corollary}[Stable coefficient at the critical endpoint]
+\label{cor:crossover-coefficient}
+For $C_t$, $a_t$ and $m_t$ in \eqref{eq:supercritical-constant},
+\[
+ \lim_{\delta\downarrow0}\delta^2 C_{2+\delta}=2,
+ \qquad \lim_{\delta\downarrow0}\delta m_{2+\delta}=\frac{\beta}{\rho}.
+\]
+\end{corollary}
+
+The two-scale proof and the coefficient matching are in
+Appendix~\ref{app:crossover-proof}. The depth limit uses the full mass,
+not a process restricted to a bounded centered-height window.
+
+\subsection{A two-sided marked boundary-layer limit}
+For $\theta\in\R$, let $R_\theta$ have density
+\[
+ \frac{r\ind_{\{r>0\}}e^{-r^2/2-\theta r}}{\Phi(\theta)}\,\dd r,
+ \qquad \Phi(\theta)=\int_0^\infty r e^{-r^2/2-\theta r}\,\dd r,
+\]
+and define the depth coordinate
+\[
+ T_\theta(r)=\begin{cases}r+\theta,&\theta\le0,\\
+                         (1+\theta)r,&\theta\ge0.
+          \end{cases}
+\]
+The two formulas agree at $\theta=0$. Let $q_\theta$ be the law of
+$T_\theta(R_\theta)$. Explicitly, for $\theta\le0$,
+\[
+ q_\theta(\dd z)=\frac{(z-\theta)\ind_{\{z>\theta\}}}
+ {\Phi(\theta)}e^{\theta^2/2-z^2/2}\,\dd z,
+\]
+while for $\theta\ge0$,
+\[
+ q_\theta(\dd z)=\frac{z\ind_{\{z>0\}}}{(1+\theta)^2\Phi(\theta)}
+ \exp\left(-\frac{z^2}{2(1+\theta)^2}-\frac{\theta z}{1+\theta}\right)\dd z.
+\]
+The endpoint laws are $q_{-\infty}=\mathcal N(0,1)$ and
+$q_{+\infty}=\kappa=\mathrm{Gamma}(2,1)$; $q_0$ is the unit Rayleigh
+law. The family is weakly continuous on the two-point compactification
+$[-\infty,+\infty]$.
+
+For real $\theta$ set
+\[
+ c_N(\theta)=\frac{\ell^{\,3(-\theta)_+/(4\sqrt\ell)}}{\Phi(\theta)},
+ \qquad
+ \mathcal Q_N^\theta=c_N(\theta)\ell^{-1}\sum_x e^{-2d_N(x)-\theta r_N(x)}
+               \delta_{(x,T_\theta(r_N(x)))}.
+\]
+Here $r_N=d_N/\sqrt\ell$ and $\ell=\log N$. The factor in
+$c_N(\theta)$ is essential on the negative side: if
+$\theta=-A_N=-\varepsilon_N\sqrt\ell$, it is exactly
+$\ell^{3\varepsilon_N/4}/\Phi(-A_N)$, the normalization in
+Theorem~\ref{thm:periodic-subcritical-same-sample}. On the positive side,
+$\theta^2\Phi(\theta)\to1$, so $c_N(\theta)\Xi_N^\theta$ has the same
+asymptotic mass normalization as the crossover measure $J_N$.
+
+\begin{theorem}[Two-sided Gaussian--Rayleigh--Gamma boundary layer]
+\label{thm:two-sided-marked-boundary}
+Let $\theta_N\in\R$ be any deterministic sequence with
+$|\theta_N|=o(\sqrt\ell)$. Under either the Gaussian reference law or
+the periodic Gibbs law,
+\begin{equation}\label{eq:two-sided-marked-relative}
+ d_{\rm BL}\bigl(\mathcal Q_N^{\theta_N},
+                   \Xi_N^0\otimes q_{\theta_N}\bigr)
+       \longrightarrow0\quad\text{in probability}.
+\end{equation}
+In particular, if $\theta_N\to\theta\in[-\infty,+\infty]$, then jointly
+with the full critical vector, including the same extremal process
+$\eta_N$,
+\[
+ (F_N,M_N,B_N,\eta_N,\mathcal Q_N^{\theta_N})
+ \Longrightarrow (F,\D(F),B(F),\eta,2B(F)\otimes q_\theta).
+\]
+Thus the three endpoint descriptions in this one theorem use the marks
+$r_N-A_N$ and normalization $\ell^{3\varepsilon_N/4}/\Phi(-A_N)$ at
+$\theta_N=-A_N\to-\infty$ (Gaussian); $r_N$ and normalization
+$1/\Phi(\theta_N)$ for bounded $\theta_N$ (Rayleigh--Laplace); and
+$(1+\theta_N)r_N$ and normalization $1/\Phi(\theta_N)\sim\theta_N^2$
+at $\theta_N\to+\infty$ (Gamma). The assertion is for each
+deterministic sequence separately and includes oscillating sequences
+through the relative estimate.
+\end{theorem}
+
+The theorem does not assert random uniform convergence over growing
+parameter intervals. For $I_N=[-A_N,B_N]$ with both endpoints diverging
+and $A_N+B_N=o(\sqrt\ell)$, such a conclusion would additionally need
+asymptotic equicontinuity in probability of
+$\theta\mapsto\mathcal Q_N^\theta$ in the compactified parameter
+$\theta/(1+|\theta|)$, uniformly for $\theta\in I_N$. The current
+fixed-window and all-deterministic-sequence estimates do not provide
+that supremum estimate; it is kept separate from
+\eqref{eq:two-sided-marked-relative}.
+
+\begin{proposition}[Transforms and moments of the depth profile]
+\label{prop:depth-profile-observables}
+For $Z_\theta\sim q_\theta$ with $\theta\ge0$ and $s\in\mathbb C$,
+\begin{equation}\label{eq:depth-profile-laplace}
+ \mathbb E[e^{-sZ_\theta}]
+   =\frac{\Phi(\theta+(1+\theta)s)}{\Phi(\theta)}.
+\end{equation}
+For every integer $k\ge0$,
+\begin{equation}\label{eq:depth-profile-moments}
+ \mathbb E[Z_\theta^k]
+   =(1+\theta)^k\frac{(-1)^k\Phi^{(k)}(\theta)}{\Phi(\theta)},
+ \qquad
+ \Phi^{(j)}(\theta)=(-1)^j\int_0^\infty r^{j+1}
+                  e^{-r^2/2-\theta r}\,\dd r.
+\end{equation}
+Writing $L_\theta(s)=\mathbb E[e^{-sZ_\theta}]$ and
+$m_k(\theta)=\mathbb E[Z_\theta^k]$. For $\theta>0$, their temperature derivatives are
+\begin{align}
+ \partial_\theta L_\theta(s)
+ &=\frac{(1+s)\Phi'(\theta+(1+\theta)s)}{\Phi(\theta)}
+   -L_\theta(s)\frac{\Phi'(\theta)}{\Phi(\theta)},
+ \label{eq:depth-profile-transform-derivative}\\
+ m_k'(\theta)
+ &=\frac{k}{1+\theta}m_k(\theta)
+   +(1+\theta)^k\left[
+      \frac{(-1)^k\Phi^{(k+1)}(\theta)}{\Phi(\theta)}
+      -\frac{(-1)^k\Phi^{(k)}(\theta)\Phi'(\theta)}{\Phi(\theta)^2}
+    \right].
+ \label{eq:depth-profile-moment-derivative}
+\end{align}
+For $\theta>0$, equivalently, if $R_\theta$ has density
+$r e^{-r^2/2-\theta r}/\Phi(\theta)$, then for every continuously
+differentiable $g$ whose value and derivative have at most polynomial
+growth,
+\[
+ \frac{\dd}{\dd\theta}\mathbb E[g(Z_\theta)]
+ =\mathbb E[R_\theta g'((1+\theta)R_\theta)]
+   -\operatorname{Cov}(g(Z_\theta),R_\theta).
+\]
+For $\theta\ge0$,
+\[
+ m_1(\theta)=-(1+\theta)\frac{\Phi'(\theta)}{\Phi(\theta)},\qquad
+ m_2(\theta)=(1+\theta)^2\frac{\Phi''(\theta)}{\Phi(\theta)},\qquad
+ \operatorname{Var}(Z_\theta)=m_2(\theta)-m_1(\theta)^2.
+\]
+The normalizing profile also has the closed form
+\[
+ \Phi(\theta)=1-\theta\sqrt{\frac\pi2}\,e^{\theta^2/2}
+                         \operatorname{erfc}(\theta/\sqrt2).
+\]
+At the Rayleigh endpoint, $q_0(\dd z)=z e^{-z^2/2}\dd z$,
+$\mathbb E[e^{-sZ_0}]=\Phi(s)$, and
+$\mathbb E[Z_0^k]=2^{k/2}\Gamma(1+k/2)$. As $\theta\to\infty$,
+locally uniformly for $\Re s>-1$,
+\[
+ \mathbb E[e^{-sZ_\theta}]\longrightarrow(1+s)^{-2},
+ \qquad \operatorname{Var}(Z_\theta)=2+\frac4\theta+O(\theta^{-2}),
+ \mathbb E[Z_\theta^k]
+   =\Gamma(k+2)\left(1+\frac{k}{\theta}+O_k(\theta^{-2})\right).
+\]
+In particular, $q_\theta$ converges in total variation to the
+$\mathrm{Gamma}(2,1)$ law with density $z e^{-z}\ind_{\{z>0\}}\,\dd z$;
+the displayed moment asymptotics include convergence of every fixed
+integer moment at this law level.
+For $\theta\le0$ the bilateral transform is instead
+\[
+ \mathbb E[e^{sZ_\theta}]
+   =e^{s\theta}\frac{\Phi(\theta-s)}{\Phi(\theta)},
+ \qquad s\in\mathbb C.
+\]
+Completing the square in the negative-side density gives
+$q_\theta\Rightarrow\mathcal N(0,1)$ as $\theta\to-\infty$ and locally
+uniform convergence of these moment generating functions to $e^{s^2/2}$.
+The endpoint means of $q_0$ and $q_{+\infty}$ are $\sqrt{\pi/2}$ and
+$2$; the $q_{-\infty}$ mean is zero.
+The law-level moment convergence here does not by itself imply convergence
+of moments of the lattice marked measures; that requires uniform
+integrability of their depth tails.
+\end{proposition}
+\begin{proof}
+For $\theta\ge0$, substitute $z=(1+\theta)r$ in the defining density
+of $q_\theta$. The derivative identities are stated only on this branch;
+the negative branch uses the shifted coordinate $z=r+\theta$ and the
+bilateral transform displayed above.
+The transform and moment identities follow by differentiating $\Phi$;
+all such integrals are finite because of the Gaussian factor. Differentiating
+the transform and moment formulas gives
+\eqref{eq:depth-profile-transform-derivative}--
+\eqref{eq:depth-profile-moment-derivative}. For the equivalent formula,
+differentiate the scaled argument of $g$ and the exponential tilt
+$e^{-\theta r}/\Phi(\theta)$; the latter contributes the centered term
+$-\operatorname{Cov}(g(Z_\theta),R_\theta)$. At infinity,
+put $u=\theta r$ and expand $e^{-u^2/(2\theta^2)}$ under the resulting
+exponentially integrable weight. This gives
+$\Phi(\theta)=\theta^{-2}(1-3\theta^{-2}+O(\theta^{-4}))$ and the
+displayed transform, moment, and variance asymptotics. The stated compact uniformity
+of the transform follows from the same expansion on compact subsets of
+$\{\Re s>-1\}$. The densities converge pointwise to $ze^{-z}$ and each
+has integral one, so Scheff\'e's lemma gives the asserted total-variation
+convergence; the moment expansion supplies the separate uniform tail
+control needed for convergence of each fixed moment.
+\end{proof}
+
+\begin{corollary}[Rayleigh--Gamma interpolation]\label{cor:marked-interpolation}
+Under either field law,
+\begin{equation}\label{eq:marked-interpolation}
+ d_{\mathrm{BL}}\bigl(\mathcal Q_N,\Xi_N^0\otimes q_{\theta_N}\bigr)
+ \longrightarrow0\qquad\text{in probability}.
+\end{equation}
+In particular, when $\theta_N\to\theta\in[0,\infty]$,
+\[
+ (F_N,M_N,B_N,\eta_N,\mathcal Q_N)
+ \Longrightarrow (F,\D(F),B(F),\eta,2B(F)\otimes q_\theta).
+\]
+For every deterministic admissible sequence, including oscillating
+ones, $\Xi_N^{\theta_N}/\Phi(\theta_N)$ is asymptotic to $\Xi_N^0$
+in bounded-Lipschitz distance in probability, by taking the spatial
+marginal. No supremum over growing temperature intervals is asserted.
+\end{corollary}
+
+\begin{corollary}[Stable measures at the critical endpoint]\label{cor:stable-endpoint}
+Construct $\widehat M_t$ on the common decorated Cox process of
+Theorem~\ref{thm:supercritical-gmc}. Then, on the unit torus,
+\begin{equation}\label{eq:stable-endpoint}
+ \delta^2\widehat M_{2+\delta}\longrightarrow 2B(F),\qquad
+ \frac{\widehat M_{2+\delta}}{\widehat M_{2+\delta}(S)}
+       \longrightarrow \frac{B(F)}{B(F)(S)}
+\end{equation}
+in probability in the weak topology, jointly with $F$ and $\eta$.
+The first limit is deterministic conditional on $F$, not unconditionally.
+\end{corollary}
+
+\begin{proof}
+For $f\in C(S)$ nonnegative, the conditional Laplace transforms of
+$\delta^2\widehat M_{2+\delta}$ at $f$ and $2f$ converge to the
+transforms of $2B(F)$: in \eqref{eq:supercritical-laplace} use
+$a_{2+\delta}\to1$, $\delta^{2a_{2+\delta}}C_{2+\delta}\to2$, and the
+uniform convergence of $f^{a_{2+\delta}}$ to $f$. Consequently the
+exponential of minus the $f$-integral converges in conditional mean
+square to $e^{-2B(F)(f)}$; bounded convergence removes the conditioning.
+Taking logarithms and using a countable convergence-determining family
+of tests, including $1$, gives weak convergence in probability on this
+coupling. Positivity of $B(F)(S)$ gives the second limit.
+\end{proof}
+
+\subsection{A Dirichlet comparison below criticality}
+
+\begin{theorem}[Intermediate subcritical mass on a Dirichlet square]
+\label{thm:subcritical-dirichlet}
+Let $D=(0,1)^2$, let $D_n$ be its maximal lattice discretization as in
+\cite{BGL}, and let $q$ be its zero-boundary DGFF with covariance the
+simple random walk Green function. Put $L=\log n$, $g=2/\pi$,
+$b_n=2L-\tfrac34\log L$, and $d_x=b_n-q_x/\sqrt g$. Define the
+Dirichlet height measure by
+\[
+ \Xi_n^{D,a}=L^{-1}\sum_{x\in D_n}
+            e^{-(2+a/\sqrt L)d_x}\,\delta_{x/n}.
+\]
+For every deterministic sequence $\varepsilon_n>0$ with
+$\varepsilon_n\to0$ and $A_n=\varepsilon_n\sqrt L\to\infty$,
+\begin{equation}\label{eq:subcritical-dirichlet-relative}
+ d_{\mathrm{BL}^*}\!\left(
+     L^{3\varepsilon_n/4}\frac{\Xi_n^{D,-A_n}}{\Phi(-A_n)},
+     \Xi_n^{D,0}\right)\longrightarrow0
+ \quad\text{in probability on }\overline D.
+\end{equation}
+Here $\Phi$ is the profile of Theorem~\ref{thm:near-critical-profile},
+and $d_{\mathrm{BL}^*}$ is the dual metric over functions $f$ on
+$\overline D$ satisfying $\|f\|_\infty\le1$ and
+$\operatorname{Lip}(f)\le1$.
+Both measures are evaluated on the same field; no condition on
+$\varepsilon_n\log L$ is imposed.
+\end{theorem}
+
+The proof is in Appendix~\ref{app:subcritical-comparison}. It uses
+separate capped moment estimates and joint uniqueness, not cancellation
+of signed two-point kernels.
+
+\begin{theorem}[Periodic subcritical mass on the same sample]
+\label{thm:periodic-subcritical-same-sample}
+Work on the unit torus with the periodic field and the Wick normalization
+of Section~\ref{sec:extremes}. Write
+$t_N=2-\varepsilon_N$ and $\gamma_{t_N}=\sqrt{2\pi}\,t_N$. For every
+deterministic sequence $\varepsilon_N>0$ such that
+\[
+ \varepsilon_N\longrightarrow0,
+ \qquad \varepsilon_N\sqrt{\ell}\longrightarrow\infty,
+ \qquad \ell=\log N,
+\]
+Under either the Gaussian reference or the periodic Gibbs law, both
+measures below are constructed from the same periodic lattice sample and
+\begin{equation}\label{eq:periodic-subcritical-gaussian}
+ d_{\mathrm{BL}}\!\left(
+       \varepsilon_N^{-1}M_N^{\gamma_{t_N}},\,2M_N\right)
+       \longrightarrow0\quad\text{in probability}.
+\end{equation}
+Here $M_N=M_N^{\mathrm{crit}}$, and $d_{\mathrm{BL}}$ is the bounded-
+Lipschitz metric on finite measures over the compact torus, dual to real
+test functions with uniform norm and Lipschitz constant at most one.
+There is no condition on $\varepsilon_N\log\ell$; in particular that
+quantity may tend to zero, a finite positive value, infinity, or fail
+to converge. The proof is in Appendix~\ref{app:periodic-subcritical-proof}.
+\end{theorem}
+
+\begin{remark}[Periodic subcritical scope]\label{rem:subcritical-window}
+For $t_N=2-\varepsilon_N$, $\varepsilon_N\to0^+$ and
+$A_N=\varepsilon_N\sqrt\ell\to\infty$, the natural Wick normalization
+is $\varepsilon_N^{-1}M_N^{\gamma_{t_N}}$. Its conversion from the
+extreme-height profile $\Xi_N^{-A_N}/\Phi(-A_N)$ includes the factor
+$\ell^{3\varepsilon_N/4}$, which need not tend to one. The final
+subsection of Appendix~\ref{app:near-critical-proof} gives the exact
+conversion. Theorem~\ref{thm:periodic-subcritical-same-sample} proves the
+periodic same-sample mass estimate for every such deterministic array
+under both the Gaussian reference and Gibbs laws. The Gibbs conclusion
+uses only the common-space $L^1$ convergence of the normalized Gibbs
+densities and the Gaussian error-event estimate; it is not uniform over
+temperature sequences and does not assert a joint limit with a depth
+mark.
+\end{remark}

@@ -1,0 +1,91 @@
+\section{Design decisions behind the construction}
+
+Which operations remember the actual lattice observable, and which
+commute with passage to the continuum?
+The answer is different for a linear field, a polynomial of its site
+values, and an exponential at criticality. The order of limits below is
+chosen to respect those differences.
+
+\subsection{Why we keep the site observable}
+On an even mesh of the unit torus, let $f_N(j/N)=(-1)^{j_1}$. Its real
+Nyquist lift is $I_Nf_N(x)=\cos(\pi N x_1)$. For any counterterm $c$,
+\[
+ I_N(f_N^2-c)=1-c,
+ \qquad
+ (I_Nf_N)^2-c=\tfrac12+\tfrac12\cos(2\pi N x_1)-c.
+\]
+The two expressions even have different spatial averages. Meanwhile
+$I_Nf_N\to0$ in every $H^{-s}$, $s>0$. Thus a Sobolev limit of the field
+cannot by itself determine the limit of a nonlinear site observable.
+We therefore perform Wick ordering and multiplication on the finite grid,
+then lift the resulting distribution. The finite-group convolution in
+Section~\ref{sec:energies} records the frequency sums modulo $N$ exactly.
+At fixed input cutoff $R$ and degree $j$, the condition $2jR<N$ rules out
+wraparound. The uniform tail estimate then removes $R$ and identifies
+the limiting Wick powers without multiplying distributions in $H^{-s}$.
+
+\subsection{Why the Gibbs tilt needs a separate estimate}
+Already $W_4(u;c_N)=(u^2-3c_N)^2-6c_N^2$ attains its minimum at every
+site on a constant configuration. A deterministic lower bound on the full energy
+therefore cannot give a mesh-uniform integrable bound for the Gibbs
+density. We resolve the field at a scale $R$. The coarse
+energy has a lower bound depending only on $\log(2+R)$, while the fine
+energy has a small $L^p$ error. Choosing $R$ and then $p$ as functions of
+the negative-energy threshold gives the lower-tail estimate in
+Proposition~\ref{prop:nelson}. Exponential integrability follows by
+integrating that tail. The resulting $L^1$ convergence of normalized
+densities is the precise bridge from the Gaussian construction to the
+actual Gibbs measures.
+
+\subsection{Why criticality calls for a new coordinate}
+For the covariance singularity $C(x)=(2\pi)^{-1}\log(1/|x|)+O(1)$,
+write $\gamma$ for the Wick parameter of the original field and
+$t=\gamma/\sqrt{2\pi}$ for the parameter of the standardized field
+$X=\sqrt{2\pi}F$. The second moment of the total mass contains the local
+integral
+\[
+ \int_{|x|<1}|x|^{-\gamma^2/(2\pi)}\,\dd x
+ =\int_{|x|<1}|x|^{-t^2}\,\dd x.
+\]
+It is finite only for $\gamma^2<4\pi$, equivalently $t^2<2$.
+Beyond this second-moment threshold,
+positivity and fractional
+moments extend the site-measure limit to $\gamma^2<8\pi$, equivalently
+$t^2<4$. Thus the critical value in standardized units is $t=2$. At the endpoint, the
+critical mass is recovered by a Seneta--Heyde normalization. For extremes,
+the depth below the deterministic centering supplies one more coordinate. Its
+zeroth moment produces the positive critical mass. Its first moment
+produces the derivative weight. Keeping both projections is what makes
+the critical intensity visible in the same normalization as the maximum.
+
+\subsection{How a square becomes a torus}
+The periodic field has no boundary at which a Dirichlet extremal theorem
+can be applied directly. Conditioning outside an interior square creates
+a killed massive field and a harmonic correction. Sharing the sine noises
+between the killed massive and massless fields yields a correction
+$S_N\to S$ with nonzero low modes. The harmonic term converges in law
+in the continuous topology. The exact Wick factorization then transports the
+Dirichlet critical measure and its marked extremes without changing the
+relative cluster gaps. The regular-part identity
+\eqref{eq:finite}--\eqref{eq:critical-wick} cancels the square-dependent
+conformal radius. Overlapping squares allow a smooth partition of unity
+for the masses. To count each extreme once we use disjoint interiors,
+then show that the strips left between them contain no high points with
+probability tending to one in the successive mesh and strip limits.
+
+\subsection{What the maximum forgets}
+Consider two disjoint rectangles $A_1,A_2$ on the unit torus. Write
+$H_i$ for the largest limiting height in $A_i$. In the notation of
+Theorem~\ref{thm:critical-extremes}, every cluster contains its leader,
+so the conditional probability of seeing no exceedance is
+\[
+ \Prob(H_1\le u_1,H_2\le u_2\mid F)
+ =\exp\!\left[-\frac{\rho}{\beta}
+       \sum_{i=1}^2 B(F)(A_i)e^{-\beta u_i}\right].
+\]
+With equal thresholds only the sum of the two masses survives. Varying
+the thresholds probes their joint law, while the gaps within a cluster
+remain invisible to both maxima. This explains why we keep the whole
+point process. We also keep its joint law with the field. Changing the
+Gibbs weight changes how often each field occurs, and leaves the
+conditional distribution of its clusters intact.

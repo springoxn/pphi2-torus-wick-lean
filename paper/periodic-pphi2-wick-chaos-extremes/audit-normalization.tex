@@ -1,6 +1,69 @@
 \appendix
 \section{Covariance and normalization}\label{sec:normalization}
 
+\subsection{Parameter and measure conventions}
+Set $\ell=\log N$ and $X_N=\sqrt{2\pi}F_N$. On the unit torus the
+normalizations used in Sections~\ref{sec:extremes}--\ref{sec:intermediate-crossover}
+are as follows (the outer field argument $F$ is suppressed in the table).
+\[
+\begin{array}{ll}
+ \text{Wick parameters} & \gamma_t=\sqrt{2\pi}\,t,
+   \quad \gamma_t F_N=tX_N,
+   \quad \gamma_2=\beta=\sqrt{8\pi} \\
+ \text{Variance-normalized critical mass} &
+   M_N=\sqrt{\pi\ell/2}\,M_N^\beta\ \Rightarrow\ \mathcal D \\
+ \text{Derivative mass with lattice centering} &
+   B_N\ \Rightarrow\ B=e^{2d_m}\mathcal D/\sqrt{2\pi} \\
+ \text{Critical mass with extreme-height centering} &
+   \Xi_N^0=\ell^{-1}\widehat M_{N,2}\ \Rightarrow\ 2B \\
+ \text{Leader and stable coefficients against }B &
+   \rho,\quad C_t=(\rho/\beta)\Gamma(1-2/t)m_t\quad(t>2).
+\end{array}
+\]
+Here $\widehat M_{N,t}$ denotes the site sum in
+\eqref{eq:supercritical-normalization}, which is defined also at $t=2$.
+For every real $t$ the exact finite-mesh change of parameter is
+\[
+ M_N^{\gamma_t}=N^{-2}e^{tb_N-t^2v_N/2}\widehat M_{N,t},
+ \qquad \gamma_t=\sqrt{2\pi}\,t.
+\]
+In the subcritical boundary layer $t_N=2-\varepsilon_N$,
+$A_N=\varepsilon_N\sqrt\ell$, completing the square gives the exact
+conversion in \eqref{eq:subcritical-window-conversion}. In particular,
+the factor $\ell^{3\varepsilon_N/4}$ is retained; it may be replaced by
+one only under the additional condition $\varepsilon_N\log\ell\to0$.
+For comparison, if $t_N=2+\delta_N$ and
+$u_N=\delta_N\sqrt\ell$, then the extreme-height profile convention
+$\Xi_N^u=\ell^{-1}\sum_x e^{-2d_N(x)-u r_N(x)}\delta_x$ gives the exact
+identities
+\[
+ \widehat M_{N,2+\delta_N}=\ell\,\Xi_N^{u_N},\qquad
+ \delta_N^2\widehat M_{N,2+\delta_N}=u_N^2\Xi_N^{u_N}.
+\]
+On the subcritical side the corresponding exact Wick conversion is
+\[
+ \frac{M_N^{\gamma_{2-\varepsilon_N}}}{\varepsilon_N}
+ =\frac{e^{-A_N^2/2}\Phi(-A_N)}{A_N}
+   e^{-(2-\varepsilon_N)^2d_N^{\rm v}/2}
+   \ell^{3\varepsilon_N/4}
+   \frac{\Xi_N^{-A_N}}{\Phi(-A_N)},
+ \qquad d_N^{\rm v}=v_N-\ell.
+\]
+The logarithmic power follows exactly from
+$-2\ell+t_Nb_N-t_N^2\ell/2+\log\ell-\log\varepsilon_N
+=-A_N^2/2-\tfrac12\log\ell+\tfrac34\varepsilon_N\log\ell
+-\log\varepsilon_N$; no assumption on
+$\varepsilon_N\log\ell$ is implicit.
+For $T_L(x)=Lx$ from the unit torus to the torus of side $L$, the unit
+model uses mass $mL$ and interaction $L^2P$. The physical-area Wick
+measure is $M_{N,L}^\gamma=L^2(T_L)_*M_N^\gamma$; thus the prefactor
+$N^2$ in \eqref{eq:supercritical-normalization} becomes $(N/L)^2$
+when using $M_{N,L}^\gamma$. The extreme-height site sum is simply
+transported, as are $\Xi_N^a$ and the crossover site sum (in the position
+coordinate). In particular $B_L=L^2(T_L)_*B$ and their critical spatial
+limit in physical positions is $2L^{-2}B_L$. The corresponding physical
+coefficients are $\rho_L=\rho/L^2$ and $C_{t,L}=C_t/L^2$.
+
 \begin{lemma}\label{lem:jsw-regularity}
 On a sufficiently small coordinate patch the covariance of $\sqrt{2\pi}G$ is $\log(1/|x-y|)$ plus a remainder in $H^{2+\sigma}_{\rm loc}$ for every $0<\sigma<1$. Its covariance form is strictly positive on nonzero $L^2$ tests. On compact interiors the analogous massless Dirichlet remainder is smooth.
 \end{lemma}

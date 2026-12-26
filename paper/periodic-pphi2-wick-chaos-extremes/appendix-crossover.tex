@@ -1,0 +1,723 @@
+\section{Proof of the intermediate supercritical crossover}
+\label{app:crossover-proof}
+
+\subsection{Two depth scales for the Dirichlet field}
+Work on the domain class of \cite{BGL} with its maximal integer-mesh
+discretizations $D_n$. Write $l=\log n$, $m_n^{\rm w}=\sqrt g\,b_n$,
+$s_x=m_n^{\rm w}-q_x$, $d=s_x/\sqrt g$, and $\alpha=2/\sqrt g$ (used here
+only for the walk convention). Set $E_u=\{\max q\le m_n^{\rm w}+u\}$,
+$u\ge1$. Let $\delta=\delta_n\to0$ with $\delta\sqrt l\to\infty$.
+Choose nonnegative $\psi,\phi\in C_c((0,\infty))$ normalized by
+$\int y\psi(y)\dd y=\int r e^{-r^2/2}\phi(r)\dd r=1$. Consider the two
+projections
+\begin{equation}\label{eq:cross-dirichlet-pair}
+ A_n^D=\delta^2\sum_x e^{-\alpha s_x}\psi(\delta d)\delta_{x/n},\qquad
+ U_n^D=l^{-1}\sum_x e^{-\alpha s_x}\phi(d/\sqrt l)\delta_{x/n}.
+\end{equation}
+All moment bounds below apply to either projection and to their
+average, denoted generically by $P_n^D$.
+
+For $f$ supported in a compact interior (including indicators of sets
+with Lebesgue-null boundary), the truncated first moment is
+\begin{equation}\label{eq:cross-first-moment}
+ \lim_{n\to\infty}\E[P_n^D(f);E_u]
+ =A_0\int_D f(x)r^D(x)^2\mathcal L^x(u)\dd x,
+ \qquad A_0=\frac{2e^{2c_0/g}}{\sqrt{2\pi g}}.
+\end{equation}
+Here $r^D$ is the harmonic radius and $\mathcal L^x$ is the ballot
+coefficient of \cite[Lemma~3.8]{BGL}. At each fixed continuum $x$,
+the conditional probability of $E_u$ at walk depth $s$ is
+$(2+o(1))\mathcal L^x(u)\mathcal R(u+s)/(gl)$, uniformly for
+$0\le s\le l^{3/4}$. On the moving window $s=\sqrt g\,y/\delta$,
+$y\in\operatorname{supp}\psi$, we have $s\to\infty$ and $s=o(\sqrt l)$
+uniformly, so $\mathcal R(u+s)/s\to1$. The Gaussian density, after
+multiplication by $e^{-\alpha s}$, is
+\[
+ n^{-2}l\,r^D(x)^2\frac{e^{2c_0/g}}{\sqrt{2\pi g}}
+               e^{-s^2/(2gl)}(1+o(1)).
+\]
+This uses the diagonal Green asymptotic and the Gaussian expansion
+in \cite[Sections~3.1 and 5.2]{BGL}. The Gaussian factor tends to one
+on the moving window, and $\delta^2s\dd s=g y\dd y$. On the critical
+window $s=\sqrt{gl}\,r$, it remains $e^{-r^2/2}$ and
+$l^{-1}s\dd s=g r\dd r$. For domination on a compact interior the
+weighted Gaussian density is bounded by $C n^{-2}l$ for all $s$,
+and the cap at $u$ contributes at most
+$C(1+u)(1+(u+s)^+)/l$ by \cite[(3.17)]{BGL}. View the sum as an
+integral of cellwise-constant functions to apply dominated convergence;
+the ballot asymptotic need not be uniform in the continuum site $x$.
+Finally $\mathcal L^x(u)/u\to1$ uniformly on compact interiors as
+$u\to\infty$.
+
+We need a first-moment bound also at the boundary. Uniformly in
+$x\in D_n$ and $s\in\R$ one has
+\begin{equation}\label{eq:cross-global-density}
+ e^{-\alpha s}\frac{\Prob(s_x\in\dd s,E_u)}{\dd s}
+ \le C_D n^{-2}(1+u)(1+u+s^+).
+\end{equation}
+To see this, use the boundary-square argument of \cite[Section~5.2]{BGL}.
+At lattice distance $j=\operatorname{dist}_\infty(x,D_n^c)$, split
+$q=q^B+b$ in the centered square of radius $j$, with $q^B$ independent
+of the binding field $b$. On the half square the supremum of $|b|$
+has a Gaussian tail uniform in $n,x$, as in that argument. Use square
+index $k=j+1$ and let $\Delta=m_n^{\rm w}-m_k^{\rm w}$. On a bin where
+the supremum is between $h-1$ and $h$, $E_u$ implies a cap on the
+half square at walk overshoot at most $U=1+u+h+|\Delta|$ relative to
+$m_k^{\rm w}$. The square depth is $s+b(x)-\Delta$. Applying the
+center density bound and the inner-square ballot bound, and multiplying
+by the depth translation factor $e^{\alpha(b(x)-\Delta)}$, bounds
+the conditional weighted density on that bin by
+\[
+ C k^{-2}e^{-\alpha\Delta+\alpha h}
+ (1+u+h+|\Delta|)(1+u+2h+2|\Delta|+s^+).
+\]
+For bounded $k\ge2$ the same bound follows from the one-site Gaussian
+density and the cap bound one, with a larger constant. Now
+$k^{-2}e^{-\alpha\Delta}=n^{-2}(k/n)^2(l/\log k)^{3/2}$ and
+$|\Delta|\le C_D(1+|\log(n/k)|)$ for $2\le k\le C_D n$.
+The factor after $n^{-2}$ times $(1+|\Delta|)^2$ is bounded:
+above $\sqrt n$ the logarithm ratio is bounded, and below $\sqrt n$
+the factor $n^{-1}$ dominates the logarithmic powers. Sum the bins
+using the Gaussian tail. If $D$ is disconnected the same bound applies
+componentwise, since the global cap implies each component cap.
+
+Integrating \eqref{eq:cross-global-density} on the moving support costs
+$O(1+u)+O(\delta(1+u)^2)$ after removing $n^{-2}$. The global
+first-moment bound of \cite[Section~5.2]{BGL} does the same for the
+fixed critical profile. Thus, for any deterministic site sets $I_n$,
+\begin{equation}\label{eq:cross-strip}
+ \limsup_n\E[P_n^D(I_n/n);E_u]
+ \le C(1+u)\limsup_n n^{-2}|I_n|.
+\end{equation}
+Together with $\limsup_n\Prob(E_u^c)\le C_D u e^{-\alpha u}$
+from \cite[Section~3.3]{BGL}, this gives tightness on $\overline D$.
+The maximal discretization assigns disjoint mesh cells inside $D$
+to sites, so the count in an inner boundary strip is controlled by
+the area of a slightly enlarged inner strip, which tends to zero.
+The limits are concentrated on $D$. For a compact null set in $D$,
+use continuous majorants supported in open sets of arbitrarily small
+area in \eqref{eq:cross-strip}, and then take $u\to\infty$. Regularity
+of the finite deterministic measure $\E[P/(1+P(D))]$ for any
+subsequential limit $P$ extends the assertion to every fixed Borel null
+set. These arguments do not require $\partial D$ to have zero area.
+
+For compact $K\Subset D$ and each $\varepsilon>0$,
+\begin{equation}\label{eq:cross-second}
+ \limsup_n \E[P_n^D(K)^2;E_u]
+ \le C_{K,\varepsilon}e^{(\alpha+\varepsilon)u}.
+\end{equation}
+Indeed the two-height bound in \cite[Lemma~5.7]{BGL}, expressed in the
+positive depths $s,\tilde s$, contains $(1+s)(1+\tilde s)$ on our
+supports. For the moving profile the integral of each factor is
+$\delta\sqrt g\int\psi(y)\dd y+g\int y\psi(y)\dd y=O(1)$,
+including the prefactor $\delta^2$. The critical profile has the same
+bound by $l^{-1}(1+s)\dd s$ on its support. In a finite cover of $K$
+by sufficiently small interior balls, the shell with index $j$ in
+that lemma contains $O(e^{2j})$ partners per site, canceling its
+$e^{-2j}$. The factor $n^{-2}$ cancels the number of first sites, and
+$\sum_{1\le j\le l-p}[l/(j(l-j))]^{3/2}$ is bounded by splitting at
+$l/2$. Small balls enforce the upper distance cutoff. Pairs below the
+lower distance cutoff, including the diagonal, have boundedly many
+partners per site. The bound $\delta^2e^{\alpha u}\|\psi\|_\infty$
+on one atom on $E_u$, times the first moment, makes their contribution
+vanish for fixed $u$; use $l^{-1}e^{\alpha u}\|\phi\|_\infty$ for the
+other projection. Cauchy--Schwarz over the finite cover gives
+\eqref{eq:cross-second}, also for the average.
+
+\subsection{Identification of the two projections}
+For $0\le f\le1$ supported in a compact interior, set $W_n=P_n^D(f)$
+and $T_n=P_n^D(D)$. The preceding bounds give
+\begin{equation}\label{eq:cross-small-laplace}
+ \lim_{\lambda\downarrow0}\limsup_n
+ \left|\frac{\E[W_n e^{-\lambda T_n}]}{\log(1/\lambda)}
+       -\frac{A_0}{\alpha}\int_D f(x)r^D(x)^2\dd x\right|=0.
+\end{equation}
+The error after taking the inner limsup is bounded by the same
+deterministic function of $\lambda$ for every admissible array.
+For the upper bound put $\lambda=u e^{-\alpha u}$ for large $u$.
+The contribution off $E_u$ is bounded using
+$W_n e^{-\lambda T_n}\le 1/(e\lambda)$ and the maximum tail,
+so its limsup is $O(1)$. Use \eqref{eq:cross-first-moment} on $E_u$.
+For the lower bound choose a nonnegative continuous nondecreasing
+$\theta(u)=o(u)$ with the right side of \eqref{eq:cross-second}
+bounded by $e^{\alpha u+\theta(u)}$; one can take the infimum over
+$0<\varepsilon<1$ of $\varepsilon u+\log(C_{K,\varepsilon}\vee1)$.
+Put $\lambda=e^{-\alpha u-\theta(u)}$. The loss on $E_u$ is bounded by
+\[
+ \E[W_n(1-e^{-\lambda T_n});E_u]
+ \le \bigl(\E[W_n^2;E_u]\,\lambda\E[T_n;E_u]\bigr)^{1/2},
+\]
+whose limsup is $O(\sqrt{1+u})$. Both parametrizations cover all small
+$\lambda$. Divide by $\log(1/\lambda)\sim\alpha u$ and use
+\eqref{eq:cross-first-moment} and $\mathcal L^x(u)/u\to1$. The mean,
+strip and second-moment bounds used at fixed $u$ are independent of
+the array in the inner limit; no uniform rate in $n$ at moving $u$ is
+needed. This also applies to the indicator of an inner triangle.
+
+\paragraph{Common subsequence and binding field.}
+From any subsequence choose a further one $n_j$ with
+$x_j=\log n_j\ge2x_{j-1}$. Interpolate $\log\delta_{n_j}$ linearly
+between the $x_j$ and exponentiate at $\log n$ to get
+$\widetilde\delta_n$. The slopes tend to zero since eventually
+$-\tfrac12\log x_j\le\log\delta_{n_j}\le0$. Both required limits hold
+on the interpolation: the upper endpoint bound gives
+$\widetilde\delta_n\to0$, and the interpolant plus $\tfrac12\log x$
+is concave on each interval, so its lower bound is the lesser of the
+two endpoint values, tending to infinity. In particular for each
+fixed real $K\ge1$, $\widetilde\delta_{\lfloor n/K\rfloor}/\widetilde\delta_n
+\to1$. The replacement does not alter the selected endpoint values.
+
+Use the marked measures underlying \eqref{eq:cross-dirichlet-pair},
+i.e., keep the marks $\delta d$ and $d/\sqrt l$ before projecting.
+On compact mark sets their masses are tight, by domination with
+continuous compactly supported profiles and the first-moment bounds.
+Extract joint limits of the two marks on one further subsequence for
+the countable family of finite unions of rectangles with rational
+corners. To extend this subsequence to an arbitrary BGL domain $D$,
+fix a compact spatial test support and surround it by an inner domain
+$E\Subset D$ from the countable family. In the exact decomposition
+$q^D=q^E+b_n$, $b_n$ is independent of the inner pair. Both projections
+use the multiplier $e^{\alpha b_n(x)}$; their arguments are shifted
+by $-\delta b_n(x)/\sqrt g$ and $-b_n(x)/\sqrt{gl}$, respectively.
+By the binding-field coupling of \cite[Section~3.2]{BGL}, the
+multiplier has a locally uniform limit, independent of the inner pair.
+On a bound for $\|b_n\|_\infty$ the shift errors are bounded by the
+moduli of continuity of the profiles times the tight marked masses
+on slightly enlarged supports. First take $n\to\infty$, then remove
+the bound. Thus the inner joint law determines all compactly supported
+outer tests, jointly by choosing an inner domain containing their
+union. Equation~\eqref{eq:cross-strip} upgrades the projected limits to
+finite measures with no boundary charge. This establishes simultaneous
+convergence in law for every domain, not a simultaneous coupling of
+all domains.
+
+The same decomposition for $E\subseteq D$ with $D\setminus E$ null
+gives the joint Gibbs--Markov identity of \cite[Theorem~4.2]{BGL},
+since the limits charge no fixed null set. The exact discretizations of
+disjoint open domains form a disjoint union with no edge between their
+interiors (an edge crossing the boundary violates the strict mesh-distance
+condition). Hence the independence identity also holds. Translation
+covariance at non-grid translations follows by comparing $D_n$ and
+$(D+a)_n-\lfloor na\rfloor$ on a common compact inner domain: the two
+binding fields have the same continuum covariance limit there, by the
+compact Green asymptotics. Harmonic interior estimates give tightness
+on smaller compacts from the uniform variance bound on larger ones,
+and the spatial argument discrepancy is $O(1/n)$. This proves the
+translation condition for every compact test. Finiteness and stochastic
+absolute continuity were proved with \eqref{eq:cross-strip}.
+
+\paragraph{Uniform triangle condition.}
+Let $T$ be a unit equilateral triangle centered at the origin and
+$T_0\Subset T$ the concentric triangle in \cite[(4.4)]{BGL}.
+For fixed real $K\ge1$ put $n'=\lfloor n/K\rfloor$. The unit-triangle
+discretization $T_{n'}$ is nested in $(K^{-1}T)_n$: in lattice
+coordinates $n'T\subseteq (n/K)T$ and the strict distance cutoff is
+one in both. The smaller domain contains every fixed compact interior
+in the rescaled coordinates for sufficiently large $n$. As in the
+proof of the dilated-triangle estimate in \cite[Section~6.1]{BGL},
+the binding field between the two discretizations tends uniformly to
+zero in probability on each such compact by the small-strip binding
+estimate of Section~3.2 there. This uses only the nesting and the
+inner-domain containment and applies to each fixed real $K$.
+Since $\alpha(m_n^{\rm w}-m_{n'}^{\rm w})\to4\log K$ and the interpolated
+temperature ratio tends to one, the rescaled projection
+$K^4 P_n^{K^{-1}T}(K^{-1}\cdot)$ differs from $P_{n'}^T$ by $o_{\mathbb P}(1)$
+on interior tests. Indeed the center change vanishes in both mark
+arguments after multiplication by $\widetilde\delta_n$ or division by
+$\sqrt l$, and the ratios of the two respective prefactors tend to one.
+The same statement holds on $T_0$ and on $T$: approximate the indicators
+by interior tests using \eqref{eq:cross-strip} and the maximum tail
+on the two fixed domains (for each $K$). The limiting measures do not
+charge the relevant boundaries.
+
+For fixed $\lambda>0$, the map $(w,z)\mapsto w e^{-\lambda z}$ is
+bounded on $0\le w\le z$. Hence the small-Laplace expression for the
+selected limit at ratio $K$ is controlled by \eqref{eq:cross-small-laplace}
+on the single unit triangle, along the integer meshes $n'$.
+The harmonic radius and area scale by $K^{-1}$ and $K^{-2}$,
+respectively, so the coefficient for the rescaled expression is
+$(A_0/\alpha)\int_{T_0}r^T(x)^2\dd x$. After the mesh limit the error
+bound in \eqref{eq:cross-small-laplace} is independent of $K$, and we
+may take the supremum over all $K\ge1$ before $\lambda\downarrow0$.
+Uniformity of the finite-mesh binding error in $K$ is neither used
+nor asserted.
+
+Thus \cite[Theorems~4.1--4.2]{BGL} identify the projected limits:
+each normalized projection has law $(A_0/\alpha)Z^D$, and the two
+are equal almost surely under the common binding-field identity.
+The same identification can be made for a countable dense family
+of profiles, giving the common spatial measure with the respective
+mark densities $y$ and $r e^{-r^2/2}$ on the positive half-line.
+In particular equality of the two normalized projections in each
+joint subsequential limit gives convergence in probability of their
+difference. For the fixed critical profile, subtract the constant
+profile $1$ using the centered test $\phi(r)-1$ in
+\cite[Corollary~2.5]{BGL}. Removing the auxiliary interpolation by
+the subsequence principle, we have for any $f\in C_c(D)$ and
+$\psi\in C_c((0,\infty))$,
+\begin{equation}\label{eq:cross-relative-dirichlet}
+ \delta^2\sum_x f(x/n)e^{-\alpha s_x}\psi(\delta d)
+ -\mu_n^D(f)\int_0^\infty y\psi(y)\dd y
+ \longrightarrow0\quad\text{in probability}.
+\end{equation}
+Signed profiles follow by linearity. In this argument the critical
+projection uses the same Dirichlet sample, not an independent copy.
+
+\subsection{Periodic charts and localized tail control}
+Use the Gaussian charts of Appendix~\ref{app:near-critical-proof}.
+For each chart write $D$ for its canonical square, $K$ for a common
+compact interior containing the pulled-back partition support, and
+choose a larger fixed inner square $Q=D^{\xi}$ with $K\Subset Q$ and
+$\overline Q\Subset D$. Here $D^{\xi}$ is the BGL inner domain, for
+a fixed small $\xi>0$. Retain the continuous correction $V_N$ on
+$\overline Q$. In this chart use $\delta_N$ also for the Dirichlet
+comparison; it is admissible since $n\asymp N$. The Dirichlet theorem
+applies along this paired sequence of meshes and temperatures: if a
+mesh repeats, any counterexample subsequence has a further subsequence
+with strictly increasing meshes, which extends to an admissible array.
+
+In normalized height units $d_N\circ T_N=d-V_N$. In particular,
+on the event $\{\max(X_N-b_N)\le u,\ \|V_N\|_{C(\overline Q)}\le M\}$
+the Dirichlet heights obey $Y-b_n\le u+M$ on $Q_n$. Set
+$U=\sqrt g(u+M)$ in walk units. The event here is a cap on $Q_n$, not
+on the entire Dirichlet square. In \cite[(3.17)]{BGL} take its
+inner-domain parameter $\delta'=\xi$, take the conditioned site in
+$K$, and take the conditioned offset $v=-s$. The parameter for the
+conditioned site's distance can be chosen smaller than the interior
+margin of $K$. With the weighted Gaussian density bound this gives
+\begin{equation}\label{eq:cross-loc-cap}
+ e^{-\alpha s}\frac{\Prob(s_x\in\dd s,
+       \max_{Q_n}q\le m_n^{\rm w}+U)}{\dd s}
+ \le C_K n^{-2}(1+U)(1+U+s^+).
+\end{equation}
+The torus event is contained in this cap event under the chart coupling,
+regardless of dependence between $q$ and $V_N$.
+
+With $y=\delta_Ns/\sqrt g$, the chart weight in $J_N$ is the Dirichlet
+weight $\delta_N^2 e^{-\alpha s-y}$ times $e^{(2+\delta_N)V_N}$ and
+the periodized mark is $y-\delta_N V_N$. On the cap event the multiplier
+is bounded by $e^{(2+\delta_N)M}$ and the mark discrepancy by
+$\delta_N M$. On $y\ge0$, integrating \eqref{eq:cross-loc-cap} over an
+interval $I$ bounds the expected Dirichlet mass under the local cap by
+\[
+ C_K(1+U)\left[g\int_I y e^{-y}\dd y
+     +\delta_N\sqrt g(1+U)\int_I e^{-y}\dd y\right].
+\]
+For negative $y$ at sites in $K$, the cap gives $s\ge-U$; the expected
+weighted strip is at most
+$C_K\delta_N^2 U(1+U)^2e^{\delta_N U/\sqrt g}$.
+Thus positive strips $y\le\epsilon+\delta_N M$ and
+$y\ge R-\delta_N M$, as well as negative marks, give vanishing tails
+in the ordered limits $N\to\infty$, $\epsilon\downarrow0$, $R\to\infty$.
+This assertion for the torus weights follows by Markov's inequality at
+fixed $u,M$, summing over the finite cover. Finally send $u,M$ to
+infinity using tightness of the centered torus maximum and of the
+corrections on the larger interiors. The partition of unity is exact
+on the sites, so no mass on chart boundaries has been discarded.
+
+For tests $f\in C(S)$ and $\psi\in C_c((0,\infty))$ first work with
+this compact depth support. The replacement of the factor
+$e^{\delta_N V_N}e^{-y}\psi(y-\delta_N V_N)$ by $e^{-y}\psi(y)$ has
+error tending uniformly to zero on bounded correction events, over a
+fixed enlarged depth support. The corresponding unweighted marked
+mass there is tight by the first moment and the Dirichlet maximum
+tail. The local spatial test $(f\chi)\circ T_N\,e^{2V_N}$, with
+partition weight $\chi$, is tight in the continuous norm, so finite
+nets and the same tightness extend \eqref{eq:cross-relative-dirichlet}
+to it even though it depends on $q$. The critical chart term in
+$\Xi_N^0(f\chi)$ has the factor $(\log n)/\ell\to1$ beside the tested
+Dirichlet critical measure. Consequently,
+\begin{equation}\label{eq:cross-relative-periodic}
+ J_N(f\otimes\psi)-\Xi_N^0(f)\int_0^\infty y e^{-y}\psi(y)\dd y
+ \longrightarrow0\quad\text{in probability}.
+\end{equation}
+The localized tail bounds upgrade this to
+$d_{\rm BL}(J_N,\Xi_N^0\otimes\kappa)\to0$ in probability, where
+$d_{\rm BL}$ is the bounded-Lipschitz distance for finite measures.
+Indeed, after truncating marks to a compact positive interval with
+continuous cutoffs, tensor tests approximate continuous tests there;
+finite nets of bounded-Lipschitz tests give the uniform error using
+tightness of total mass. Outside the interval use the proved tails
+and tightness of $\Xi_N^0(S)$ for the product measure.
+
+The map $\mu\mapsto\mu\otimes\kappa$ is weakly continuous. Thus the
+relative approximation appends $J_N$ to the full Gaussian limit
+$(F_N,M_N,B_N,\eta_N)$ of Theorem~\ref{thm:critical-extremes}, using
+\eqref{eq:near-critical-normalization}. It leaves $\eta_N$ unchanged,
+with its original limiting conditional Cox law. The same argument
+appends any fixed finite list of the entire profiles simultaneously.
+Proposition~\ref{prop:joint-gibbs-transfer} applies to this full vector:
+the common Fourier coupling gives convergence in probability of the
+field, the normalized densities converge in $L^1$, and the limiting
+density is measurable with respect to the reference field. This
+proves Theorem~\ref{thm:intermediate-crossover} under both laws.
+Dividing $J_N$ by its total mass proves Corollary~\ref{cor:crossover-depth},
+since the limiting total mass $2B(F)(S)$ is strictly positive.
+
+\subsection{Matching the fixed-temperature coefficient}
+Take any $\delta_k\downarrow0$. At each fixed $t_k=2+\delta_k$, choose
+$N_k$ increasing and so large that $\delta_k\sqrt{\log N_k}\ge k$ and
+the expectation of $\exp[-\delta_k^2\widehat M_{N_k,t_k}(S)]$ differs
+from its fixed-$t_k$ limit by at most $1/k$. This is possible by
+Theorem~\ref{thm:supercritical-gmc}. Fill the unused mesh indices with
+$\delta_N=(\log N)^{-1/4}$, giving an admissible array to which
+Theorem~\ref{thm:intermediate-crossover} applies. Using
+\eqref{eq:supercritical-laplace} on the selected meshes now gives
+\begin{equation}\label{eq:cross-coefficient-laplace}
+ \E\!\left[e^{-c_k B(F)(S)}\right]
+ \longrightarrow \E\!\left[e^{-2B(F)(S)}\right],
+ \qquad c_k=\delta_k^{2a_{t_k}} C_{t_k}.
+\end{equation}
+Because $B(F)(S)$ is finite and strictly positive, its Laplace
+transform is continuous and strictly decreasing on $[0,\infty]$.
+Thus $c_k\to2$. Also
+$\delta^{2a_{2+\delta}}/\delta^2
+=\exp[-2(1-a_{2+\delta})\log\delta]\to1$. Substituting
+\eqref{eq:supercritical-constant} and
+$\Gamma(1-a_{2+\delta})\sim2/\delta$ gives the decoration moment limit.
+This proves Corollary~\ref{cor:crossover-coefficient} without an
+interchange of the fixed-temperature and mesh limits.
+
+\subsection{Proof of the two-sided marked boundary-layer theorem}
+First suppose $\theta_N\to\theta\in\R$. On a subsequence with
+$\theta_N\ge0$, the integral of $f(x)e^{-sz}$ against
+$\mathcal Q_N^{\theta_N}$ is
+\[
+ \frac{\Xi_N^{\theta_N+s(1+\theta_N)}(f)}{\Phi(\theta_N)}.
+\]
+On a subsequence with $\theta_N\le0$, the integral of $f(x)e^{sz}$ is
+\[
+ \ell^{3(-\theta_N)/(4\sqrt\ell)}
+ \frac{e^{s\theta_N}\Xi_N^{\theta_N-s}(f)}{\Phi(\theta_N)}.
+\]
+In both cases \eqref{eq:near-critical-relative}, locally uniformly in
+its complex parameter, gives the transform of
+$\Xi_N^0\otimes q_{\theta_N}$. The compact-parameter chart exponential
+envelope from Appendix~\ref{app:near-critical-proof} gives tight depth
+tails in probability. Product tests on compact depth intervals identify
+the marked measures; finite bounded-Lipschitz nets upgrade the fixed
+tests to weak finite-measure convergence in probability.
+
+Now let $\theta_N=-A_N\to-\infty$, with $A_N=o(\sqrt\ell)$, and write
+$\varepsilon_N=A_N/\sqrt\ell$. For fixed real $s$, the exact exponential
+transform of the negative-side marked measure is
+\begin{align*}
+ \mathcal Q_N^{-A_N}(f\otimes e^{s z})
+ &=e^{-sA_N}\ell^{3A_N/(4\sqrt\ell)}
+       \frac{\Xi_N^{-A_N-s}(f)}{\Phi(-A_N)}\\
+ &=\ell^{-3s/(4\sqrt\ell)}e^{-sA_N}
+       \frac{\Phi(-A_N-s)}{\Phi(-A_N)}
+       \left[\ell^{3(A_N+s)/(4\sqrt\ell)}
+       \frac{\Xi_N^{-A_N-s}(f)}{\Phi(-A_N-s)}\right].
+\end{align*}
+For each fixed $s$, the bracket differs from $\Xi_N^0(f)$ by a term
+tending to zero in probability, by \eqref{eq:periodic-height-relative}
+applied to $A_N+s$. Also
+\[
+ \ell^{-3s/(4\sqrt\ell)}e^{-sA_N}
+ \frac{\Phi(-A_N-s)}{\Phi(-A_N)}\longrightarrow e^{s^2/2},
+\]
+by $\Phi(-A)=\sqrt{2\pi}A e^{A^2/2}(1+O(A^{-2}))$.
+Therefore, for every fixed $s$ and continuous $f$,
+\[
+ \mathcal Q_N^{-A_N}(f\otimes e^{s z})
+       -e^{s^2/2}\Xi_N^0(f)\longrightarrow0
+       \quad\text{in probability}.
+\]
+Taking $s=0$ gives total-mass tightness. Taking $s=\pm s_0$ for any
+fixed $s_0>0$ gives exponential depth-tail tightness, since
+\[
+ \mathcal Q_N^{-A_N}(S\times\{|z|>R\})
+ \le e^{-s_0R}\bigl(\mathcal Q_N^{-A_N}(1\otimes e^{s_0z})
+                       +\mathcal Q_N^{-A_N}(1\otimes e^{-s_0z})\bigr).
+\]
+The transforms on a countable dense set of $s$ in $(-s_0,s_0)$ and a
+countable determining family of spatial tests identify every subsequential
+joint limit with $\Xi^0\otimes\mathcal N(0,1)$. Truncating the
+exponentials and using the tail bound justifies this identification for
+weak limits. Since the target is a measurable function of the common
+critical measure, the joint diagonal limit implies convergence in
+probability in $d_{\rm BL}$.
+
+For $\theta_N\to+\infty$, put $\delta_N=\theta_N/\sqrt\ell$. Then
+$\mathcal Q_N^{\theta_N}$ is the pushforward of $J_N$ under
+$(x,y)\mapsto(x,(1+1/\theta_N)y)$ divided by
+$\theta_N^2\Phi(\theta_N)\to1$. The relative marked estimate following
+\eqref{eq:cross-relative-periodic} and $q_{\theta_N}\Rightarrow\kappa$
+give the positive endpoint. Every sequence in
+$[-\infty,+\infty]$ has a convergent subsequence; applying the three
+cases above proves \eqref{eq:two-sided-marked-relative} for every
+deterministic admissible sequence, including oscillating ones.
+
+The Gaussian convergence in probability transfers to the Gibbs law:
+for an error event $E_N$, its Gibbs probability is bounded by
+$\|w_N-w\|_1+\mathbb E_0[w\ind_{E_N}]$, and the second term tends to
+zero by integrability of the fixed density $w$. The joint limit with
+$\eta_N$ follows by adjoining the relative approximation to the full
+critical vector before applying Proposition~\ref{prop:joint-gibbs-transfer}.
+
+\paragraph{Why no growing-interval supremum is claimed.}
+The finite-parameter argument uses compact-window profile convergence;
+the two endpoint arguments fix the exponential tilt $s$ before taking
+$N\to\infty$. None is uniform in a parameter mesh whose size or location
+depends on $N$. To pass from finitely many deterministic parameter
+sequences to $I_N=[-A_N,B_N]$, it would suffice to prove, for every
+$\eta>0$,
+\[
+ \lim_{h\downarrow0}\limsup_{N\to\infty}
+ \mathbb P\!\left(\sup_{\substack{\theta,\theta'\in I_N\\
+ |\vartheta(\theta)-\vartheta(\theta')|\le h}}
+ d_{\rm BL}(\mathcal Q_N^\theta,\mathcal Q_N^{\theta'})>\eta\right)=0,
+ \qquad \vartheta(\theta)=\frac{\theta}{1+|\theta|}.
+\]
+Together with a finite net in the compactified parameter, this
+asymptotic equicontinuity would yield the random uniform claim. The
+current inputs do not establish this estimate, so the theorem is
+sequence-wise only.
+
+\section{Proof of the subcritical Dirichlet comparison}
+\label{app:subcritical-comparison}
+
+For the domain-family argument use maximal discretizations of bounded
+BGL domains $D$. Write $s_x=q_x-m_n^{\rm w}$, $\alpha=2/\sqrt g$ and
+$E_u=\{\max q\le m_n^{\rm w}+u\}$, with $u\ge2$. The two masses
+$M_n=Q_n^D,C_n^D$ of \eqref{eq:subcritical-dirichlet-relative} have
+site weights $B_e e^{a_e s_x}$, where
+\begin{equation}\label{eq:below-weights}
+ a_e=(2-e)/\sqrt g,\qquad B_e=L^{-1}L^{3e/4}F_e^{-1}e^{-e^2L/2},
+ \qquad (e,F_e)=(0,1)\text{ or }(\varepsilon_n,e^{-A_n^2/2}\Phi(-A_n)).
+\end{equation}
+In the moving case $F_e\sim\sqrt{2\pi}A_n$. Mesh limits are taken at
+fixed $u$ throughout.
+
+\subsection{Separate capped moment bounds}
+For any deterministic site set $I$ and any $0\le f\le1$ with compact
+interior support, we have, for either mass and every $\eta>0$,
+\begin{align}
+ \E[M_n(I/n);E_u]&\le C_D(1+u)^2 n^{-2}|I|,\label{eq:below-strip}\\
+ \limsup_n\E[M_n(f)^2;E_u]&\le C_{D,f,\eta}e^{(\alpha+\eta)u}.
+ \label{eq:below-second}
+\end{align}
+For \eqref{eq:below-strip}, split off the centered box of radius
+$j=\operatorname{dist}_\infty(x,D_n^c)$ as in \cite[Lemma~5.6]{BGL}.
+Put $q=\log(j+1)$, $r=L-q$ and let $K$ be the supremum of the
+absolute binding field $b$ on the half box. It has a uniform Gaussian
+tail by \cite[(5.32)]{BGL}. When $q$ is large enough the box variance
+is $gq+O(1)$. The centering shift has absolute value at most
+$C_D(1+r_+)$. The inner-box cap bound \cite[(3.24)]{BGL} thus costs at
+most $C(1+u+K+r_+)(1+u+2K+2r_++|s_x|)/q$ given $b$ and $s_x$.
+The tilted Gaussian has absolute first moment at most
+$C_D(1+K+r_++eL+\sqrt L)$, and completing the square gives prefactor
+at most $C n^{-2}\sqrt L\, F_e^{-1}e^{-(2-2e+e^2/2)r+a_e b(x)}$.
+Use $\sqrt L(\sqrt L+eL)/F_e\le CL$ and integrate the Gaussian tail of
+$K$. The site bound is $C_D(1+u)^2n^{-2}$ times the bounded factor
+$(L/q)(1+r_+)^2e^{-c r_+}$. For bounded $q$, drop the cap and use the
+same prefactor, which then contains $e^{-cL}$. Together with the
+maximum tail $\limsup_n\Prob(E_u^c)\le C_Du e^{-\alpha u}$, this
+proves tightness, zero boundary charge and stochastic absolute
+continuity of the limits (zero mass on each fixed Lebesgue-null set).
+
+For \eqref{eq:below-second}, now let $q$ be the logarithmic separation
+shell and $r=L-q$. In the pair decomposition of
+\cite[(5.55)--(5.56), (5.60) and Lemma~5.8]{BGL}, let $w$ be the
+common outer height, $R$ the oscillation, and $w_i$ the boundary
+heights with $|w_i-w|\le R$. The local tilt is bounded by
+$C e^{-2q}q^{3/2-3e/4}e^{a_e w_i+e^2q/2}$; the remaining linear
+cap factor costs at most $C(1+u+|w|+R+\sqrt q+eq)$ under this tilt.
+Since $(\sqrt q+eq)/F_e\le C\sqrt L$, insertion of
+\eqref{eq:below-weights} bounds each local factor by
+\[
+ C(1+u+|w|+R)L^{-1/2}e^{-2q}q^{3/2}e^{a_e w_i}
+                   (L/q)^{3e/4}e^{-e^2r/2}.
+\]
+The cap denominators give $1/(rq^2)$. The outer density contributes
+\[
+ n^{-2}e^{2q}(L/q)^{3/2}r^{-1/2}e^{-\alpha w}.
+\]
+The conditional tail of $R$ is bounded by
+$C\exp[-c(a-C|w|/r)_+^2]$ at $R>a$, so its exponential moments
+cost at most $C_\kappa e^{\kappa|w|}$ for $r\ge p_0(\kappa)$.
+With $\beta=2a_e-\alpha\in[\alpha/2,\alpha]$, the remaining integral
+is bounded by
+\[
+ C(1+u)\int_{\R} e^{\beta w+\kappa|w|}(1+u+|w|)^4
+          \bigl((w-u)^-+e^{-2\alpha(w-u)^+}\bigr)\dd w
+ \le C_\kappa(1+u)^5 e^{(\alpha+\kappa)u}.
+\]
+The inequality follows by setting $w=u+z$ and taking small $\kappa$.
+There are at most $Cn^2e^{2q}$ ordered pairs, leaving shell factor
+\begin{equation}\label{eq:below-shell}
+ \sqrt{L/q}\,r^{-3/2}\bigl[(L/q)^{3e/4}e^{-e^2r/2}\bigr]^2.
+\end{equation}
+For $q\ge L/2$ the bracket is bounded and the sum over $r\ge p_0$
+is $O(p_0^{-1/2})$. For $q<L/2$ the bracket is bounded by one
+eventually, using $\varepsilon_n L/\log L\to\infty$, and the sum
+above any fixed positive lower cutoff in $q$ is $O(L^{-1/2})$.
+Shorter lattice distances have boundedly many partners and a maximal
+capped site weight $o(1)$, so \eqref{eq:below-strip} removes them.
+Cover the support of $f$ by finitely many patches small enough that
+$r\ge p_0$ within each. The finite sum of squares bound and
+$0<\kappa<\eta$ give \eqref{eq:below-second}, independently of any
+comparison of the pure and mixed pair prefactors.
+
+\subsection{The moving-depth scalar coefficient}
+With $J(f)=A_0\int_D f(x)r^D(x)^2\dd x$ as in
+\eqref{eq:cross-first-moment}, we claim
+\begin{equation}\label{eq:below-scalar}
+ \lim_{u\to\infty}\limsup_n
+ \big|u^{-1}\E[M_n(f);E_u]-J(f)\big|=0
+\end{equation}
+for compact interior tests, including inner-triangle indicators.
+For the critical mass, \eqref{eq:cross-first-moment} applies by
+exhausting the depth axis with compact profiles; the cap bound
+\cite[(3.24)]{BGL} and the Gaussian density dominate their tails.
+
+For the moving mass consider a fixed interior site in continuum
+coordinates and walk depths $d=-s_x=\sqrt g\,\varepsilon_n L+O(\sqrt L)$.
+The inward representation \cite[(2.13)--(2.26)]{GLBallot} writes
+the cap as $\mathcal E=\{S_p+D_p\le0,
+1\le p\le T\}$, with endpoints $-u,-u-d$ and $T=L+O(1)$.
+Set $v=d/T$, so $v\to0$ and $v\sqrt T\to\infty$. For the clock
+$\tau_p$, summing \cite[(2.31)]{GLBallot} from the nearer endpoint
+gives, with $x=T-p$ in the second line,
+\[
+ |\tau_p/\tau_T-p/T|\le C\begin{cases}
+ T^{-1}+p\log T/T^2,&p\le T/2,\\
+ (1+\log(1+x))/T+x\log T/T^2,&p>T/2.
+ \end{cases}
+\]
+After multiplication by $d$, this correction still fits the
+decoration envelope $C_\nu(1+\min(p,T-p)^\nu)$ for each $\nu>0$.
+The centered tail of \cite[Lemma~2.7]{GLBallot} therefore gives (A3)
+for the original bridge without a fixed-power bound on $d$.
+
+For a split at $m$, put $U=S_m$ and use the coordinate
+$G_p(y)=\varphi_{0,p}(y)-S'_p$, with $S'_p$ the centered walk.
+The independent rough annular field stays unchanged. In
+\cite[(2.41)--(2.52)]{GLBallot}, $G_p$ has two bounded-variance
+terms and two adjacent binding terms. Each adjacent term couples
+to the walk only through its increment $X_j$. Its covariance with
+$X_j$ is the exit average of the punctured Green kernel, bounded by
+the unpunctured estimate $g\log R_j+C-a_{\rm pot}(y-z)$ followed
+by $\E_{m exit}[a_{\rm pot}(y-z)]\ge a_{\rm pot}(y)$ and
+$|y|\asymp R_j$. The coefficient of $X_j$ in the centered bridge
+is in $[0,1]$. Using the bridge Markov property before $m$ and
+Cauchy--Schwarz after $m$ for the bounded-variance terms gives
+\begin{equation}\label{eq:below-regression}
+ \sup_y|\Cov(G_p(y),U)|\le C\sqrt{p\wedge m},\qquad
+ \sup_y|\Cov(S_p+G_p(y),U)|\le C\tau_p.
+\end{equation}
+
+Choose $h=\min\{(v\sqrt T)^{1/2},v^{-1}\}$, $m=\lfloor h/v^2\rfloor$,
+$K=\min\{h^{1/4},\sqrt{C_0\log(1/v)}\}$ and
+$\mathcal B=\{|U-\E U|\le K\sqrt m\}$. Then $m=o(T)$. Tilt the
+joint Gaussian by $\lambda(U-\E U)$ with $\lambda=\pm cK/\sqrt m$.
+By \eqref{eq:below-regression} a straight shift of the walk by
+$-C|\lambda|\tau_p$ dominates the tilted cap event. It preserves
+(A1)--(A3), so \cite[Theorem~C.1]{GLBallot} bounds the tilted
+probability by $O(v+|\lambda|)=O(v)$. Gaussian exponential Markov
+then gives $\Prob(\mathcal E;\mathcal B^c)\le Cv e^{-c'K^2}=o(v)$.
+
+Given $U=w$ in $\mathcal B$, retain the decorations through $m-B$
+and set the last $B=\lfloor m\min(1/2,h/(C_*\log(1/v)))\rfloor$
+to zero on the short bridge. Denote its event by $\mathcal P$.
+The clock and conditioned factorization give (A1)--(A2).
+Regression of $G_p$ adds a Gaussian-tail term plus a shift at most
+$CK\sqrt{(p\wedge m)/m}$. Up to $m/2$ this fits the early envelope;
+on the later retained part the deterministic shifts are
+$O(1+\log m+K)=o(B^{1/4})$. There the centered annular maximum has
+a uniform stretched-exponential tail: for the upper tail use
+\cite[(2.45) and Lemma~A.1]{GLBallot}; for the lower tail use
+\cite[(A.6)]{GLBallot} in a box of comparable radius inside the
+annulus, away from the puncture and the enclosing boundary. Its
+centering differs by $O(1)$. The smooth terms have Gaussian tails
+by \cite[(2.36), (2.50)--(2.52)]{GLBallot}. This checks (A3) on the
+short horizon with envelope power at least $1/4$.
+Here $w^-=vm(1+o(1))$, between $m^\delta$ and $m^{1-\delta}$ for
+some fixed small $\delta>0$. Thus \cite[Theorem~C.3]{GLBallot} gives
+\begin{equation}\label{eq:below-prefix}
+ \Prob(\mathcal P\mid U=w)=\frac{2w^-}{\tau_m}\ell_{m,k}(-u,w)
+                               +o_k(1)O(v),
+\end{equation}
+with early expectation $\ell_{m,k}$ weighted by $S_k^-$ and
+$k\to\infty$ after the mesh limit.
+
+At $m-B$ the conditional mean has depth $\Theta(vm)$ and variance
+$O(B)$. The endpoint and reflection errors over the last $B$ steps
+are $O(e^{-c v^2m^2/B})=O(v^4)$ for large $C_*$. The decoration tails
+and regression bound the decorations for $p\ge m-B$ by
+$C(1+p^{1/2-\delta}+K+\log^j((p+2)/v))=o(vp)$, outside conditional
+probability $O(v^2)$, with fixed sufficiently large $j$. After $m$
+the bare bridge would need to cross the half-depth line, which costs
+$e^{-c v^2m}$ by reflection. By (A2) this walk event is independent
+of the prefix given $U$ and hence contributes $O(ve^{-ch})$, using
+the short prefix bound from Theorem~C.1. We obtain
+$\Prob(\mathcal E)=\Prob(\mathcal P;\mathcal B)+o(v)$.
+
+Compare the first $k$ annuli with the same centered Gaussian field
+at reference depth $d_0=\sqrt T$ and caps $u\pm1$. If $a,b$ are the
+bridge endpoints and $\tau_p$ its variance clock, the endpoint part
+of the conditional mean at time $p$ is exactly
+$a+(\tau_p/\tau_T)(b-a)$. Changing the terminal depth from $d$ to
+$d_0$ therefore changes it by $(\tau_p/\tau_T)(d-d_0)$; for fixed
+$k$ the puncture Green ratio on the first $k$ annuli is
+$O_{x,k}(T^{-1})$. The deterministic field change is consequently
+$O_{x,k}(d/T)=o(1)$. Imposing $U=w\in\mathcal B$ changes the field by
+$o_{\mathbb P}(1)$ on those annuli by \eqref{eq:below-regression}.
+The reference caps sandwich the early event outside probability
+$o(1)$, with $S_k^-$ weights bounded in $L^2$ and changing by at most
+$1+o(1)$ in that norm. Their reference early expectations tend to
+$\mathcal L^x(u\pm1)$ by \cite[Theorem~C.3]{GLBallot} and
+\cite[(3.17)--(3.18)]{BGL}. With $\tau_m/m\to g$, the liminf and
+limsup of $g\Prob(\mathcal E)/(2v)$ are therefore bounded by
+$\mathcal L^x(u-1)-1$ and $\mathcal L^x(u+1)+1$, respectively.
+The argument holds along any depth subarray in a fixed saddle
+window and hence gives uniform bounds there at fixed $x,u$.
+
+Completing the square at that window gives a tilted Gaussian with
+standard normal scaled fluctuations and prefactor
+$n^{-2}e^{2c_0/g}r^D(x)^2(1+o(1))/(\sqrt{2\pi}\varepsilon_n)$.
+Multiplication by $2v/g$ gives the factor $A_0$ in $J(f)$.
+Equation~\eqref{eq:below-strip} dominates the cellwise spatial
+integral, and the calculation of
+\eqref{eq:subcritical-square-first-moment-envelope} removes the
+height tails on compact interiors, using the same diagonal Green
+asymptotic and inner-box cap bound there. The compact-uniform limit
+$\mathcal L^x(u\pm1)/u\to1$ then proves \eqref{eq:below-scalar}.
+For a real mesh $b$ the lattice set is that for
+$(b/\lfloor b\rfloor)D$ at integer mesh $\lfloor b\rfloor$.
+Apply the domain continuity used in \cite[(3.18)]{BGL} and sandwich
+the $o(1)$ centering error between fixed cap shifts before taking
+$u\to\infty$; continuity in $u$ is not needed.
+
+\subsection{Joint identification}
+Let $W_n=M_n(f)$ and $T_n=M_n(D)$. For the upper small-Laplace
+bound take $\lambda=u e^{-\alpha u}$ and bound the contribution
+off $E_u$ by the maximum tail times $1/(e\lambda)$. For the lower
+bound set $\lambda=e^{-(\alpha+2\eta)u}$. Cauchy--Schwarz and
+$(1-e^{-z})^2\le z$ bound the loss on $E_u$ by
+$(\E[W_n^2;E_u]\lambda\E[T_n;E_u])^{1/2}$. Its limsup is
+$O((1+u)e^{-\eta u/2})$ by \eqref{eq:below-strip} and
+\eqref{eq:below-second}. Divide by $\log(1/\lambda)$ and send
+$\eta\downarrow0$ for the lower bound. Equation~\eqref{eq:below-scalar}
+gives the same coefficient $J(f)/\alpha$ for both components as in
+\eqref{eq:cross-small-laplace}. These post-mesh errors on the unit
+triangle are independent of the admissible array.
+
+For each fixed dilation ratio $K\ge1$, carry $\varepsilon_n$ unchanged
+to the real mesh $n/K$. The hypotheses persist, the $B_e$ ratios
+tend to one, and the height translation gives $K^{-4}$. Thus the
+rescaled limit in \cite[(4.4)]{BGL} is controlled by the same
+unit-triangle bound, allowing the supremum over $K$ after the mesh
+limit. Extract the joint limits on the common countable family of
+domains as in Appendix~\ref{app:crossover-proof}. The two multipliers
+$e^{a_e b_n}$ from the binding decomposition have the same locally
+uniform limit $e^{\alpha\Phi^{D,E}}$, independent of the inner pair.
+Equation~\eqref{eq:below-strip} removes boundary strips, and the
+independence and translation checks are the same as for the
+supercritical Dirichlet pair. This gives the joint binding-field
+identity of \cite[Theorem~4.2]{BGL}, not merely its marginal versions.
+The common coefficient makes both components equal almost surely
+in each joint subsequential limit. Tightness and the subsequence
+principle yield \eqref{eq:subcritical-dirichlet-relative}, without a
+signed variance limit.

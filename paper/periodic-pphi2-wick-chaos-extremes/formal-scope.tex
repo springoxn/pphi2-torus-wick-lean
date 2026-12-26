@@ -1,0 +1,22 @@
+\section*{Scope of the Lean formalization}
+
+The distribution-valued observables provide a precise point of contact
+with the Lean development. For the carrier in \eqref{eq:carrier} and
+the lift in \eqref{eq:lift}, the finite Wick vector is
+\[
+ f\longmapsto\bigl(I_N W_j(f;c_N)\bigr)_{1\le j\le K}
+\]
+with values in $(\Hs)^K$. The Gaussian comparison uses $\mu_N$ and
+the continuum reference law. The Gibbs comparison uses $\nu_N$ and the
+continuum law in \eqref{eq:continuumgibbs}. For a hierarchy statement
+one must specify the sequence norm as well. Here its square is
+$\|\mathbf u\|_{s,\lambda}^2=\sum_{j\ge1}\lambda^{2j}\|u_j\|_{\Hs}^2/(j!)^2$.
+Its admissible radius is part of the mathematical statement.
+
+The proofs above are independent of the formal development. In particular,
+the Wasserstein conclusion uses the additional moment estimate, and the
+sharp radius, the critical measures and the marked process each require
+their own analytic arguments. Formal coverage is determined separately
+for each revision by the statements replayed in Lean, including their
+parameter ranges and reported axiom dependencies. No machine verification
+of these further analytic conclusions is asserted here.

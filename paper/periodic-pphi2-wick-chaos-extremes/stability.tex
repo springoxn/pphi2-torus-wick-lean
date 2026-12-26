@@ -18,21 +18,21 @@ the full field has the same bound.
 
 For $c\ge0$, the generating function gives
 \[
- W_j(t;c)=\sum_{\ell=0}^{\lfloor j/2\rfloor}
-  \frac{j!(-c)^\ell t^{j-2\ell}}
+ W_j(u;c)=\sum_{\ell=0}^{\lfloor j/2\rfloor}
+  \frac{j!(-c)^\ell u^{j-2\ell}}
        {2^\ell\ell!(j-2\ell)!}.
 \]
-Set $A=\sqrt{1+c}$ and $t=Ay$. After division by $A^r$, every
+Set $A=\sqrt{1+c}$ and $u=Ay$. After division by $A^r$, every
 coefficient of $\sum_j a_jW_j(Ay;c)$ is bounded uniformly in $c$,
 since $c^\ell A^{j-2\ell-r}\le1$. Its leading coefficient is the
 fixed positive number $a_r$, and $r$ is even. Absorbing each lower
 power into a small multiple of $|y|^r$ proves a uniform lower bound.
-Thus $\sum_j a_jW_j(t;c)\ge-C(1+c)^{r/2}$. Sum over the sites
+Thus $\sum_j a_jW_j(u;c)\ge-C(1+c)^{r/2}$. Sum over the sites
 with weights $h^2$, whose total is $L^2$.
 \end{proof}
 
 \begin{remark}
-For the pure quartic interaction, $W_4(t;c)=t^4-6ct^2+3c^2$
+For the pure quartic interaction, $W_4(u;c)=u^4-6cu^2+3c^2$
 has minimum $-6c^2$. A constant site configuration attains this
 minimum simultaneously at every site. The full lattice energy
 therefore has minimum $-6L^2c_N^2$. The variance $c_N$ grows
@@ -43,11 +43,11 @@ negative minima.
 \end{remark}
 
 \begin{proposition}[Nelson-type lower tail]\label{prop:nelson}
-There are $c,\theta>0$ and $t_0<\infty$ such that
+There are $c,\theta>0$ and $s_0<\infty$ such that
 \begin{equation}\label{eq:tail}
- \sup_N\Prob(V_N\le-t)
-       \le\exp\!\left[-ct^{2/r}\exp(\theta t^{2/r})\right]
-                      \qquad(t\ge t_0).
+ \sup_N\Prob(V_N\le-s)
+       \le\exp\!\left[-cs^{2/r}\exp(\theta s^{2/r})\right]
+                      \qquad(s\ge s_0).
 \end{equation}
 In particular, for every $q>0$,
 \begin{equation}\label{eq:expbound}
@@ -55,34 +55,34 @@ In particular, for every $q>0$,
 \end{equation}
 \end{proposition}
 \begin{proof}
-Write $u=t^{2/r}$. Choose $\varepsilon>0$ sufficiently small and put
-$R=\lfloor\exp(\varepsilon u)\rfloor$. If the constant in
+Write $w=s^{2/r}$. Choose $\varepsilon>0$ sufficiently small and put
+$R=\lfloor\exp(\varepsilon w)\rfloor$. If the constant in
 Lemma~\ref{lem:stability} is $A$, take
 $A(2\varepsilon)^{r/2}\le1/2$.
-Since $\log(2+R)\le\varepsilon u+\log3\le2\varepsilon u$
-for sufficiently large $u$, the lemma gives $V_{N,R}\ge-t/2$,
-uniformly in $N$. Thus $V_N\le-t$ implies
-$|V_N-V_{N,R}|\ge t/2$. Choose
+Since $\log(2+R)\le\varepsilon w+\log3\le2\varepsilon w$
+for sufficiently large $w$, the lemma gives $V_{N,R}\ge-s/2$,
+uniformly in $N$. Thus $V_N\le-s$ implies
+$|V_N-V_{N,R}|\ge s/2$. Choose
 \[
  0<\theta<\frac{2\varepsilon}{r^2},\qquad
  \delta=\frac{\varepsilon}{r}-\frac r2\theta>0,
- \qquad p=\lfloor\exp(\theta u)\rfloor.
+ \qquad p=\lfloor\exp(\theta w)\rfloor.
 \]
 Enlarge the constant $C$ in \eqref{eq:lpenergy} so that $C\ge1$.
-For large $t$ we have $p\ge2$. Markov's inequality and
+For large $s$ we have $p\ge2$. Markov's inequality and
 \eqref{eq:lpenergy} imply
 \[
- \Prob(V_N\le-t)
-   \le\left(\frac{2Cp^{r/2}(R+1)^{-1/r}}{t}\right)^p.
+ \Prob(V_N\le-s)
+   \le\left(\frac{2Cp^{r/2}(R+1)^{-1/r}}{s}\right)^p.
 \]
 The logarithm of the right side is bounded by
 \[
- p\left[\log(2C)+\frac r2\log p-\log t
-                   -\frac{\varepsilon}{r}u\right]
- \le p[\log(2C)-\log t-\delta u].
+ p\left[\log(2C)+\frac r2\log p-\log s
+                   -\frac{\varepsilon}{r}w\right]
+ \le p[\log(2C)-\log s-\delta w].
 \]
-For large $t$, the bracket is at most $-\delta u/2$ and
-$p\ge\exp(\theta u)/2$. This proves~\eqref{eq:tail} with
+For large $s$, the bracket is at most $-\delta w/2$ and
+$p\ge\exp(\theta w)/2$. This proves~\eqref{eq:tail} with
 $c=\delta/4$. All estimates include meshes with $N\le4R$;
 in that case the coarse field equals the full field and the error
 vanishes, so the lower-tail event is empty at these thresholds.

@@ -1,0 +1,49 @@
+\section{Near-Critical Chaos and the Entire Profile}
+\label{sec:near-critical}
+
+In this and the next section we work on the unit torus $S=\mathbb T^2$,
+with fixed reference mass $m>0$ and the Gibbs interaction of
+Theorem~\ref{thm:critical-extremes}, including the constant potential.
+Use the height convention $X_N,b_N$ of Section~\ref{sec:supercritical},
+and write $\ell=\log N$, $d_N(x)=b_N-X_N(x)$ and
+$r_N(x)=d_N(x)/\sqrt\ell$. For $a\in\C$ define
+\begin{equation}\label{eq:near-critical-objects}
+ \Xi_N^a=\ell^{-1}\sum_{x\in\Lambda_N}e^{-2d_N(x)-a r_N(x)}\delta_x,
+ \qquad \Phi(a)=\int_0^\infty r e^{-r^2/2-ar}\dd r.
+\end{equation}
+The effective inverse temperature in $X_N$ units is $2+a/\sqrt\ell$.
+Both $a\mapsto\Xi_N^a(f)$, for a continuous spatial test $f$, and
+$\Phi$ are entire. If $v_N=2\pi c_N$, then at every mesh
+\begin{equation}\label{eq:near-critical-normalization}
+ \Xi_N^0=\sqrt{2/\pi}\,e^{2(v_N-\ell)}M_N.
+\end{equation}
+Indeed $e^{-2b_N}=N^{-4}\ell^{3/2}$. The right side converges jointly
+with the critical and extremal vector to $2B(F)$.
+
+\begin{theorem}[Entire near-critical profile]\label{thm:near-critical-profile}
+Under either the Gaussian or the Gibbs law, for every $f\in C(S;\C)$ and
+$A<\infty$,
+\begin{equation}\label{eq:near-critical-relative}
+ \sup_{|a|\le A}|\Xi_N^a(f)-\Phi(a)\Xi_N^0(f)|\longrightarrow 0
+ \quad\text{in probability}.
+\end{equation}
+For any fixed finite list of tests $(f_j)_j$, jointly in the topologies of
+Theorem~\ref{thm:critical-extremes} and the compact-open topology on entire
+functions,
+\begin{multline*}
+ (F_N,M_N,B_N,\eta_N,(\Xi_N^\cdot(f_j))_j)\\
+ \Longrightarrow (F,\D(F),B(F),\eta,(2B(F)(f_j)\Phi(\cdot))_j).
+\end{multline*}
+The same compact-open convergence holds jointly for every fixed finite
+list of derivatives of the functions. The single-sample profile
+$\Xi_N^a(S)/\Xi_N^0(S)$ converges locally uniformly in probability to
+$\Phi(a)$. The relative estimate also holds in the dual
+bounded-Lipschitz norm, uniformly on each disk, and for each fixed
+derivative order, as shown in Appendix~\ref{app:near-critical-proof}.
+\end{theorem}
+
+The proof is in Appendix~\ref{app:near-critical-proof}. The joint limit
+uses the approximation in probability \eqref{eq:near-critical-relative}
+on the original sample, rather than identifying two marginal laws with
+the same distribution. The variable $a$ changes only the site weight;
+the interaction in the field law stays fixed.

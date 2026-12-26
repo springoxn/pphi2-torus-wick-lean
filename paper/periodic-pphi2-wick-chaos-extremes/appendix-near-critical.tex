@@ -1,0 +1,420 @@
+\section{Proof of the entire near-critical profile}
+\label{app:near-critical-proof}
+
+\subsection{Square comparison on the same sample}
+On the canonical unit square $D=(0,1)^2$, let $q$ denote the walk DGFF
+with the maximal discretization of \cite[(2.1)]{BGL}. Set $l=\log n$,
+$Y=q/\sqrt g$, $d=b_n-Y$, $r=d/\sqrt l$, and
+$\mu_n^D=l^{-1}\sum_x e^{-2d(x)}\delta_{x/n}$, where $g=2/\pi$.
+The BGL depth coordinate is $\sqrt g\,r$ and the weight exponent is
+$-2d$. For a fixed complex $a$, apply \cite[Corollary~2.5]{BGL} to the
+real and imaginary parts of the single centered profile
+$e^{-at/\sqrt g}-\Phi(a)$. These satisfy the Gaussian integrability
+hypothesis (one may use $\kappa=1/(4g)$ in that corollary). Their
+limiting coefficients vanish by $t=\sqrt g\,r$. Thus for any fixed
+$p\in C_c(D;\C)$,
+\[
+ \int p(x)(e^{-ar}-\Phi(a))\dd\mu_n^D\longrightarrow 0
+ \quad\text{in probability}.
+\]
+
+Fix a compact $K\Subset D$ and a continuous cutoff $\chi$ supported in
+$D$ and equal to one on $K$. For every fixed $c>0$,
+$\int\chi e^{c|r|}\dd\mu_n^D=O_{\mathbb P}(1)$ by the same corollary:
+its positive-depth integrability follows by completing the square,
+and the corollary includes negative depths. In particular this envelope
+bounds the needed integrals over $K$ with the factors
+$(1+|r|)e^{A|r|}$ on a disk of radius $A$, by increasing $c$.
+Derivatives in $a$ are bounded by this envelope and the bounded
+derivatives of $\Phi$ on the disk. Restrict any tight family of random
+tests supported on $K$ to a deterministic compact set in the uniform
+norm with arbitrarily high probability. Finite nets in that set and
+the disk, with the envelope truncated at a fixed large value, extend
+the centered convergence to such tests, uniformly on the disk.
+No independence between the test and $q$ is needed.
+
+\subsection{Periodic charts and joint convergence}
+Take a finite continuous partition of unity subordinate to compact
+interiors of embedded squares. For a square with $j_N$ mesh intervals
+per side, use $n=j_N+2$ so that the canonical interior sites
+$2,\ldots,n-2$ translate to $1,\ldots,j_N-1$. Write $T_N$ for this affine
+chart map on the scaled square. Then $n/N$ tends to the positive chart
+side length. In the Gaussian coupling of Lemma~\ref{lem:corrections},
+$q=2G_N^{0,D}$, so $X_N\circ T_N=Y+\sqrt{2\pi}(S_N+H_N)\circ T_N$.
+Subtracting the centers gives $d_N\circ T_N=d-V_N$, where $V_N$ is
+the correction including the deterministic term $-(b_N-b_n)$.
+The latter is bounded; $V_N$ is tight in the continuous norm on each
+compact interior. These chart comparisons are used again in
+Appendix~\ref{app:crossover-proof}.
+
+For a spatial test $h$ multiplied by a partition weight, the random
+test $p_N=(h\circ T_N)e^{2V_N}$ is tight in the uniform norm and has
+common compact support. The exact formula is
+\[
+ \Xi_N^a(h)=\frac l\ell\int p_N e^{aV_N/\sqrt\ell}
+                          e^{-a\sqrt{l/\ell}\,r}\dd\mu_n^D .
+\]
+Here $l/\ell\to1$. On a bounded disk one can remove
+$e^{aV_N/\sqrt\ell}$ and replace $\sqrt{l/\ell}\,r$ by $r$ with an
+error tending to zero in probability, using the exponential envelope
+on a slightly larger disk. The centered square comparison then gives
+\eqref{eq:near-critical-relative} after summing the chart terms.
+
+The Gaussian joint limit follows by adjoining this approximation to
+Theorem~\ref{thm:critical-extremes} on the same sample, with $\eta_N$
+unchanged. Cauchy's formula gives convergence for the derivatives on
+smaller disks. The limit $B(F)(S)>0$ almost surely: in
+Corollary~\ref{cor:max}, the unconditional distribution function of
+the finite centered limiting maximum tends to zero at $-\infty$;
+its displayed conditional law then gives $\Prob(B(F)(S)=0)=0$.
+The normalization by $\Xi_N^0(S)$ is therefore justified by tightness
+of its reciprocal. Proposition~\ref{prop:joint-gibbs-transfer}
+transfers the full joint limit, and the same $L^1$ convergence of the
+densities transfers the vanishing errors in probability. For the latter,
+if the Gaussian probability of an error event tends to zero, its
+Gibbs probability is bounded by the $L^1$ density error plus the
+integral of the limiting density over that event, which tends to zero.
+
+\subsection{Spatially uniform tests on compact temperature disks}
+The same square envelope and the bounded-in-probability chart
+corrections give, after summing the chart terms, for every fixed $A$,
+\begin{equation}\label{eq:entire-tv-envelope}
+ \sup_{|a|\le A}\|\Xi_N^a\|_{\mathrm{TV}}=O_{\mathbb P}(1).
+\end{equation}
+This applies under either law by the density argument above. Use the
+dual bounded-Lipschitz norm for finite complex measures, with test
+functions bounded by one and of Lipschitz constant at most one. That
+class is precompact in the uniform norm on $S$. A finite net,
+\eqref{eq:near-critical-relative}, and \eqref{eq:entire-tv-envelope}
+give
+\[
+ \sup_{|a|\le A}\|\Xi_N^a-\Phi(a)\Xi_N^0\|_{\mathrm{BL}^*}
+ \longrightarrow 0\quad\text{in probability}.
+\]
+This is a same-sample statement. Joint convergence to
+$2\Phi(\cdot)B(F)$ with the original field and extremal vector follows
+in law, in the topology of this norm on every compact disk. Cauchy's
+formula, applied on a slightly larger disk, gives the same relative
+estimate for every fixed derivative order. There is no claim of
+convergence in total variation.
+
+\subsection{Subcritical conversion and periodic mass comparison}
+Keep $t_N$, $A_N$ and $\varepsilon_N$ as in
+Remark~\ref{rem:subcritical-window}, and write $d_N^{\rm v}=v_N-\ell$.
+The exact site identity, by completing the square in the deterministic
+exponent of \eqref{eq:supercritical-normalization}, is
+\begin{equation}\label{eq:subcritical-window-conversion}
+ \frac{M_N^{\gamma_{t_N}}}{\varepsilon_N}
+ =\frac{e^{-A_N^2/2}\Phi(-A_N)}{A_N}
+    e^{-t_N^2d_N^{\rm v}/2}\ell^{3\varepsilon_N/4}
+    \frac{\Xi_N^{-A_N}}{\Phi(-A_N)}.
+\end{equation}
+The first factor tends to $\sqrt{2\pi}$: with $z=r-A$, its
+integral is $\int_{-A}^\infty (1+z/A)e^{-z^2/2}\dd z$.
+Thus a mass limit $2\D(F)$ in the Wick convention corresponds to
+$2B(F)$ for the extreme-height profile \emph{after} multiplication by
+$\ell^{3\varepsilon_N/4}$.
+
+The square one-point estimate does retain this logarithmic factor. To
+record exactly what it gives, work on the canonical square with mesh $n$,
+put $L=\log n$, and use the walk normalization
+$g=2/\pi$, $s_x=\sqrt g\,d(x)$ and $r_x=d(x)/\sqrt L$. Let
+$\varepsilon_n\to0$ with $A_n=\varepsilon_n\sqrt L\to\infty$,
+and let $K\Subset D$ and $U\ge1$ be fixed. Set
+$E_U=\{\max_{D_n}q\le \sqrt g\,b_n+U\}$. In BGL's cap bound
+[\cite[eq.~(5.20)]{BGL}], the height parameter is $u=U/\sqrt g$ and the
+depth argument is $s_x=\sqrt g\,d(x)$, because $q$ is $\sqrt g$ times the
+walk-normalized field. The event $E_U$ forces
+$r_x>-U/(\sqrt g\sqrt L)$. Combining the exact one-site Gaussian density
+(as in the calculation of BGL's eq.~(5.11)) with that cap bound gives the
+following envelope, for $C=C(K,U)$ and all sufficiently large $n$:
+\begin{align}\label{eq:subcritical-square-first-moment-envelope}
+ &\mathbb E\!\left[
+ \frac1L\sum_{x/n\in K}e^{-2d(x)+A_nr_x}
+ \ind_{\{|r_x-A_n|>R\}};E_U\right]\nonumber\\[-1mm]
+ &\quad\le C\int_{\substack{r>-U/(\sqrt g\sqrt L)\\|r-A_n|>R}}
+ (r_++L^{-1/2})
+ \exp\!\left\{-\frac{1-C/L}{2}r^2+
+ \left(A_n-\frac{3\log L}{4\sqrt L}
+       +O_{K,U}(L^{-1/2})\right)r\right\}\,\dd r .
+\end{align}
+Here the $O(L^{-1})$ relative error in the quadratic coefficient is
+uniform on $K$; the displayed $O(L^{-1/2})$ in the linear coefficient
+comes from the bounded diagonal Green correction. In particular, the
+linear correction $-3\log L/(4\sqrt L)$ must not be discarded before
+the saddle is evaluated. If
+\[
+ A_n^*=A_n-\frac{3\log L}{4\sqrt L}+O_{K,U}(L^{-1/2}),
+\]
+then $A_n-A_n^*\to0$ and
+\[
+ \frac{\Phi(-A_n^*)}{\Phi(-A_n)}
+   =L^{-3\varepsilon_n/4}(1+o(1)).
+\]
+Indeed $\log\Phi(-a)=a^2/2+\log a+\tfrac12\log(2\pi)+O(a^{-2})$;
+the quadratic difference is $-\tfrac34\varepsilon_n\log L+o(1)$,
+while $\log(A_n^*/A_n)=o(1)$.
+Consequently the envelope proves the explicit truncated first-moment
+tail statement
+\[
+ \lim_{R\to\infty}\limsup_{n\to\infty}
+ \frac{\mathbb E\!\left[
+ L^{-1}\sum_{x/n\in K}e^{-2d(x)+A_nr_x}
+ \ind_{\{|r_x-A_n|>R\}};E_U\right]}
+ {L^{-3\varepsilon_n/4}\Phi(-A_n)}=0.
+\]
+This is a first-moment tail statement on the maximum-truncated square;
+it is not convergence in probability of the random mass and does not
+identify its limit with the critical measure.
+
+For completeness, the powers in the envelope come directly from the
+one-site calculation. The density of $q_x$ has variance $gL+O_K(1)$,
+and $m_n^{\rm rw}=\sqrt g(2L-\tfrac34\log L)$. After multiplying the
+Gaussian density at $q_x=m_n^{\rm rw}-s$ by $e^{-\alpha s}$,
+$\alpha=2/\sqrt g$, its exponent, in $r=s/\sqrt{gL}$, is
+\[
+ -\frac12(1+O_K(L^{-1}))r^2
+ -\frac{3r\log L}{4\sqrt L}+O_K(r/\sqrt L),
+\]
+with prefactor $O_K(n^{-2}L)$. On $E_U$, BGL's bound gives the
+conditional probability given $q_x=m_n^{\rm rw}-s$ at most
+$C_U(1+(u+s)_+)/L$, where $u=U/\sqrt g$. Summing over $x/n\in K$, including the
+factor $L^{-1}$ in the profile, yields \eqref{eq:subcritical-square-first-moment-envelope}.
+The centering identity for $\Phi$ then gives the stated tail after
+normalization.
+
+The negative Gaussian-depth endpoint is covered without a diagonal
+rate restriction: Theorem~\ref{thm:two-sided-marked-boundary} and its
+proof in Appendix~\ref{app:crossover-proof} apply to every deterministic
+$A_N\to\infty$ with $A_N=o(\sqrt\ell)$. The depth coordinate is
+$z=r_N-A_N$, and the exact spatial normalization is
+$\ell^{3A_N/(4\sqrt\ell)}/\Phi(-A_N)$. The limiting marked measure is
+$2\D(F)\otimes\mathcal N(0,1)$, jointly with the same field and extremal
+process.
+
+To identify the missing input for general arrays, let $H_{N,t}$ be
+the Wick measure $M_N^{\gamma_t}$ marked by
+$w_{N,t}(x)=(tv_N-X_N(x))/\sqrt\ell$. For real $s$ and any continuous
+spatial test $f$, the exact transform is
+\begin{equation}\label{eq:subcritical-window-transform}
+ H_{N,t}(f\otimes e^{s w})
+   =e^{s^2v_N/(2\ell)} M_N^{\gamma_{t-s/\sqrt\ell}}(f).
+\end{equation}
+Here $w_{N,t_N}$ and $r_N-A_N$ differ by the deterministic quantity
+$(3\log\ell/4+t_N d_N^{\rm v})/\sqrt\ell$, which tends to zero.
+By \eqref{eq:near-critical-normalization}, the finite-mesh reference
+$\sqrt{2\pi}e^{-2d_N^{\rm v}}\Xi_N^0/2$ is exactly $M_N$.
+Theorem~\ref{thm:periodic-subcritical-same-sample} below proves the spatial
+Gaussian estimate directly. Its exact normalization is also the negative
+endpoint input in the marked transform argument of
+Appendix~\ref{app:crossover-proof}. The Gibbs marked conclusion follows
+there by the common-space $L^1$ density transfer, not from a separate
+subcritical Gibbs mass theorem.
+
+\section{Periodic subcritical comparison}
+\label{app:periodic-subcritical-proof}
+
+\subsection{Exact chart transfer}
+Let $\ell=\log N$, $t_N=2-\varepsilon_N$, and
+$A_N=\varepsilon_N\sqrt\ell$. Set
+$X_N=\sqrt{2\pi}F_N$, $b_N=2\ell-\tfrac34\log\ell$,
+$d_N=b_N-X_N$, and
+$d_N^{\rm v}=\operatorname{Var}(X_N(0))-\ell$. Define the height
+measures
+\[
+ \Xi_N^a=\ell^{-1}\sum_{x\in\Lambda_N}
+       e^{-2d_N(x)-a d_N(x)/\sqrt\ell}\,\delta_x,
+ \qquad \Xi_N^{-A_N}=\ell^{-1}\sum_xe^{-t_Nd_N(x)}\delta_x.
+\]
+All objects in this proof are functions of the same periodic Gaussian
+field.
+
+Choose finitely many embedded open squares $D_j$ covering the torus and
+a nonnegative continuous partition of unity $\chi_j$ with
+$\operatorname{supp}\chi_j\Subset D_j$. Choose compact interiors
+$K_j\Subset D_j$ containing these supports in their interiors, and
+auxiliary cutoffs supported in slightly larger compact interiors. For
+chart $j$, if there are $j_N$ mesh intervals per side, use its canonical
+square index $n_N=j_N+2$ and $L_N=\log n_N$. Its affine map is denoted
+$T_{N,j}$; $L_N-\ell=O_j(1)$.
+
+In the coupling of Lemma~\ref{lem:corrections}, the chart field is
+$X_N\circ T_{N,j}=q/\sqrt g+\sqrt{2\pi}U_{N,j}\circ T_{N,j}$, where
+$g=2/\pi$, $q=2G_{N}^{0,D_j}$ is the zero-boundary walk field, and
+$U_{N,j}=S_{N,j}+H_{N,j}$. The correction is built from the original
+periodic sample, not resampled. Put
+\[
+ V_{N,j}=\sqrt{2\pi}U_{N,j}\circ T_{N,j}-(b_N-b_{n_N}),
+ \qquad b_n=2\log n-\tfrac34\log\log n.
+\]
+Then $d_N\circ T_{N,j}=d-V_{N,j}$ exactly, and the finite vector
+$(V_{N,j})_j$ is tight in the uniform norm on the chosen compact
+interiors, by Lemma~\ref{lem:corrections}.
+
+Let $P_{n}^{D}=\Xi_n^{D,0}$ and
+$Q_n^{D}=L^{3\varepsilon_N/4}\Xi_n^{D,-A'_N}/\Phi(-A'_N)$, where
+$A'_N=\varepsilon_N\sqrt{L_N}$ and the Dirichlet height convention is
+that of Theorem~\ref{thm:subcritical-dirichlet}. Directly at every chart
+site, for every continuous test $f$ supported in $K_j$,
+\begin{align}
+ \ell^{3\varepsilon_N/4}
+   \frac{\Xi_N^{-A_N}(f)}{\Phi(-A_N)}
+ &=R_{N,j}Q_{n_N}^{D}\!\left(f\circ T_{N,j}
+                                  e^{t_NV_{N,j}}\right),\label{eq:periodic-chart-subcritical}\\
+ \Xi_N^0(f)
+ &=\frac{L_N}{\ell}P_{n_N}^{D}\!\left(f\circ T_{N,j}
+                                  e^{2V_{N,j}}\right),\label{eq:periodic-chart-critical}
+\end{align}
+where
+\[
+ R_{N,j}=\frac{L_N}{\ell}
+       \left(\frac{\ell}{L_N}\right)^{3\varepsilon_N/4}
+       \frac{\Phi(-A'_N)}{\Phi(-A_N)}.
+\]
+These identities preserve the square centering factor
+$L_N^{3\varepsilon_N/4}$ exactly.
+
+The profile has the integral representation
+\[
+ \Phi(-A)=e^{A^2/2}\int_{-A}^{\infty}(A+z)e^{-z^2/2}\,\dd z,
+ \qquad \frac{e^{-A^2/2}\Phi(-A)}{A}\longrightarrow\sqrt{2\pi}.
+\]
+Since $A_N,A'_N\to\infty$ and $L_N-\ell=O(1)$, it follows that
+\[
+ \frac{\Phi(-A'_N)}{\Phi(-A_N)}
+ =\sqrt{\frac{L_N}{\ell}}
+   e^{\varepsilon_N^2(L_N-\ell)/2}(1+o(1)),
+ \quad
+ R_{N,j}=\left(\frac{L_N}{\ell}\right)^{3/2-3\varepsilon_N/4}
+ e^{\varepsilon_N^2(L_N-\ell)/2}(1+o(1))\longrightarrow1.
+\]
+No estimate of $\varepsilon_N\log\ell$ is used.
+
+\subsection{Random chart tests and partition of unity}
+Fix a deterministic continuous test $h$ on the torus. On
+$\{\|V_{N,j}\|_\infty\le B\}$ the chart tests
+$((h\chi_j)\circ T_{N,j})e^{t_NV_{N,j}}$ form a tight family in the
+uniform norm, with common compact support. Restrict this family to a
+deterministic compact subset of $C(K_j)$ with probability at least
+$1-\rho$, and choose a finite uniform $\eta$-net of continuous
+Lipschitz tests supported in $K_j$. Theorem~\ref{thm:subcritical-dirichlet}
+applies to every test in this fixed net; no independence from $q$ is
+needed. The error from replacing a random test by its net point is at
+most $\eta$ times the two local masses, controlled with a fixed cutoff
+equal to one on $K_j$.
+
+Those local masses are tight. Indeed,
+\eqref{eq:periodic-chart-critical}, applied to a cutoff equal to one on
+the support of the local cutoff, bounds the Dirichlet local mass by a
+constant depending on $B$ times $\Xi_N^0(\mathbb T^2)$. Exactly,
+\begin{equation}\label{eq:periodic-critical-height-exact}
+ M_N=\frac{\sqrt{2\pi}}2e^{-2d_N^{\rm v}}\Xi_N^0,
+\end{equation}
+because
+$\sqrt{\pi\ell/2}\,N^{-2}\ell e^{2b_N-2\operatorname{Var}(X_N(0))}
+=\frac{\sqrt{2\pi}}2e^{-2d_N^{\rm v}}$. Theorem~
+\ref{thm:critical-extremes} gives tightness of $M_N(\mathbb T^2)$, and
+$d_N^{\rm v}$ is bounded. The square comparison then gives tightness of
+the corresponding $Q_n^D$ local mass as well.
+
+Apply the finite-net comparison first with fixed $B,\rho,\eta$, let
+$N\to\infty$, then $\eta\downarrow0$ and $\rho\downarrow0$. On the
+same norm event,
+\[
+ \|e^{t_NV_{N,j}}-e^{2V_{N,j}}\|_\infty
+ \le e^{2B}(e^{\varepsilon_NB}-1)\longrightarrow0,
+\]
+so local mass tightness permits replacement of the first correction
+weight by the second. Equations
+\eqref{eq:periodic-chart-subcritical}--\eqref{eq:periodic-chart-critical}
+and $R_{N,j}\to1$ show convergence of the chart difference for every
+fixed test $f$. Now set $f=h\chi_j$ and sum over the finite partition:
+$\sum_j\chi_j=1$ exactly at
+each lattice site, so overlap multiplicities are counted with their
+partition weights and there is no boundary remainder. Finally remove
+the correction norm cutoff by taking $N\to\infty$ at fixed $B$ first,
+then $B\to\infty$. We obtain, for every fixed continuous $h$,
+\begin{equation}\label{eq:periodic-height-relative}
+ \ell^{3\varepsilon_N/4}
+       \frac{\Xi_N^{-A_N}(h)}{\Phi(-A_N)}-\Xi_N^0(h)
+       \longrightarrow0\quad\text{in probability}.
+\end{equation}
+In particular this includes $h\equiv1$, and hence both total masses
+are tight. A finite uniform net of the unit bounded-Lipschitz ball on
+the compact torus, followed by its mesh tending to zero, upgrades
+\eqref{eq:periodic-height-relative} to the bounded-Lipschitz distance
+between these two height measures.
+
+\subsection{Wick normalization and the coefficient two}
+At every mesh, the exact conversion in
+\eqref{eq:subcritical-window-conversion} gives
+\[
+ \varepsilon_N^{-1}M_N^{\gamma_{t_N}}
+ =c_N\left(\ell^{3\varepsilon_N/4}
+              \frac{\Xi_N^{-A_N}}{\Phi(-A_N)}\right),
+ \qquad
+ c_N=\frac{e^{-A_N^2/2}\Phi(-A_N)}{A_N}
+                 e^{-t_N^2d_N^{\rm v}/2}.
+\]
+Here the unnormalized scalar identity is
+\[
+ N^{-2}e^{t_Nb_N-t_N^2\operatorname{Var}(X_N(0))/2}
+       \frac{\ell}{\varepsilon_N}
+ =\frac{e^{-A_N^2/2}}{A_N}
+   e^{-t_N^2d_N^{\rm v}/2}\ell^{3\varepsilon_N/4}.
+\]
+Thus $c_N\to\sqrt{2\pi}e^{-2d_m}$, while
+\eqref{eq:periodic-critical-height-exact} gives
+$2M_N=\sqrt{2\pi}e^{-2d_N^{\rm v}}\Xi_N^0$. The limiting coefficient
+is exactly twice the coefficient of $M_N$. Combining the height
+comparison with tightness of $\Xi_N^0(\mathbb T^2)$ proves
+\eqref{eq:periodic-subcritical-gaussian}.
+
+\subsection{All deterministic arrays and order of limits}
+The square theorem is applied to the chart mesh indices $n_N$, which
+tend to infinity and satisfy $\log n_N/\ell\to1$. To justify its use
+for every original deterministic array, suppose a chart error fails to
+converge to zero in probability. Take a subsequence on which its
+probability is bounded below, then a further subsequence with strictly
+increasing chart indices $n_k$. Place the corresponding temperatures
+at these indices and fill all other square indices $n$ with
+$\varepsilon_n=(\log n)^{-1/4}$. The resulting single deterministic
+square array is admissible: on the selected indices the conditions
+follow from $\log n_k/\ell_k\to1$, and on the filler indices
+$\varepsilon_n\sqrt{\log n}=(\log n)^{1/4}\to\infty$. Theorem~
+\ref{thm:subcritical-dirichlet} contradicts the selected nonvanishing
+errors. This is a contradiction argument for the already-given array,
+not a replacement of it by a slow diagonal array.
+
+The limit order used above is: fixed finite chart family and fixed
+correction-norm cutoff; fixed finite test net; $N\to\infty$; net mesh
+and compact-family exceptional probability to zero; then correction
+cutoff to infinity; finally the finite partition sum and the exact
+Wick conversion. No depth tail and no spatial boundary layer is
+discarded.
+
+It remains to transfer the same-sample probability statement to the
+periodic Gibbs law. Realize the normalized Gibbs densities $w_N$ and $w$
+on the common Fourier reference space of Proposition~
+\ref{prop:joint-gibbs-transfer}; the Gibbs construction gives
+$\|w_N-w\|_{L^1}\to0$. For a fixed $\eta>0$, let
+\[
+ E_N(\eta)=\left\{d_{\mathrm{BL}}\!\left(
+       \varepsilon_N^{-1}M_N^{\gamma_{t_N}},2M_N\right)>\eta\right\}.
+\]
+This event is measurable with respect to the finite periodic sample, so
+the Gaussian theorem gives $\Prob_0(E_N(\eta))\to0$ for the original
+deterministic temperature array. The actual Gibbs probability satisfies
+\[
+ \Prob_{\mathrm{Gibbs},N}(E_N(\eta))
+ =\E_0[w_N\ind_{E_N(\eta)}]
+ \le \|w_N-w\|_{L^1}+\E_0[w\ind_{E_N(\eta)}]
+ \longrightarrow0.
+\]
+The last term tends to zero because the fixed limiting density $w$ is
+integrable and the reference probabilities of the events tend to zero.
+Thus no temperature-dependent uniform-integrability estimate is needed:
+the common-space $L^1$ density convergence alone transfers the error
+events, one deterministic admissible sequence at a time. This does not
+give a supremum over temperature sequences or add a joint depth-mark
+limit.

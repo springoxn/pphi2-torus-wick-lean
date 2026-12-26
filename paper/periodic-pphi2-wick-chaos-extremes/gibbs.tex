@@ -64,3 +64,44 @@ The normalized weights converge in total variation on the common
 noise space. The fields themselves vary with $N$, and the bounded
 continuous test argument above transports this information to weak
 convergence on the Sobolev carrier.
+
+\begin{proposition}[Joint observable transfer]\label{prop:joint-gibbs-transfer}
+Let $G_N,G$ take values in a Polish space $E$, and let
+$\mathcal Y_N,\mathcal Y$ take values in a Polish space $S$. On a common
+reference probability space, suppose
+\[
+ G_N\to G\quad\text{in probability},\qquad
+ (G_N,\mathcal Y_N)\Longrightarrow(G,\mathcal Y).
+\]
+Let $w_N\ge0$ and $w\ge0$ be normalized densities with respect to the
+reference law, with $w$ measurable with respect to $G$, and assume
+$\|w_N-w\|_{L^1}\to0$. Then
+\[
+ \E[w_N\Phi(\mathcal Y_N)]\longrightarrow
+ \E[w\Phi(\mathcal Y)]
+\]
+for every bounded continuous $\Phi:S\to\R$. In particular, the joint
+law of the whole observable transfers to the tilted laws. If the
+conditional law of a coordinate of $\mathcal Y$ given $G$ is a
+measurable kernel, that kernel is unchanged by the tilt.
+\end{proposition}
+\begin{proof}
+It suffices first to replace $w$ by a bounded continuous function of
+$G$. Such functions are dense in $L^1(\Law(G))$. For bounded continuous
+$f:E\to\R$, write
+\[
+\begin{aligned}
+\abs{\E[f(G)\Phi(\mathcal Y_N)]-\E[f(G)\Phi(\mathcal Y)]}
+&\le \norm{\Phi}_\infty\E\abs{f(G)-f(G_N)}\\
+&\quad+\abs{\E[f(G_N)\Phi(\mathcal Y_N)]-
+                  \E[f(G)\Phi(\mathcal Y)]}.
+\end{aligned}
+\]
+The first term tends to zero by boundedness, continuity and
+$G_N\to G$ in probability; the second tends to zero by joint weak
+convergence. Returning from $f(G)$ to $w$ costs at most
+$2\norm{\Phi}_\infty\norm{w-f(G)}_1$, and replacing $w$ by $w_N$ costs
+at most $\norm{\Phi}_\infty\norm{w_N-w}_1$. Let the approximation error
+tend to zero. Finally, weighting by a function of $G$ leaves the
+conditional law given $G$ unchanged, which proves the kernel claim.
+\end{proof}
